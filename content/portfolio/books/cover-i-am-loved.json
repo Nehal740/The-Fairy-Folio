@@ -1,0 +1,33 @@
+{
+  "slug": "cover-i-am-loved",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "I Am Loved!",
+  "subtitle": "أنا محبوبة! · Front & back cover",
+  "author": "Sara Annuri",
+  "illustrators": [
+    "Sidra Saqib",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": "978-627-7685-84-3",
+  "featured": true,
+  "sortOrder": 5,
+  "description": "Front and back cover for a bilingual Arabic–English book from the Asma’ul Husna story series.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of I Am Loved!"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with blurb, publisher details and barcode"
+    }
+  ]
+}

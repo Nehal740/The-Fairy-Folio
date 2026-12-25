@@ -1,0 +1,129 @@
+{
+  "_note": "Cover credits are labelled in Urdu: 'Tehreer' (written by) Amna Umar; 'Tasaweer' (illustrations) Maria Saeed, Rida Saqib. English spelling of the names is my transliteration. The Arabic title was translated as 'My Beautiful Family'. The publisher is shown only by the Flowers of Jannah logo and website on the last page. No ISBN supplied.",
+  "slug": "my-beautiful-family",
+  "category": "childrens-book",
+  "projectType": "Early reader",
+  "title": "My Beautiful Family",
+  "subtitle": "عائلتي الجميلة · میرا پیارا خاندان · An Arabic reader",
+  "author": "Amna Umar",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": null,
+  "featured": false,
+  "sortOrder": 5,
+  "description": "A simple Arabic reader that introduces a girl's family one member at a time: father, mother, little brother, sister, grandmother and grandfather. Short vowelled sentences sit beside warm full-page illustrations, and the book closes with Urdu translations, a word-meaning table and an illustrated family tree.",
+  "images": [
+    {
+      "id": "cover",
+      "source": "cover.png",
+      "label": "Front cover",
+      "alt": "Front cover with the Arabic title and Urdu subtitle: a girl in a teal hijab welcomes the viewer toward her family seated at a round table in front of a white house with blooming bougainvillea"
+    },
+    {
+      "id": "p01-this-is-me",
+      "source": "p01-this-is-me.png",
+      "label": "Page 1 · This is me",
+      "alt": "Page 1: a girl in a pink hijab and embroidered pink kurta waves hello inside a warm hallway with a staircase and a framed Urdu sign"
+    },
+    {
+      "id": "p02-father",
+      "source": "p02-father.png",
+      "label": "Page 2 · Father",
+      "alt": "Page 2: portrait of the father in a white kurta and embroidered white cap, arms folded"
+    },
+    {
+      "id": "p03-father-at-the-door",
+      "source": "p03-father-at-the-door.png",
+      "label": "Page 3 · Father leaves for work",
+      "alt": "Page 3: the father steps out of the front door carrying a brown briefcase, between two potted plants"
+    },
+    {
+      "id": "p04-mother",
+      "source": "p04-mother.png",
+      "label": "Page 4 · Mother",
+      "alt": "Page 4: portrait of the mother in a navy hijab and mustard top"
+    },
+    {
+      "id": "p05-mother-reading",
+      "source": "p05-mother-reading.png",
+      "label": "Page 5 · Mother reading",
+      "alt": "Page 5: the mother in a peach hijab reads a book on a cream sofa beside a lamp and a cup of tea"
+    },
+    {
+      "id": "p06-little-brother",
+      "source": "p06-little-brother.png",
+      "label": "Page 6 · Little brother",
+      "alt": "Page 6: portrait of the little brother with tousled brown hair in an olive green kurta"
+    },
+    {
+      "id": "p07-football",
+      "source": "p07-football.png",
+      "label": "Page 7 · Playing football",
+      "alt": "Page 7: the little brother in a blue shalwar kameez kicks a football in a rose garden while a tabby kitten watches"
+    },
+    {
+      "id": "p08-sister",
+      "source": "p08-sister.png",
+      "label": "Page 8 · Sister",
+      "alt": "Page 8: portrait of the sister in a pink hijab and purple dress holding a red book"
+    },
+    {
+      "id": "p09-garden",
+      "source": "p09-garden.png",
+      "label": "Page 9 · Watering the garden",
+      "alt": "Page 9: the sister in a blue polka-dot dress and yellow boots waters a potted plant of tulips while a cream kitten plays with daisies"
+    },
+    {
+      "id": "p10-grandmother",
+      "source": "p10-grandmother.png",
+      "label": "Page 10 · Grandmother",
+      "alt": "Page 10: portrait of the grandmother in a tan shawl and round glasses, resting her hands on a walking stick"
+    },
+    {
+      "id": "p11-knitting",
+      "source": "p11-knitting.png",
+      "label": "Page 11 · Grandmother knitting",
+      "alt": "Page 11: the grandmother in a blue hijab knits an orange scarf in a rocking chair by the window"
+    },
+    {
+      "id": "p12-grandfather",
+      "source": "p12-grandfather.png",
+      "label": "Page 12 · Grandfather",
+      "alt": "Page 12: portrait of the grandfather with a white beard and moustache, in a white cap and black waistcoat"
+    },
+    {
+      "id": "p13-newspaper",
+      "source": "p13-newspaper.png",
+      "label": "Page 13 · Grandfather reading",
+      "alt": "Page 13: the grandfather sits in a brown armchair reading an Urdu newspaper with a cup of tea beside him"
+    },
+    {
+      "id": "p14-picnic",
+      "source": "p14-picnic.png",
+      "label": "Page 14 · Family picnic",
+      "alt": "Page 14: the whole family gathers on a checked blanket for a picnic on a green hill under the sun"
+    },
+    {
+      "id": "p15-sentences",
+      "source": "p15-sentences.png",
+      "label": "Page 15 · Sentences with Urdu meaning",
+      "alt": "Page 15: a table of the book's Arabic sentences with their Urdu translations"
+    },
+    {
+      "id": "p16-vocabulary",
+      "source": "p16-vocabulary.png",
+      "label": "Page 16 · Word meanings",
+      "alt": "Page 16: a two-column vocabulary table giving the Urdu meaning of each Arabic word in the book"
+    },
+    {
+      "id": "p17-family-tree",
+      "source": "p17-family-tree.png",
+      "label": "Page 17 · My family tree",
+      "alt": "Closing page: an illustrated family tree with each family member's portrait and Arabic label, with the Flowers of Jannah logo and website below"
+    }
+  ]
+}

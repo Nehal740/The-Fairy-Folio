@@ -1,0 +1,73 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "props-and-locations",
+  "category": "character-design",
+  "projectType": "Props & locations",
+  "title": "Props & Locations",
+  "featured": false,
+  "sortOrder": 70,
+  "description": "A kit of storybook props and locations: a treasure chest, gold coins, a jewelled crown, a carved throne, a stone fortress, a mossy cave, a child's bedroom, a mosque, a prayer mat and a string of prayer beads. Swipe through the set. Each piece is on a transparent background.",
+  "style": "Painterly props and backgrounds, transparent PNG cut-outs",
+  "images": [
+    {
+      "id": "treasure-chest",
+      "source": "treasure-chest.png",
+      "label": "Treasure chest",
+      "alt": "An open wooden treasure chest bound in gold with a gold padlock, pearl strings and a heap of gold coins"
+    },
+    {
+      "id": "gold-coins",
+      "source": "gold-coins.png",
+      "label": "Gold coins",
+      "alt": "A scattered pile of gold coins stamped with crescents, stars and patterns"
+    },
+    {
+      "id": "crown",
+      "source": "crown.png",
+      "label": "Royal crown",
+      "alt": "A gold crown set with red and green jewels, a crimson cushion and a blue orb on top"
+    },
+    {
+      "id": "throne",
+      "source": "throne.png",
+      "label": "Carved throne",
+      "alt": "A tall golden throne with winged and lion-head carvings, a red quilted back and white seat on stone steps"
+    },
+    {
+      "id": "fortress",
+      "source": "fortress.png",
+      "label": "Stone fortress",
+      "alt": "A grey stone fortress with two watch towers, battlements, a wooden arched door and barred windows"
+    },
+    {
+      "id": "cave",
+      "source": "cave.png",
+      "label": "Mossy cave",
+      "alt": "A cave of brown rock with green moss and plants around its dark entrance"
+    },
+    {
+      "id": "bedroom",
+      "source": "bedroom.png",
+      "label": "Child's bedroom",
+      "alt": "A wooden bed with a green quilt and blue pillow, a bedside table with a lamp and pencils, and a blue rug covered in books, blocks, a toy car and a teddy bear"
+    },
+    {
+      "id": "mosque",
+      "source": "mosque.png",
+      "label": "Mosque",
+      "alt": "A pale blue mosque with a teal dome, two minarets, golden trim and a crescent moon on top"
+    },
+    {
+      "id": "prayer-mat",
+      "source": "prayer-mat.png",
+      "label": "Prayer mat",
+      "alt": "A green prayer mat decorated with gold stars and golden fringes"
+    },
+    {
+      "id": "prayer-beads",
+      "source": "prayer-beads.png",
+      "label": "Prayer beads",
+      "alt": "A loop of blue prayer beads with a tassel"
+    }
+  ]
+}

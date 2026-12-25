@@ -1,0 +1,33 @@
+{
+  "slug": "cover-my-beautiful-family",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "My Beautiful Family",
+  "subtitle": "عائلتي الجميلة · Front & back cover",
+  "author": "Amna Umar",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": null,
+  "featured": false,
+  "sortOrder": 4,
+  "description": "Front and back cover for an Arabic reader about family. The back cover carries a family-tree illustration and the publisher details.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of the Arabic family reader My Beautiful Family"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with a family-tree illustration, publisher logo and website"
+    }
+  ]
+}

@@ -21,14 +21,16 @@ window.FF_CONFIG = {
   tagline: "Where Imagination Meets Creativity",
 
   // TODO: replace with the agency's real, approved email address.
-  email: "hello@example.com",
+  email: "thefairyfolio@gmail.com",
 
   // Optional: paste a form-service URL (e.g. Formspree "https://formspree.io/f/xxxx").
   // While empty, forms are clearly labelled as NOT sent and offer an email fallback.
   formEndpoint: "",
 
   // Add approved links only, e.g. { label: "Instagram", href: "https://instagram.com/..." }
-  socials: [],
+  socials: [
+  { label: "Instagram", href: "https://www.instagram.com/thefairyfolio/" }
+],
 
   currency: "$"
 };
@@ -52,7 +54,7 @@ window.FF_CATEGORIES = [
     icon: "🧚",
     intro: "From first sketch to final turnaround, we design original characters with personality — expression sheets, poses, concept art and character commissions.",
     covers: ["Original characters", "Expression sheets & poses", "Turnarounds", "Concept art"],
-    filters: ["Expression sheet", "Turnaround", "Concept art", "Commission"]
+    filters: ["Character set", "Animal characters", "Story scenes", "Props & locations"]
   },
   {
     slug: "wedding",
@@ -275,6 +277,8 @@ window.FF_TESTIMONIALS = [];
 
 /* ---------- CHATBOT FAQ (keyword matched) ---------- */
 window.FF_FAQ = [
+  { keys: ["course", "courses", "learn", "learning", "certificate", "internship", "lms", "enrol", "enroll"], a: "Our Career & Internship programme offers online courses with lessons, quizzes and assignments. Create a free account, enrol, and request a verified certificate when you finish.",
+    links: [{ label: "Browse courses", href: "#/careers" }, { label: "My account", href: "#/dashboard" }, { label: "Certificate policy", href: "#/certificate-policy" }] },
   { keys: ["hello", "hi", "hey", "greetings"], a: "Hello! I'm the Fairy Folio helper. I can point you to our services, portfolio, shop or contact page.",
     links: [{ label: "Explore our work", href: "#/" }] },
   { keys: ["service", "services", "offer", "do you do", "what do you"], a: "We offer six service areas: Children's Book Illustration, Character Design, Wedding Illustration, Book Cover Design, Merch & Digital Products, and Editorial & Commercial Illustration.",

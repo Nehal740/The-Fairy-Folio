@@ -1,0 +1,34 @@
+{
+  "slug": "cover-places-allah-loves",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Places Allah Loves",
+  "subtitle": "Front & back cover",
+  "author": "Reema Zaman",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib",
+    "Sidra Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": null,
+  "featured": false,
+  "sortOrder": 6,
+  "description": "Front and back cover for a picture book that journeys through special places in Islam.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Places Allah Loves"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover text page"
+    }
+  ]
+}

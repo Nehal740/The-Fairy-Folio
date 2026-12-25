@@ -1,0 +1,117 @@
+{
+  "_note": "Names, publisher, website and the barcode number were read from the supplied cover and back cover. Roles (author = left name, illustrators = right names) are inferred from the cover layout, which has no 'Written by' labels. No title or copyright page was supplied.",
+  "slug": "what-a-waste-hasan",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "title": "What A Waste, Hasan!",
+  "subtitle": "Allah has given every child a super power to learn differently!",
+  "author": "Anisa Saba Abbasi",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": "978-627-7685-80-5",
+  "featured": true,
+  "sortOrder": 4,
+  "description": "A heartwarming picture book about Hasan, whose curious mind leads him to tear paper plates, take apart toy cars and play a rusty fridge, and about Mama, who sighs “What a waste!” each time. Until she sees what Hasan is really doing, and learns to understand him and to marvel at how Allah has made every child different.",
+  "images": [
+    {
+      "id": "cover",
+      "source": "cover.png",
+      "label": "Front cover",
+      "alt": "Front cover of What A Waste, Hasan!: crayon-style lettering, with a curly-haired boy in a yellow shirt drawing on the wall with a yellow crayon, surrounded by a rocket, building blocks and gears"
+    },
+    {
+      "id": "p02-paper-plate",
+      "source": "p02-paper-plate.png",
+      "label": "Page 2 · The torn paper plate",
+      "alt": "Page 2: a boy sits cross-legged on a round rug tearing a paper plate into pieces while his mother in a green hijab leans over him with her hands on her hips"
+    },
+    {
+      "id": "p03-plate-robot",
+      "source": "p03-plate-robot.png",
+      "label": "Page 3 · A robot from the plate",
+      "alt": "Page 3: the boy has arranged the torn plate pieces into a large robot shape on the rug while his mother covers her mouth and says Mashallah"
+    },
+    {
+      "id": "p04-remote-car",
+      "source": "p04-remote-car.png",
+      "label": "Page 4 · The remote-control car",
+      "alt": "Page 4: the boy kneels with a screwdriver over a remote-controlled car he has taken apart, with tools and wheels on the rug, while his mother in a brown hijab sighs beside him"
+    },
+    {
+      "id": "p05-how-it-works",
+      "source": "p05-how-it-works.png",
+      "label": "Page 5 · How it works",
+      "alt": "Page 5: the boy proudly holds up the opened car and its remote control while his mother covers her face in amazement"
+    },
+    {
+      "id": "p06-the-fridge",
+      "source": "p06-the-fridge.png",
+      "label": "Page 6 · Playing a fridge",
+      "alt": "Page 6: a mother in a pink hijab raises her hand as the boy imagines playing a rusty fridge, while two friends dressed as a fairy princess and a doctor look on"
+    },
+    {
+      "id": "p07-on-stage",
+      "source": "p07-on-stage.png",
+      "label": "Page 7 · Entertaining everyone",
+      "alt": "Page 7: on a stage with red curtains the boy, dressed as a cardboard fridge, hands out chocolates to the children while his mother smiles with her hands together"
+    },
+    {
+      "id": "p08-story-workshop",
+      "source": "p08-story-workshop.png",
+      "label": "Page 8 · The story-writing workshop",
+      "alt": "Page 8: at a story-writing workshop two children write quietly while the boy dances away by a chalk-drawn rainbow and his mother rests her chin on her hand"
+    },
+    {
+      "id": "p09-lego",
+      "source": "p09-lego.png",
+      "label": "Page 9 · Building with Lego",
+      "alt": "Page 9: the boy crouches on a green and yellow play mat building a small house from Lego pieces while his mother covers her face in wonder"
+    },
+    {
+      "id": "p10-tijarat-stall",
+      "source": "p10-tijarat-stall.png",
+      "label": "Page 10 · The Tijarat stall",
+      "alt": "Page 10: at a fair, a mother in a maroon hijab rests her head on her hand behind a Soaps and Candles stall while the boy stands to one side near a toy shop and a chaat corner"
+    },
+    {
+      "id": "p11-fixed-price",
+      "source": "p11-fixed-price.png",
+      "label": "Page 11 · Fixed price, sir!",
+      "alt": "Page 11: the boy politely tells customers who ask for a discount that the price is fixed, while his mother watches with her hands together"
+    },
+    {
+      "id": "p12-story-room",
+      "source": "p12-story-room.png",
+      "label": "Page 12 · The storytelling event",
+      "alt": "Page 12: an elderly storyteller reads a big book to children sitting on cushions in the Story Room while the boy slips out of the open door and his mother sighs"
+    },
+    {
+      "id": "p13-robots",
+      "source": "p13-robots.png",
+      "label": "Page 13 · The robots",
+      "alt": "Page 13: the boy sits on the floor with a tablet beside two small robots, asking how they work, while his mother smiles from behind a door"
+    },
+    {
+      "id": "p14-15-other-children",
+      "source": "p14-15-other-children.png",
+      "label": "Pages 14–15 · Other children, other ways",
+      "alt": "Pages 14 and 15: three more children who learn differently: Maryam watching a snail on a plant, Mustafa building a volcano from blocks, and Wahaj making a wooden frame"
+    },
+    {
+      "id": "p16-learn-differently",
+      "source": "p16-learn-differently.png",
+      "label": "Page 16 · We learn differently",
+      "alt": "Page 16: three children enjoying their own interests, one in a cardboard spaceship, one drawing a dinosaur and one with a blue dinosaur toy, while Mama covers her face with joy"
+    },
+    {
+      "id": "back-cover",
+      "source": "back-cover.png",
+      "label": "Back cover",
+      "alt": "Back cover with the story summary on a torn paper note, crayon doodles of blocks and stars, the publisher's logo, website and barcode"
+    }
+  ]
+}

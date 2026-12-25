@@ -1,0 +1,24 @@
+{
+  "slug": "cover-ek-thi-maano",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Ek Thi Maano",
+  "subtitle": "ایک تھی مانو · Front cover",
+  "author": null,
+  "illustrators": [],
+  "publisher": null,
+  "publisherUrl": null,
+  "isbn": null,
+  "featured": false,
+  "sortOrder": 2,
+  "description": "Front cover design for an Urdu picture book. Only the front cover was supplied.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of the Urdu picture book Ek Thi Maano"
+    }
+  ]
+}

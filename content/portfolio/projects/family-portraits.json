@@ -1,0 +1,31 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "family-portraits",
+  "category": "character-design",
+  "projectType": "Character set",
+  "title": "Family Portraits",
+  "featured": true,
+  "sortOrder": 10,
+  "description": "A trio of warm, faceless family characters painted in a soft gouache-style: a grandfather in a cushioned armchair, a little girl in a pink hijab, and a woman in a pink dupatta carrying a tray of tea. Each one is delivered on a transparent background so it can be dropped straight into any scene.",
+  "style": "Soft painterly gouache, faceless characters, transparent PNG cut-outs",
+  "images": [
+    {
+      "id": "grandfather-and-girl",
+      "source": "grandfather-and-girl.png",
+      "label": "Grandfather reading to his granddaughter",
+      "alt": "A white-bearded grandfather in a white kurta and prayer cap sits in a brown armchair reading a large book, while a little girl in a pink hijab and pink outfit sits on his lap"
+    },
+    {
+      "id": "grandfather-with-cup",
+      "source": "grandfather-with-cup.png",
+      "label": "Grandfather with a cup of tea",
+      "alt": "The same grandfather alone in his brown armchair, holding a white teacup in one hand"
+    },
+    {
+      "id": "woman-with-tea-tray",
+      "source": "woman-with-tea-tray.png",
+      "label": "Woman carrying a tea tray",
+      "alt": "A woman in a pink dupatta and a blue embroidered kurta carries a wooden tray holding three white teacups"
+    }
+  ]
+}

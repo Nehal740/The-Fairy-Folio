@@ -1,0 +1,43 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "story-scenes-home-and-market",
+  "category": "character-design",
+  "projectType": "Story scenes",
+  "title": "Story Scenes: Home & Market",
+  "featured": true,
+  "sortOrder": 50,
+  "description": "A sequence of warm period scenes: a grandmother and a boy beside a bedside lamp, a father figure kissing a boy's forehead on a green rug, a bustling cloth market, and two moments of a boy being given a gold coin.",
+  "style": "Painterly story scenes with torn edges",
+  "images": [
+    {
+      "id": "grandmother-and-boy",
+      "source": "grandmother-and-boy.png",
+      "label": "Grandmother and the boy",
+      "alt": "An elderly woman with glasses and a red headscarf sits on a bed with a cane beside a glowing lamp, while a boy in white clothes and a cap stands in front of her"
+    },
+    {
+      "id": "forehead-kiss",
+      "source": "forehead-kiss.png",
+      "label": "A kiss on the forehead",
+      "alt": "A man in a turban kisses a boy on the forehead on a green patterned rug, while a woman in cream stands beside them"
+    },
+    {
+      "id": "cloth-market",
+      "source": "cloth-market.png",
+      "label": "At the cloth market",
+      "alt": "A woman in a purple veil looks at fabrics at a market stall while a boy holds a piece of cloth and a turbaned man rests a hand on his shoulder"
+    },
+    {
+      "id": "coin-at-home",
+      "source": "coin-at-home.png",
+      "label": "A gold coin at home",
+      "alt": "A woman in a green dress and orange headscarf sits on the floor of a wooden room and places a gold coin against a boy's chest"
+    },
+    {
+      "id": "coin-at-the-window",
+      "source": "coin-at-the-window.png",
+      "label": "A gold coin at the window",
+      "alt": "A boy in green receives a gold coin from a turbaned man while a woman stands beside them, with a crescent moon and a night-time city seen through the window"
+    }
+  ]
+}

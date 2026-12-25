@@ -8,7 +8,7 @@
 (function () {
   "use strict";
 
-  const CFG = window.FF_CONFIG, CATS = window.FF_CATEGORIES, PROJ = window.FF_PROJECTS,
+  const CFG = window.FF_CONFIG, CATS = window.FF_CATEGORIES, PROJ = visibleProjects(window.FF_PROJECTS),
         PRODS = window.FF_PRODUCTS, PROCESS = window.FF_PROCESS, FAQ = window.FF_FAQ,
         TESTI = window.FF_TESTIMONIALS || [];
 
@@ -17,6 +17,15 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const money = (n) => CFG.currency + Number(n).toFixed(2);
+  // Real artwork replaces sample entries: a category that has at least one real project hides its samples.
+  function visibleProjects(list) {
+    list = list || [];
+    const real = new Set(list.filter((p) => !p.sample).map((p) => p.cat));
+    return list.filter((p) => !p.sample || !real.has(p.cat));
+  }
+  // Real artwork that must be shown whole (books, cut-outs, scenes) instead of being cropped to fill a card.
+  const whole = (p) => !!(p.book || p.fit);
+  const realIn = (slug) => PROJ.find((p) => p.cat === slug && !p.sample && p.images && p.images.length);
   const cat = (slug) => CATS.find((c) => c.slug === slug);
   const proj = (id) => PROJ.find((p) => p.id === id);
   const prod = (id) => PRODS.find((p) => p.id === id);
@@ -45,13 +54,17 @@
   }
 
   /* ---------------- imagery ---------------- */
-  function imageHtml(item, kind, i = 0, isProduct = false) {
+  function imageHtml(item, kind, i = 0, sizes) {
     const real = item.images && item.images[i];
     const name = item.title || item.name;
-    if (real) return `<img src="${esc(real)}" alt="${esc(name)}${item.alt ? " — " + esc(item.alt) : ""}" loading="lazy">`;
+    if (real) {
+      const alt = (item.alts && item.alts[i]) || (name + (item.alt ? " — " + item.alt : ""));
+      const ss = item.srcsets && item.srcsets[i], d = item.dims && item.dims[i];
+      return `<img src="${esc(real)}" alt="${esc(alt)}"${ss ? ` srcset="${esc(ss)}" sizes="${esc(sizes || "(max-width: 900px) 92vw, 640px")}"` : ""}${d ? ` width="${d[0]}" height="${d[1]}"` : ""} loading="lazy" decoding="async">`;
+    }
     return window.FF_ART(kind, item.id + "-" + i, `Placeholder artwork for ${name}`);
   }
-  const projectImg = (p, i = 0) => imageHtml(p, cat(p.cat).kind, i);
+  const projectImg = (p, i = 0, sizes) => imageHtml(p, cat(p.cat).kind, i, sizes);
   const productImg = (p) => window.FF_ART(p.art, p.id, `Mock-up artwork for ${p.name}`);
 
   /* ---------------- cards ---------------- */
@@ -66,9 +79,10 @@
     return `<article class="card reveal">
       <div class="badges">${p.sample ? '<span class="tag tag--sample">Sample</span>' : ""}${p.featured ? '<span class="tag tag--rose">Featured</span>' : ""}</div>
       ${favBtn("p:" + p.id, p.title)}
-      <div class="thumb">${projectImg(p)}</div>
+      <div class="thumb${whole(p) ? " thumb--book" : ""}">${projectImg(p, 0, "(max-width: 700px) 90vw, 380px")}</div>
       <div class="body">
         <h3><a href="#/project/${p.id}">${esc(p.title)}</a></h3>
+        ${p.book && (p.book.author || (p.book.illustrators && p.book.illustrators.length)) ? `<p class="byline">${[p.book.author ? "Written by " + esc(p.book.author) : "", p.book.illustrators && p.book.illustrators.length ? "Illustrated by " + esc(p.book.illustrators.join(", ")) : ""].filter(Boolean).join(" · ")}</p>` : ""}
         <p>${esc(p.desc)}</p>
         <div class="card-meta"><span class="tag">${esc(c.name)}</span><span class="tag tag--rose">${esc(p.type)}</span></div>
       </div></article>`;
@@ -89,7 +103,7 @@
 
   function catCard(c) {
     return `<a class="cat-card reveal" href="#/category/${c.slug}">
-      <div class="thumb">${window.FF_ART(c.kind, c.slug, "")}</div>
+      ${(() => { const r = realIn(c.slug); return r ? `<div class="thumb thumb--book">${projectImg(r, 0, "(max-width: 700px) 90vw, 380px")}</div>` : `<div class="thumb">${window.FF_ART(c.kind, c.slug, "")}</div>`; })()}
       <div class="body"><h3>${c.icon} ${esc(c.name)}</h3><p>${esc(c.short)}</p><span class="arrow-link">Explore →</span></div></a>`;
   }
 
@@ -182,7 +196,7 @@
           <div><span class="eyebrow">${c.icon} Service hub</span><h1>${esc(c.name)}</h1><p class="lead">${esc(c.intro)}</p>
             <ul class="checklist">${c.covers.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
             <div class="hero-actions"><a class="btn btn--primary" href="#/contact?category=${c.slug}">Enquire about this service</a></div></div>
-          <div class="art-wrap">${window.FF_ART(c.kind, c.slug, c.name + " illustration")}</div>
+          ${(() => { const r = realIn(slug); return r ? `<div class="art-wrap art-wrap--real">${projectImg(r, Math.min(2, r.images.length - 1), "(max-width: 900px) 92vw, 560px")}</div>` : `<div class="art-wrap">${window.FF_ART(c.kind, c.slug, c.name + " illustration")}</div>`; })()}
         </div></div></section>
       <section class="section"><div class="container">
         <div class="toolbar" id="hubToolbar">
@@ -225,6 +239,7 @@
     const p = proj(id); if (!p) return pages.notFound();
     const c = cat(p.cat);
     const n = 3;
+    const count = (p.images || []).length, multi = whole(p) && count > 1;
     const related = [...PROJ.filter((x) => x.cat === p.cat && x.id !== p.id).slice(0, 2),
       ...PROJ.filter((x) => x.cat !== p.cat && x.featured).slice(0, 2)].slice(0, 4);
     const list = (arr) => `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
@@ -233,13 +248,20 @@
       html: `
       <section class="page-head"><div class="container">
         ${crumbs([{ label: "Home", href: "#/" }, { label: c.name, href: "#/category/" + c.slug }, { label: p.title }])}
-        <span class="eyebrow">${esc(c.name)} · ${esc(p.type)}</span><h1 style="font-size:clamp(1.9rem,4vw,3rem)">${esc(p.title)}</h1></div></section>
+        <span class="eyebrow">${esc(c.name)} · ${esc(p.type)}</span><h1 style="font-size:clamp(1.9rem,4vw,3rem)">${esc(p.title)}</h1>${p.book && p.book.subtitle ? `<p class="lead book-sub">${esc(p.book.subtitle)}</p>` : ""}</div></section>
       <section class="section"><div class="container detail">
         <div>
-          <button type="button" class="gallery-main" id="galleryMain" aria-label="Open larger view of image 1">${projectImg(p, 0)}</button>
-          <div class="thumbs" id="thumbs" role="group" aria-label="Project images">
-            ${Array.from({ length: Math.max(n, (p.images || []).length) }, (_, i) =>
-              `<button type="button" data-i="${i}" aria-current="${i === 0}" aria-label="View image ${i + 1}">${projectImg(p, i)}</button>`).join("")}
+          <div class="gallery-stage">
+            <button type="button" class="gallery-main${whole(p) ? " is-book" : ""}" id="galleryMain" aria-label="Open larger view of image 1">${projectImg(p, 0, "(max-width: 900px) 92vw, 720px")}</button>
+            ${multi ? `<button type="button" class="gallery-nav gallery-nav--prev" id="galPrev" aria-label="Previous image">‹</button>
+            <button type="button" class="gallery-nav gallery-nav--next" id="galNext" aria-label="Next image">›</button>
+            <span class="gallery-count" id="galCount" aria-hidden="true">1 / ${count}</span>` : ""}
+          </div>
+          ${p.labels ? `<p class="gallery-caption" id="galleryCap" aria-live="polite">${esc(p.labels[0])}</p>` : ""}
+          ${multi && whole(p) ? '<p class="gallery-hint">Swipe or use the arrows to browse</p>' : ""}
+          <div class="thumbs${whole(p) ? " thumbs--book" : ""}${whole(p) && count > 6 ? " thumbs--scroll" : ""}" id="thumbs" role="group" aria-label="Project images">
+            ${Array.from({ length: whole(p) ? (p.images || []).length : Math.max(n, (p.images || []).length) }, (_, i) =>
+              `<button type="button" data-i="${i}" aria-current="${i === 0}" aria-label="View ${p.labels ? esc(p.labels[i]) : "image " + (i + 1)}">${projectImg(p, i, "90px")}</button>`).join("")}
           </div>
         </div>
         <aside class="detail-side">
@@ -247,32 +269,57 @@
           <p class="lead" style="margin-bottom:10px">${esc(p.desc)}</p>
           <ul class="meta-list">
             <li><b>Category</b><span>${esc(c.name)}</span></li>
-            <li><b>Project type</b><span>${esc(p.type)}</span></li>
-            <li><b>Style</b><span>${esc(p.style)}</span></li>
+            <li><b>${p.book ? "Format" : "Project type"}</b><span>${esc(p.type)}</span></li>
+            ${p.book ? `${p.book.author ? `<li><b>Written by</b><span>${esc(p.book.author)}</span></li>` : ""}
+            ${p.book.illustrators && p.book.illustrators.length ? `<li><b>Illustrated by</b><span>${esc(p.book.illustrators.join(", "))}</span></li>` : ""}
+            ${p.book.publisher ? `<li><b>Published by</b><span>${esc(p.book.publisher)}</span></li>` : ""}
+            ${p.book.isbn ? `<li><b>ISBN</b><span>${esc(p.book.isbn)}</span></li>` : ""}` : ""}
+            ${p.style ? `<li><b>Style</b><span>${esc(p.style)}</span></li>` : ""}
             ${p.client ? `<li><b>Client</b><span>${esc(p.client)}</span></li>` : ""}
             ${p.tools && p.tools.length ? `<li><b>Tools used</b><span>${esc(p.tools.join(", "))}</span></li>` : ""}
           </ul>
           <div class="detail-actions">
-            <a class="btn btn--primary" href="#/contact?category=${p.cat}&project=${p.id}">Enquire about similar work</a>
+            <a class="btn btn--primary" href="#/contact?category=${p.cat}&project=${p.id}">${p.book ? "Illustrate your book with us" : p.fit ? "Commission similar artwork" : "Enquire about similar work"}</a>
             <button class="btn btn--ghost" type="button" data-bm="p:${p.id}" aria-pressed="${isBm("p:" + p.id)}" id="detailBm">${isBm("p:" + p.id) ? "♥ Saved" : "♡ Save"}</button>
           </div>
         </aside>
       </div></section>
-      <section class="section section--cream"><div class="container grid grid--3">
+      ${p.brief || p.approach || (p.deliverables && p.deliverables.length) ? `<section class="section section--cream"><div class="container grid grid--3">
         ${p.brief ? `<div class="value-card reveal"><h3>The brief</h3><p>${esc(p.brief)}</p></div>` : ""}
         ${p.approach ? `<div class="value-card reveal"><h3>Creative approach</h3><p>${esc(p.approach)}</p></div>` : ""}
         ${p.deliverables && p.deliverables.length ? `<div class="value-card reveal"><h3>Deliverables</h3>${list(p.deliverables)}</div>` : ""}
-      </div></section>
+      </div></section>` : ""}
       <section class="section"><div class="container"><div class="section-head"><h2>Related work</h2><p class="lead">More from this service and across the folio.</p></div>
         <div class="grid grid--cards">${related.map(projectCard).join("")}</div></div></section>`,
       after() {
         const main = $("#galleryMain"); let cur = 0;
         const show = (i) => {
-          cur = i; main.innerHTML = projectImg(p, i); main.setAttribute("aria-label", "Open larger view of image " + (i + 1));
-          $$("#thumbs button").forEach((b) => b.setAttribute("aria-current", +b.dataset.i === i));
+          if (count) i = (i + count) % count;
+          cur = i; main.innerHTML = projectImg(p, i, "(max-width: 900px) 92vw, 720px"); main.setAttribute("aria-label", "Open larger view of " + (p.labels ? p.labels[i] : "image " + (i + 1)));
+          const cap = $("#galleryCap"); if (cap && p.labels) cap.textContent = p.labels[i];
+          const num = $("#galCount"); if (num) num.textContent = (i + 1) + " / " + count;
+          const strip = $("#thumbs");
+          $$("#thumbs button").forEach((b) => {
+            const on = +b.dataset.i === i; b.setAttribute("aria-current", on);
+            if (on && strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2, behavior: "smooth" });
+          });
         };
         $("#thumbs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) show(+b.dataset.i); });
-        main.addEventListener("click", () => openLightbox(projectImg(p, cur), main));
+        const prev = $("#galPrev"), next = $("#galNext");
+        if (prev) prev.addEventListener("click", () => show(cur - 1));
+        if (next) next.addEventListener("click", () => show(cur + 1));
+        // Swipe left/right on touch screens and trackpads; arrow keys when the picture has focus.
+        let sx = null, sy = 0, swiped = false;
+        main.style.touchAction = "pan-y";
+        main.addEventListener("pointerdown", (e) => { sx = e.clientX; sy = e.clientY; swiped = false; });
+        main.addEventListener("pointerup", (e) => {
+          if (sx == null) return; const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+          if (multi && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; show(cur + (dx < 0 ? 1 : -1)); }
+        });
+        main.addEventListener("pointercancel", () => { sx = null; });
+        main.addEventListener("dragstart", (e) => e.preventDefault());
+        main.addEventListener("keydown", (e) => { if (!multi) return; if (e.key === "ArrowRight") { e.preventDefault(); show(cur + 1); } else if (e.key === "ArrowLeft") { e.preventDefault(); show(cur - 1); } });
+        main.addEventListener("click", () => { if (swiped) { swiped = false; return; } openLightbox(projectImg(p, cur, "100vw"), main); });
       }
     };
   };
@@ -396,6 +443,7 @@
         <div class="value-card reveal"><div class="ico">🤝</div><h3>Collaborators</h3><p>Writers, designers and creatives interested in project-based partnerships.</p></div></div>
         <div class="notice" style="margin-top:30px"><strong>Current openings:</strong> there are no listed openings right now. Send a general expression of interest below and we'll keep it in mind.</div>
       </div></section>
+      <section class="section" id="lmsCatalogSection" aria-labelledby="lmsCatalogTitle"><div class="container"><div id="lmsCatalog"></div></div></section>
       <section class="section section--cream"><div class="container contact-layout">
         <div class="form-card"><h2>Express your interest</h2>
           <form id="careerForm" novalidate data-kind="careers">
@@ -412,7 +460,7 @@
           </form></div>
         <aside class="info-card"><h3>What we look for</h3><ul><li>✦ A strong, consistent portfolio</li><li>✦ Reliable communication</li><li>✦ A collaborative attitude</li><li>✦ Curiosity and willingness to learn</li></ul></aside>
       </div></section>`,
-    after() { bindForm($("#careerForm"), $("#careerStatus"), "Careers interest — The Fairy Folio"); }
+    after() { bindForm($("#careerForm"), $("#careerStatus"), "Careers interest — The Fairy Folio"); if (window.FF_LMS) window.FF_LMS.mountCatalog($("#lmsCatalog")); }
   });
 
   pages.contact = (query) => {
@@ -662,12 +710,14 @@
     if (!a) page = pages.home();
     else if (a === "category") page = pages.category(b);
     else if (a === "project") page = pages.project(b);
+    else if (window.FF_LMS && window.FF_LMS.owns(a)) page = window.FF_LMS.page(parts, query);
     else if (Object.prototype.hasOwnProperty.call(pages, a) && !["notFound", "home", "category", "project"].includes(a)) page = pages[a](query);
     else page = pages.notFound();
 
     const main = $("#main"); const y = window.scrollY;
     main.innerHTML = page.html; document.title = page.title;
     if (page.after) page.after();
+    if (window.FF_LMS) window.FF_LMS.afterRoute();
     revealAll();
     $$("[data-nav]").forEach((l) => l.removeAttribute("aria-current"));
     const navKey = !a ? "home" : (["shop", "cart"].includes(a) ? "shop" : a);
@@ -730,10 +780,39 @@
     // build nav + footer from data
     $("#ddMenu").innerHTML = `<div class="dd-inner">` + CATS.map((c) => `<a href="#/category/${c.slug}">${c.icon} ${esc(c.name)}</a>`).join("") + `</div>`;
     $("#footCats").innerHTML = CATS.map((c) => `<li><a href="#/category/${c.slug}">${esc(c.name)}</a></li>`).join("");
-    $("#footContact").innerHTML = `<li>✉️ <a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a></li>` +
-      CFG.socials.map((s) => `<li><a href="${esc(s.href)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("") +
-      `<li><a href="#/contact">Project enquiry form</a></li>`;
-    $("#yr").textContent = new Date().getFullYear();
+    const socialLinks = CFG.socials.map((s) =>
+  `<a href="${esc(s.href)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}" style="display:inline-flex; align-items:center; gap:5px; margin-left:12px;">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+    </svg>
+    ${esc(s.label)}
+  </a>`
+).join("");
+
+
+$("#footContact").innerHTML =
+  `<li style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
+    <span style="width:22px; min-width:22px; display:inline-flex; justify-content:center; align-items:center;">✉</span>
+    <a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a>
+  </li>` +
+  CFG.socials.map((s) => `
+    <li style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
+      <span style="width:22px; min-width:22px; display:inline-flex; justify-content:center; align-items:center;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+        </svg>
+      </span>
+      <a href="${esc(s.href)}" target="_blank" rel="noopener">${esc(s.label)}</a>
+    </li>
+  `).join("") +
+  `<li style="margin-top:8px;">
+    <a href="#/contact">Project enquiry form</a>
+  </li>`;
+
 
     // dropdown + mobile menu
     $("#ddBtn").addEventListener("click", (e) => { e.stopPropagation(); const o = $("#navDd").classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded", o); });
@@ -799,6 +878,12 @@
     window.addEventListener("storage", (e) => { if (e.key === "ff_cart" || e.key === "ff_bookmarks") { bookmarks = store.get("ff_bookmarks", []); cart = store.get("ff_cart", {}); updateBadges(); } });
   }
 
+  /* ---------------- helpers shared with the learning platform (js/lms/*.js) ---------------- */
+  window.FF = { $, $$, esc, toast, crumbs, openModal, closeOverlay, setMenu, revealAll };
+
   /* ---------------- boot ---------------- */
   document.addEventListener("DOMContentLoaded", () => { wire(); updateBadges(); route(); initScroll(); initSplash(); });
 })();
+
+
+

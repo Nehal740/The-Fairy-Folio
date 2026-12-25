@@ -12,11 +12,13 @@
   <meta property="og:title" content="The Fairy Folio — Where Imagination Meets Creativity">
   <meta property="og:description" content="Professional illustration agency for authors, publishers, brands and couples worldwide.">
   <meta property="og:image" content="assets/img/logo.png">
-  <script>document.documentElement.classList.add("js","splash-on");</script>
+  <script src="js/boot.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/lms.css">
+  <link rel="stylesheet" href="css/elements.css">
 </head>
 <body>
   <!-- ============ SPLASH SCREEN ============ -->
@@ -64,11 +66,12 @@
         </div>
         <a href="#/shop" data-nav="shop">Shop</a>
         <a href="#/about" data-nav="about">About Us</a>
-        <a href="#/careers" data-nav="careers">Careers</a>
+        <a href="#/careers" data-nav="careers">Careers &amp; Courses</a>
         <a href="#/contact" data-nav="contact">Contact Us</a>
         <div class="drawer-extra">
           <a href="#/bookmarks" class="drawer-pill">♡ Bookmarks <span class="badge-inline" data-bm-count hidden>0</span></a>
           <a href="#/cart" class="drawer-pill">🛒 Cart <span class="badge-inline" data-cart-count hidden>0</span></a>
+          <a href="#/dashboard" class="drawer-pill" data-account-link>👤 Account</a>
         </div>
         <a class="btn btn--primary drawer-cta" href="#/contact">Start a Project</a>
       </nav>
@@ -78,6 +81,9 @@
         <button class="icon-btn" id="searchBtn" type="button" aria-label="Open search" title="Search (press /)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
         </button>
+        <a class="icon-btn" href="#/dashboard" id="acctBtn" data-account-link aria-label="Sign in or open your account" title="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>
+        </a>
         <a class="icon-btn hide-sm" href="#/bookmarks" aria-label="Bookmarks" title="Bookmarks">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.2 8.5 3 5 6.4 5c2 0 3.5 1.1 4.3 2.5h2.6C14.1 6.1 15.6 5 17.6 5 21 5 22.8 8.5 21.2 11.9 19 16.4 12 21 12 21z"/></svg>
           <span class="badge-count" id="bmCount" hidden>0</span>
@@ -121,6 +127,14 @@
             <li><a href="#/about">About Us</a></li>
             <li><a href="#/careers">Careers &amp; Internships</a></li>
             <li><a href="#/contact">Contact Us</a></li>
+          </ul>
+          <h3 style="margin-top:18px">Learning &amp; legal</h3>
+          <ul>
+            <li><a href="#/privacy">Privacy Policy</a></li>
+            <li><a href="#/terms">Terms &amp; Conditions</a></li>
+            <li><a href="#/refund-policy">Refund Policy</a></li>
+            <li><a href="#/course-policy">Course Policy</a></li>
+            <li><a href="#/certificate-policy">Certificate Policy</a></li>
           </ul>
         </div>
         <div>
@@ -183,7 +197,15 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/data.js"></script>
+  <script src="js/portfolio-data.js"></script>
   <script src="js/art.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/elements.js"></script>
+  <script src="js/lms/core.js"></script>
+  <script src="js/lms/catalog.js"></script>
+  <script src="js/lms/auth.js"></script>
+  <script src="js/lms/student.js"></script>
+  <script src="js/lms/admin.js"></script>
+  <script src="js/lms/legal.js"></script>
 </body>
 </html>

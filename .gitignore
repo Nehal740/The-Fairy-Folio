@@ -1,0 +1,5 @@
+node_modules/
+server/.env
+server/storage/*
+!server/storage/.gitkeep
+*.log

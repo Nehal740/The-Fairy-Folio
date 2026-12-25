@@ -1,0 +1,31 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "everyday-scenes",
+  "category": "character-design",
+  "projectType": "Story scenes",
+  "title": "Everyday Scenes",
+  "featured": false,
+  "sortOrder": 40,
+  "description": "Three storybook scenes with hand-torn edges: neighbours building a birdhouse in a spring garden, two men embracing on a stage in front of red curtains, and two boys exchanging letters carried by a pigeon.",
+  "style": "Storybook scenes with torn-paper edges",
+  "images": [
+    {
+      "id": "garden-birdhouse",
+      "source": "garden-birdhouse.png",
+      "label": "Garden birdhouse",
+      "alt": "A man on a ladder fixes a yellow birdhouse to a tree, a woman in a hijab holds a nest, and another man tends a bird bath in front of a lilac house"
+    },
+    {
+      "id": "stage-embrace",
+      "source": "stage-embrace.png",
+      "label": "Embrace on stage",
+      "alt": "Two men in kurtas hug at a wooden podium on a stage with deep red curtains, with the silhouettes of an audience in front"
+    },
+    {
+      "id": "letters-and-pigeon",
+      "source": "letters-and-pigeon.png",
+      "label": "Letters and the pigeon",
+      "alt": "Two boys at wooden desks: one writes a letter with a quill, the other reads one, while a grey pigeon carrying a letter flies between them"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "story-scenes-learning-and-effort",
+  "category": "character-design",
+  "projectType": "Story scenes",
+  "title": "Story Scenes: Learning & Effort",
+  "featured": false,
+  "sortOrder": 60,
+  "description": "Scenes about learning and hard work: a teacher guiding a boy through an open book in a stone hall, a stern man scolding a sleeper, a boy being pointed out in front of onlookers, and a boy carrying a heavy sack on his back.",
+  "style": "Painterly story scenes with torn edges",
+  "images": [
+    {
+      "id": "teaching",
+      "source": "teaching.png",
+      "label": "The lesson",
+      "alt": "A turbaned man sits at a low table showing a boy an open book in a stone hall with arched windows and bookshelves"
+    },
+    {
+      "id": "no-sleeping",
+      "source": "no-sleeping.png",
+      "label": "No sleeping!",
+      "alt": "A turbaned man points sternly at a man asleep in bed under a no-sleeping sign, with a wall clock above"
+    },
+    {
+      "id": "pointing",
+      "source": "pointing.png",
+      "label": "Pointed out",
+      "alt": "A turbaned man in an orange robe points at a boy in a yellow robe while other characters look on in a patterned room"
+    },
+    {
+      "id": "heavy-sack",
+      "source": "heavy-sack.png",
+      "label": "The heavy sack",
+      "alt": "A boy in a yellow robe carries a huge cloth sack on his shoulders, sweating from the effort"
+    }
+  ]
+}

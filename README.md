@@ -1,3 +1,30 @@
+# The Fairy Folio — Website + Learning Platform
+
+> **v2.0** adds a Career & Internship **Learning Platform** (accounts, courses, lessons, quizzes, assignments, coupons, certificates, admin console) to the existing site **without changing its design**. The original static site still works exactly as before; the learning features need the small Node/PostgreSQL server in `server/`.
+
+## v2.1 — Storybook elements
+- `assets-src/elements/` holds the 12 original 3500–5000 px PNG elements (untouched, not served).
+- `assets/img/elements/` holds trimmed 256 px and 512 px WebP versions used by the site.
+- `js/elements.js` + `css/elements.css` add the decoration layer: elements sit in the side gutters of the home, about, service-hub and shop pages (wide screens only), plus two accents beside the hero logo. They are `aria-hidden`, non-interactive, still when reduced motion is on, and removable by deleting those two files and their tags in `index.html`.
+
+## v2.2 — Real artwork: books in the portfolio
+- First book added: **Places Allah Loves** (home page featured card, Children's Book Illustration hub, full book page with credits and gallery).
+- Real work replaces samples: a category that has real projects no longer shows its sample entries.
+- Adding more books: see `docs/PORTFOLIO_GUIDE.md`. Items still needing your input: `docs/PORTFOLIO_REVIEW_LIST.md`.
+- New database tables (`server/migrations/002_portfolio.sql`), `npm run import:portfolio`, and a public read API at `/api/portfolio/projects`.
+
+## Quick start — the learning platform
+```bash
+cd server && cp .env.example .env && npm install && npm run migrate
+ADMIN_EMAIL=you@example.com ADMIN_PASSWORD='long-unique-password' npm run create-admin
+npm run seed:demo      # optional sample course (no videos)
+npm run dev            # open http://localhost:3000
+```
+Full guide: `docs/DEPLOYMENT.md` · API: `docs/API.md` · roles: `docs/ROLES_AND_PERMISSIONS.md` · payments: `docs/PAYMENTS_BANK_ALFALAH.md` · **what you must still do: `docs/OWNER_ACTION_LIST.md`** · test results: `docs/LMS_TEST_REPORT.md`.
+Where things are: `server/` (API + migrations + tests), `js/lms/` (student, admin & public pages), `css/lms.css` (uses the existing design tokens only). The static site (`index.html`) still opens by double-click or Live Server; LMS pages then show a friendly "server isn't running" message.
+
+---
+
 # The Fairy Folio — Illustration Agency Website
 
 **Tagline:** Where Imagination Meets Creativity
@@ -105,3 +132,23 @@ Current Chrome, Edge, Firefox and Safari. (Uses ES2015+, CSS Grid, `Intersection
 ## 9. Suggested next steps
 
 Add real portfolio images → set email & socials → connect a form service → deploy (GitHub Pages / Netlify / Vercel: just upload the folder) → record the demo video.
+
+## v2.3 — Character Design cards + swipe gallery
+- New manifests folder: `content/portfolio/projects/*.json` (non-book work). Run `python tools/build_portfolio.py` then `npm run import:portfolio`.
+- Cut-out artwork is auto-trimmed of empty canvas (originals untouched) and shown whole, never cropped.
+- Project galleries now swipe (touch / mouse drag), have arrows, a counter, keyboard arrows and a scrolling thumbnail strip.
+- DB import file renamed to `projects.generated.json`.
+
+## v2.4 — two more children's books
+- Added `i-am-loved` (with credits, publisher, ISBN printed on the book) and `ek-thi-maano` manifests in `content/portfolio/books/`.
+- New migration `003_book_isbn.sql` (ISBN column). `npm run import:portfolio` applies it and imports the books; publisher websites are stored unverified.
+- Book cards/detail pages now show only the credits that actually exist.
+
+## v2.5
+- Added the children's book **What A Waste, Hasan!** (16 pages).
+- I Am Loved ISBN corrected to the barcode value 978-627-7685-84-3 (see docs/PORTFOLIO_REVIEW_LIST.md).
+- Added the Arabic reader **My Beautiful Family** (18 pages).
+- Added the Urdu picture book **Burger Ki Gadbad** (15 images).
+
+## v2.6
+Book Cover Design category now holds 8 real cover cards (front + back each), built from `content/portfolio/books/cover-*.json`. Backend tests 51/51, e2e 108/108, LMS UI 39/39 (Chromium, PostgreSQL 16 sandbox).

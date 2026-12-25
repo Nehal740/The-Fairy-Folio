@@ -1,0 +1,38 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "animal-friends",
+  "category": "character-design",
+  "projectType": "Animal characters",
+  "title": "Animal Friends",
+  "featured": false,
+  "sortOrder": 30,
+  "description": "A small menagerie of animal characters: a soft brown rabbit with a white chest, a spotted puppy begging for a piece of flatbread, and a large forest gathering of lion, fox, elephants, rhino, wolves, goats, monkeys and birds under a banyan tree.",
+  "style": "Painterly children's-book animals",
+  "images": [
+    {
+      "id": "rabbit",
+      "source": "rabbit.png",
+      "label": "Brown rabbit",
+      "alt": "A brown rabbit with a white chest and a pink inner ear sits upright on a cream background",
+      "crop": [
+        0.3,
+        0.2,
+        0.92,
+        0.93
+      ]
+    },
+    {
+      "id": "puppy-and-roti",
+      "source": "puppy-and-roti.png",
+      "label": "Puppy and the flatbread",
+      "alt": "A hand in a blue sleeve holds out a round flatbread to an excited orange, white and brown puppy standing on a tuft of grass with its tail wagging"
+    },
+    {
+      "id": "forest-gathering",
+      "source": "forest-gathering.png",
+      "label": "Forest gathering",
+      "alt": "A lion sits on a rock under a huge banyan tree, with a fox, elephants, a rhino, wolves, white goats, monkeys and birds gathered around him",
+      "trim": false
+    }
+  ]
+}

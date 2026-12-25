@@ -1,0 +1,67 @@
+/* The Fairy Folio — storybook decoration layer (see js/elements.js) */
+.ff-has-deco { position: relative; }
+.ff-has-deco > .container { position: relative; z-index: 1; }
+.ff-deco { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; display: none; }
+/* Show only when the side gutters are wide enough for the artwork to sit clear of the content. */
+@media (min-width: 1400px) { .ff-deco { display: block; } }
+.ff-deco img {
+  position: absolute; top: var(--top, 10%);
+  width: min(calc(clamp(72px, 7.2vw, 128px) * var(--k, 1)), calc((100vw - var(--max, 1200px)) / 2 - 40px)); height: auto; aspect-ratio: var(--aspect, 1);
+  max-width: none; user-select: none; -webkit-user-drag: none;
+  opacity: .92; filter: drop-shadow(0 10px 14px rgba(107, 80, 131, .18));
+  transform: translate3d(0, var(--py, 0px), 0) rotate(var(--rot, 0deg));
+  transition: transform .25s linear;
+  animation: ffDecoBob 7s ease-in-out infinite; animation-delay: inherit;
+}
+.ff-deco--l img { left: 14px; }
+.ff-deco--r img { right: 14px; }
+@keyframes ffDecoBob { 0%, 100% { margin-top: 0; } 50% { margin-top: -10px; } }
+@media (prefers-reduced-motion: reduce) {
+  .ff-deco img { animation: none; transition: none; transform: rotate(var(--rot, 0deg)); }
+}
+@media print { .ff-deco { display: none !important; } }
+
+/* Hero accents: two supplied elements orbit the hero logo; hidden on small screens. */
+.hero-art .ff-hero-el { position: absolute; z-index: 2; pointer-events: none; height: auto; filter: drop-shadow(0 8px 12px rgba(107, 80, 131, .2)); animation: float 6s ease-in-out infinite; }
+.hero-art .ff-hero-el--a { width: clamp(54px, 9%, 84px); top: 2%; right: 4%; animation-delay: -1.2s; transform-origin: center; }
+.hero-art .ff-hero-el--b { width: clamp(46px, 8%, 72px); bottom: 4%; left: 2%; animation-delay: -3s; }
+@media (max-width: 520px) { .hero-art .ff-hero-el--b { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-art .ff-hero-el { animation: none; } }
+
+/* ---- Real book artwork (portfolio) ---- */
+.card .thumb--book, .cat-card .thumb--book { position: relative; aspect-ratio: 1 / 1; background: radial-gradient(120% 120% at 30% 20%, var(--cream), var(--blush)); }
+.card .thumb--book img, .cat-card .thumb--book img { position: absolute; inset: 0; box-sizing: border-box; width: 100%; height: 100%; object-fit: contain; padding: 38px 16px 16px; filter: drop-shadow(0 12px 16px rgba(74, 51, 88, .28)); }
+.card:hover .thumb--book img, .cat-card:hover .thumb--book img { transform: scale(1.03); }
+.card .byline { font-size: .82rem; font-weight: 700; color: var(--purple-deep, #6b5083); margin: -2px 0 8px; }
+.book-sub { margin: 6px 0 0; font-style: italic; }
+.gallery-main.is-book { background: radial-gradient(120% 120% at 30% 20%, var(--cream), var(--blush)); max-height: 72vh; }
+.gallery-main.is-book img { object-fit: contain; }
+.gallery-caption { margin: 10px 2px 0; font-weight: 800; font-size: .9rem; color: var(--ink-soft); }
+.thumbs { flex-wrap: wrap; }
+.thumbs--book button { background: var(--cream); }
+.thumbs--book img { object-fit: contain; }
+.hub-head .art-wrap--real { position: relative; background: radial-gradient(120% 120% at 30% 20%, var(--cream), var(--blush)); }
+.hub-head .art-wrap--real img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+
+/* ---- Swipeable gallery (books, character sets, props) ---- */
+.gallery-stage { position: relative; }
+.gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(255, 255, 255, .92); color: var(--purple-deep, #6b5083); font-size: 1.7rem; line-height: 1; display: grid; place-items: center; padding: 0 0 4px;
+  box-shadow: 0 6px 16px rgba(74, 51, 88, .25); transition: transform .2s, background .2s; }
+.gallery-nav:hover { background: #fff; transform: translateY(-50%) scale(1.07); }
+.gallery-nav:focus-visible { outline: 3px solid var(--purple-deep, #6b5083); outline-offset: 2px; }
+.gallery-nav--prev { left: 10px; } .gallery-nav--next { right: 10px; }
+.gallery-count { position: absolute; right: 12px; bottom: 12px; z-index: 3; padding: 3px 11px; border-radius: 999px; font-size: .78rem; font-weight: 800;
+  background: rgba(74, 51, 88, .78); color: #fff; pointer-events: none; }
+.gallery-hint { margin: 2px 2px 0; font-size: .78rem; color: var(--ink-soft); opacity: .8; }
+.gallery-main.is-book { touch-action: pan-y; }
+.thumbs--scroll { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.thumbs--scroll button { flex: 0 0 auto; scroll-snap-align: center; }
+@media (max-width: 700px) { .gallery-nav { width: 38px; height: 38px; font-size: 1.45rem; } }
+@media (prefers-reduced-motion: reduce) { .gallery-nav { transition: none; } }
+.gallery-main img { -webkit-user-drag: none; user-select: none; }
+
+/* ---- Layout safety for wide galleries ---- */
+.detail > * { min-width: 0; }                       /* a scrolling thumbnail strip must never widen the grid column */
+.card .card-meta { flex-wrap: wrap; row-gap: 6px; }
+.card .card-meta .tag { white-space: nowrap; }

@@ -47,3 +47,7 @@ Re-run yourself: `pip install playwright && playwright install chromium && pytho
 8. Resize to mobile width / use device toolbar; open the menu (0:20)
 
 Record with OBS Studio, Win+G (Xbox Game Bar), or QuickTime; export as MP4.
+
+---
+## v2.0 — Learning platform
+See `docs/LMS_TEST_REPORT.md` for the automated suites (39 backend + 39 UI) and their coverage map. Manual checks to repeat on your own server: register → enrol with a 100% coupon → complete a reading lesson → pass a quiz → submit and approve an assignment → pass the final → request a certificate → admin records payment → download PDF → open the public verify page → revoke and re-check.

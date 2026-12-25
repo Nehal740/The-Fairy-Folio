@@ -1,0 +1,25 @@
+{
+  "_note": "Character artwork supplied by the studio. No author, illustrator, client or story title was given with these files, so none is shown (see docs/PORTFOLIO_REVIEW_LIST.md).",
+  "slug": "little-ones",
+  "category": "character-design",
+  "projectType": "Character set",
+  "title": "Little Ones",
+  "featured": false,
+  "sortOrder": 20,
+  "description": "Two playful child characters in a bright, friendly style: a boy and a girl in a pink hijab sharing a rainbow beach ball, and a boy in a blue kurta sitting cross-legged as he lets golden birds fly from an open cage.",
+  "style": "Bright, friendly children's illustration, transparent cut-outs",
+  "images": [
+    {
+      "id": "ball-friends",
+      "source": "ball-friends.png",
+      "label": "A boy and a girl passing a ball",
+      "alt": "A boy in blue pyjamas hands a rainbow-coloured ball to a smiling girl in a pink hijab and pink outfit"
+    },
+    {
+      "id": "birds-from-the-cage",
+      "source": "birds-from-the-cage.png",
+      "label": "Boy releasing the golden birds",
+      "alt": "A boy in a white cap and blue kurta sits cross-legged holding an open cage while a flock of golden and orange birds flies out of it"
+    }
+  ]
+}
