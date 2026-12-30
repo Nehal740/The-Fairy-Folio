@@ -1,0 +1,91 @@
+{
+  "slug": "under-the-umbrella",
+  "category": "childrens-book",
+  "projectType": "Early reader",
+  "title": "Under the Umbrella",
+  "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+  "isbn": "978-627-7685-91-1",
+  "featured": true,
+  "sortOrder": 3,
+  "description": "Baba opens an umbrella, but can everyone fit under it? Mama, Hiba and Omar all get wet — until a gust of wind turns the umbrella inside out! A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice (the sounds t i n e w g s), a hidden-green-frog hunt and an after-reading trace-and-colour activity.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN from the barcode; check digit valid). Pages 5 and 7 not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Under the Umbrella: Baba struggles with an umbrella blown inside out in the rain"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover · Before reading",
+      "alt": "Inside front cover with before-reading prompts, word practice, tricky words, names and a reading guide"
+    },
+    {
+      "id": "p01-it-is-wet",
+      "source": "p01-it-is-wet.png",
+      "label": "Page 1 · It is wet.",
+      "alt": "Page 1: Baba walks in the rain under a yellow umbrella"
+    },
+    {
+      "id": "p02-mama-is-wet",
+      "source": "p02-mama-is-wet.png",
+      "label": "Page 2 · Mama is wet.",
+      "alt": "Page 2: Mama hurries through the rain in a dark blue abaya and grey hijab"
+    },
+    {
+      "id": "p03-mama-gets-in",
+      "source": "p03-mama-gets-in.png",
+      "label": "Page 3 · Mama gets in.",
+      "alt": "Page 3: Mama steps under the umbrella beside Baba"
+    },
+    {
+      "id": "p04-hiba-is-wet",
+      "source": "p04-hiba-is-wet.png",
+      "label": "Page 4 · Hiba is wet.",
+      "alt": "Page 4: Hiba in a yellow raincoat splashes in puddles while Baba and Mama share the umbrella"
+    },
+    {
+      "id": "p06-omar-is-wet",
+      "source": "p06-omar-is-wet.png",
+      "label": "Page 6 · Omar is wet.",
+      "alt": "Page 6: Omar in a striped shirt runs through puddles towards the family"
+    },
+    {
+      "id": "p08-wet-wet-wet",
+      "source": "p08-wet-wet-wet.png",
+      "label": "Page 8 · It is wet, wet, WET!",
+      "alt": "Page 8: the wind turns the umbrella inside out and the whole family gets soaked"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover · After reading",
+      "alt": "Inside back cover with talk-about-the-story questions, a trace-and-colour umbrella and credits"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with blurb, series list, publisher details and barcode"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

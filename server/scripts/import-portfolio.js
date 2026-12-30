@@ -13,5 +13,10 @@ const svc = require('../src/services/portfolio');
   await migrate();
   const n = await svc.importBooks(JSON.parse(fs.readFileSync(file, 'utf8')));
   console.log(`Imported ${n} portfolio project(s).`);
+  try {
+    const a = await require('../src/services/announcements').announceNewProjects();
+    if (a.announced) console.log(`Announcement email: ${a.announced} new project(s), ${a.sent}/${a.recipients} sent.`);
+    else if (a.skipped === 'SMTP not configured') console.log(`${a.pending} new project(s) will be announced by email once SMTP is configured.`);
+  } catch (e) { console.error('Announcement step failed (import itself succeeded):', e.message); }
   await db.close();
 })().catch((e) => { console.error(e.message); process.exit(1); });

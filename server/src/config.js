@@ -52,6 +52,16 @@ const config = {
     loginLockMinutes: int(env.LOGIN_LOCK_MINUTES, 15),
     resetTokenMinutes: int(env.RESET_TOKEN_MINUTES, 60),
     passwordMinLength: int(env.PASSWORD_MIN_LENGTH, 10),
+    verifyCodeMinutes: int(env.VERIFY_CODE_MINUTES, 15),
+    verifyMaxAttempts: int(env.VERIFY_MAX_ATTEMPTS, 5),
+    verifyResendSeconds: int(env.VERIFY_RESEND_SECONDS, 60),
+  },
+
+  announce: {
+    // Email subscribers when NEW portfolio projects are imported (npm run import:portfolio). Needs SMTP.
+    autoNewProjects: bool(env.ANNOUNCE_NEW_PROJECTS, true),
+    sendDelayMs: int(env.ANNOUNCE_SEND_DELAY_MS, 1500),   // gentle pace: Gmail allows ~500 emails/day
+    maxRecipients: int(env.ANNOUNCE_MAX_RECIPIENTS, 450),
   },
 
   mail: {

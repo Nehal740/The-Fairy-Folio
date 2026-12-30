@@ -1,0 +1,81 @@
+{
+  "slug": "kachhua-aur-khargosh",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "title": "Kachhua aur Khargosh",
+  "subtitle": "کچھوا اور خرگوش · ایک دفعہ کا ذکر ہے… · An Urdu story",
+  "isbn": "978-627-7685-99-7",
+  "featured": false,
+  "sortOrder": 99,
+  "description": "A rabbit and a tortoise race twice — once on land and once in the river — and learn that everyone has different strengths and that Allah made us different, so we should use our gifts to help each other instead of competing. An Urdu picture book.",
+  "_note": "Title, author and illustrator names are read from the Urdu cover; the English spelling is my transliteration (Fatima Amir, Maria Saeed, Rida Saqib) — please confirm. ISBN taken from the barcode (check digit valid). Pages 1 and 4 not supplied; the story continues after page 16 only if more pages exist.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover with the Urdu title: a rabbit and a tortoise in glasses sit on a country path in front of the tortoise-shell house"
+    },
+    {
+      "id": "p02-03",
+      "source": "p02-03.png",
+      "label": "Pages 2–3",
+      "alt": "Pages 2–3: a mother reads a storybook to two boys and a toddler sitting in a cardboard box"
+    },
+    {
+      "id": "p05",
+      "source": "p05.png",
+      "label": "Page 5",
+      "alt": "Page 5: the school bell rings and the tortoise walks home while the rabbit calls after him"
+    },
+    {
+      "id": "p06-07",
+      "source": "p06-07.png",
+      "label": "Pages 6–7",
+      "alt": "Pages 6–7: the rabbit challenges the tortoise to a race beside the river"
+    },
+    {
+      "id": "p08-09",
+      "source": "p08-09.png",
+      "label": "Pages 8–9",
+      "alt": "Pages 8–9: the rabbit runs ahead and wins the first race on land"
+    },
+    {
+      "id": "p10-11",
+      "source": "p10-11.png",
+      "label": "Pages 10–11",
+      "alt": "Pages 10–11: the worried rabbit paces his bedroom before the water race"
+    },
+    {
+      "id": "p12-13",
+      "source": "p12-13.png",
+      "label": "Pages 12–13",
+      "alt": "Pages 12–13: the water race, the tortoise rescues the rabbit and brings him home"
+    },
+    {
+      "id": "p14-15",
+      "source": "p14-15.png",
+      "label": "Pages 14–15",
+      "alt": "Pages 14–15: a wise owl teacher explains that everyone has different strengths"
+    },
+    {
+      "id": "p16",
+      "source": "p16.png",
+      "label": "Page 16",
+      "alt": "Page 16: the rabbit and the tortoise now work together as rescue helpers"
+    },
+    {
+      "id": "wrap",
+      "source": "wrap.png",
+      "label": "Full cover · back + front",
+      "alt": "Full cover wrap with the back-cover blurb, publisher details and barcode"
+    }
+  ],
+  "author": "Fatima Amir",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com"
+}

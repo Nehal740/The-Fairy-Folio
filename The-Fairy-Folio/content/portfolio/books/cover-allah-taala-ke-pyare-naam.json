@@ -1,0 +1,33 @@
+{
+  "slug": "cover-allah-taala-ke-pyare-naam",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Allah Ta’ala Ke Pyare Naam",
+  "subtitle": "اللہ تعالیٰ کے پیارے نام · Front & back cover",
+  "author": "Ayesha Rana",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": "978-627-7685-56-0",
+  "featured": false,
+  "sortOrder": 5,
+  "description": "Front and back cover for an Urdu children’s book introducing the names of Allah through a story of two children and the jungle animals.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of the Urdu book on the beautiful names of Allah"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with the story blurb, publisher logo and barcode"
+    }
+  ]
+}

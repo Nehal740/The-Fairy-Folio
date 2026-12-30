@@ -1,0 +1,39 @@
+{
+  "slug": "cover-burger-ki-gadbad",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Burger Ki Gadbad",
+  "subtitle": "برگر کی گڑبڑ · Front & back cover",
+  "author": "Maheen Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": null,
+  "featured": true,
+  "sortOrder": 3,
+  "description": "Cover design for an Urdu children’s story on healthy eating: a bold blue comic-style front with a boy hiding behind a giant burger, and a back cover with the story summary for ages four to ten and publisher details.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover: a boy hides his face behind a giant sesame burger on a blue comic-style background with yellow bursts under the yellow Urdu title"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with the Urdu story summary for ages four to ten, the publisher logo, website and contact email"
+    },
+    {
+      "id": "front-artwork",
+      "source": "front-artwork.png",
+      "label": "Cover artwork · Title and credits",
+      "alt": "Cover artwork on white with the Urdu title and the writer and illustrator credits"
+    }
+  ]
+}

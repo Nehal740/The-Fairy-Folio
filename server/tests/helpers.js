@@ -55,10 +55,18 @@ class Client {
   del(u) { return this.call('DELETE', u); }
 }
 
+/** The 6-digit code from the most recent verification email sent to this address (test mode keeps it in memory). */
+function lastCode(email) {
+  const m = require('../src/lib/mailer').captured.get(email);
+  const code = m && /code is: (\d{6})/.exec(m.text);
+  if (!code) throw new Error('no verification email captured for ' + email);
+  return code[1];
+}
+
 let n = 0;
 async function createAdmin() {
   const email = `admin${++n}@test.local`;
-  const { rows } = await db.query('INSERT INTO users (email, password_hash, role_id) VALUES ($1,$2,2) RETURNING id', [email, await hashPassword('Admin-pass-12345')]);
+  const { rows } = await db.query('INSERT INTO users (email, password_hash, role_id, email_verified_at) VALUES ($1,$2,2, now()) RETURNING id', [email, await hashPassword('Admin-pass-12345')]);
   await db.query("INSERT INTO user_profiles (user_id, full_name) VALUES ($1,'Test Admin')", [rows[0].id]);
   const c = new Client();
   const r = await c.post('/api/auth/login', { email, password: 'Admin-pass-12345' });
@@ -70,8 +78,10 @@ async function createStudent(name = 'Sara Student') {
   const email = `student${++n}@test.local`;
   const c = new Client();
   const r = await c.post('/api/auth/register', { fullName: name, email, password: 'Student-pass-12345' });
-  if (r.status !== 201) throw new Error('register failed ' + JSON.stringify(r.data));
-  c.userId = r.data.user.id; c.email = email; c.password = 'Student-pass-12345';
+  if (r.status !== 202) throw new Error('register failed ' + JSON.stringify(r.data));
+  const v = await c.post('/api/auth/verify-email', { email, code: lastCode(email) });
+  if (v.status !== 200) throw new Error('verify failed ' + JSON.stringify(v.data));
+  c.userId = v.data.user.id; c.email = email; c.password = 'Student-pass-12345';
   return c;
 }
 
@@ -134,4 +144,4 @@ async function readLesson(student, lessonId, seconds = 6) {
   return student.post(`/api/learn/lessons/${lessonId}/complete`, {});
 }
 
-module.exports = { start, stop, reset, Client, createAdmin, createStudent, buildCourse, correctAnswers, fileForm, FAKE_MP4, beat, watchAll, readLesson, db, config };
+module.exports = { lastCode, start, stop, reset, Client, createAdmin, createStudent, buildCourse, correctAnswers, fileForm, FAKE_MP4, beat, watchAll, readLesson, db, config };

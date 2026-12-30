@@ -14,3 +14,8 @@
 | 10 | **Hosting, domain, HTTPS, backups** | `DEPLOYMENT.md`. Test a backup restore. |
 | 11 | **Real-world test** | Run through registration → enrol → lessons → quiz → assignment → certificate yourself on the live site before announcing. |
 | 12 | **Your earlier requests still open** | The Team Management & Learning Portal (from its SRS) and the Instagram profile set-up advice have not been delivered yet. |
+
+## Email (v2.8)
+- Create the Gmail App Password for thefairyfolio@gmail.com and add it to `.env` (docs/EMAIL_SETUP.md). Until then no real email is sent.
+- Decide whether the signup "email me about new books" box stays pre-ticked, and update the privacy policy wording.
+- Production: https `PUBLIC_BASE_URL`, and consider a transactional email provider with SPF/DKIM for volume.

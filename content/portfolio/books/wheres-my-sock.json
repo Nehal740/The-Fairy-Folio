@@ -1,0 +1,91 @@
+{
+  "slug": "wheres-my-sock",
+  "category": "childrens-book",
+  "projectType": "Early reader",
+  "title": "Where’s My Sock?",
+  "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+  "isbn": "978-627-7685-94-2",
+  "featured": true,
+  "sortOrder": 4,
+  "description": "Sara’s sock is missing! Mama, Baba and Ali all help her look — but who has it? A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-orange-sock hunt and an after-reading find-the-matching-sock activity.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN from the barcode; check digit valid). Pages 2 and 6 not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Where’s My Sock?: Sara in a blue hijab searches under a pink striped pillow"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover · Before reading",
+      "alt": "Inside front cover with word practice, tricky words, names and a reading guide"
+    },
+    {
+      "id": "p01-sara-has-a-sock",
+      "source": "p01-sara-has-a-sock.png",
+      "label": "Page 1 · Sara has a sock.",
+      "alt": "Page 1: Sara sits on her bed holding a pink sock while an orange sock lies beside her"
+    },
+    {
+      "id": "p03-ali-looks",
+      "source": "p03-ali-looks.png",
+      "label": "Page 3 · Ali looks.",
+      "alt": "Page 3: Ali pulls back the curtains to look for the sock"
+    },
+    {
+      "id": "p04-mama-looks",
+      "source": "p04-mama-looks.png",
+      "label": "Page 4 · Mama looks.",
+      "alt": "Page 4: Mama lifts a rug to look for the sock"
+    },
+    {
+      "id": "p05-baba-looks",
+      "source": "p05-baba-looks.png",
+      "label": "Page 5 · Baba looks.",
+      "alt": "Page 5: Baba checks a shoe by the shoe rack"
+    },
+    {
+      "id": "p07-lulu-has-it",
+      "source": "p07-lulu-has-it.png",
+      "label": "Page 7 · Lulu has it!",
+      "alt": "Page 7: the family points at Lulu the cat running off with the sock"
+    },
+    {
+      "id": "p08-sara-smiles",
+      "source": "p08-sara-smiles.png",
+      "label": "Page 8 · Sara smiles.",
+      "alt": "Page 8: the family gathers around Lulu while Sara smiles"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover · After reading",
+      "alt": "Inside back cover with after-reading questions, a find-the-matching-sock activity and credits"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with blurb, series list, publisher details and barcode"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

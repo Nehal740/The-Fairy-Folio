@@ -1,0 +1,55 @@
+{
+  "slug": "cover-at-the-market",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "At the Market",
+  "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+  "isbn": "978-627-7685-92-8",
+  "sortOrder": 2,
+  "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader At the Market.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN taken from the barcode; check digit valid). Pages 3 and 7 of Lulu! and pages 2 and 4 of At the Market were not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of At the Market"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover",
+      "alt": "Inside front cover of At the Market"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover",
+      "alt": "Inside back cover of At the Market"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover of At the Market"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "featured": true,
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

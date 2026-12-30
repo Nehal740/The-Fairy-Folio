@@ -1,0 +1,55 @@
+{
+  "slug": "cover-tickle-time",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Tickle Time",
+  "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+  "isbn": "978-627-7685-89-8",
+  "featured": true,
+  "sortOrder": 1,
+  "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Tickle Time.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN from the barcode; check digit valid). Pages 2 and 5 not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Tickle Time"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover",
+      "alt": "Inside front cover of Tickle Time"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover",
+      "alt": "Inside back cover of Tickle Time"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover of Tickle Time"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

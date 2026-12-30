@@ -1,0 +1,111 @@
+{
+  "_note": "Cover credits are labelled in Urdu: 'Tehreer' (written by) Maheen Ali; 'Tasaweer' (illustrations) Maria Saeed, Rida Saqib. English spellings are my transliteration. Publisher is printed on the back cover. Title 'Burger Ki Gadbad' is my transliteration. No ISBN supplied. Supplied pages: 1-5, 8, 9, 12, 13, 15, 16, 19, 20 only.",
+  "slug": "burger-ki-gadbad",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "title": "Burger Ki Gadbad",
+  "subtitle": "برگر کی گڑبڑ · An Urdu picture book on healthy eating",
+  "author": "Maheen Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": null,
+  "featured": false,
+  "sortOrder": 8,
+  "description": "A comic-style Urdu story for ages four to ten. Sameer loves burgers, and eats them day and night, until a stale burger from a dirty street cart lands him in hospital. Light-hearted humour, vocabulary notes at the foot of each page, a food-safety checklist and a maze activity encourage children to eat well and safely.",
+  "images": [
+    {
+      "id": "cover",
+      "source": "cover.png",
+      "label": "Front cover",
+      "alt": "Front cover: a boy hides his face behind a giant sesame burger on a blue comic-style background with yellow bursts, under the yellow Urdu title"
+    },
+    {
+      "id": "p01-title-page",
+      "source": "p01-title-page.png",
+      "label": "Page 1 · Title page",
+      "alt": "Title page: the same burger-eating boy on a white background with the Urdu title and the writer and illustrator credits"
+    },
+    {
+      "id": "p02-breakfast-dua",
+      "source": "p02-breakfast-dua.png",
+      "label": "Page 2 · Breakfast and dua",
+      "alt": "Page 2: Sameer sits cross-legged on a red rug after breakfast with his hands raised, saying the dua after eating"
+    },
+    {
+      "id": "p03-chaat-and-fried-food",
+      "source": "p03-chaat-and-fried-food.png",
+      "label": "Page 3 · Fried food and chaat",
+      "alt": "Page 3: four panels of Sameer at a snack stall with samosas, eating kebabs at home, then holding his full tummy saying he ate too much"
+    },
+    {
+      "id": "p04-dreaming-of-burgers",
+      "source": "p04-dreaming-of-burgers.png",
+      "label": "Page 4 · Dreaming of burgers",
+      "alt": "Page 4: Sameer dreams of burgers in bed and in class, walks home thinking of burgers, then sulks at yet another lunch of lauki gosht"
+    },
+    {
+      "id": "p05-every-kind-of-burger",
+      "source": "p05-every-kind-of-burger.png",
+      "label": "Page 5 · Every kind of burger",
+      "alt": "Page 5: Sameer excitedly picks an egg burger from a row of burgers, then his mother, slicing fruit, explains why he needs a balanced diet"
+    },
+    {
+      "id": "p08-the-street-cart",
+      "source": "p08-the-street-cart.png",
+      "label": "Page 8 · The street cart",
+      "alt": "Page 8: on the way home from school Sameer is drawn to a burger cart beside a garbage heap, flies buzzing, while a boy washes plates in a dirty bucket"
+    },
+    {
+      "id": "p09-what-will-happen",
+      "source": "p09-what-will-happen.png",
+      "label": "Page 9 · What could happen?",
+      "alt": "Page 9: Sameer eats a burger at the red-roofed cart while a cat rummages in the rubbish pile behind him and he wonders what harm it could do"
+    },
+    {
+      "id": "p12-hospital",
+      "source": "p12-hospital.png",
+      "label": "Page 12 · At the hospital",
+      "alt": "Page 12: Sameer lies in a hospital bed on a drip while a doctor asks his worried mother what he ate"
+    },
+    {
+      "id": "p13-recovering",
+      "source": "p13-recovering.png",
+      "label": "Page 13 · Fresh food",
+      "alt": "Page 13: Sameer rests in bed asking what has happened to him, beside a tray of boiled vegetables, fruit and a salad bowl"
+    },
+    {
+      "id": "p15-mothers-comfort",
+      "source": "p15-mothers-comfort.png",
+      "label": "Page 15 · A mother’s comfort",
+      "alt": "Page 15: Sameer cries in bed telling his mother about the stale street burger while she strokes his head"
+    },
+    {
+      "id": "p16-home-cooked",
+      "source": "p16-home-cooked.png",
+      "label": "Page 16 · Home-cooked meals",
+      "alt": "Page 16: Sameer eats a clean home-cooked meal with his mother and father sitting around a red dining rug"
+    },
+    {
+      "id": "p19-food-safety-tips",
+      "source": "p19-food-safety-tips.png",
+      "label": "Page 19 · Food safety tips",
+      "alt": "Page 19: an illustrated checklist of food safety dos and don'ts with ticks and crosses, and Sameer pointing upward"
+    },
+    {
+      "id": "p20-activity-maze",
+      "source": "p20-activity-maze.png",
+      "label": "Page 20 · Activity maze",
+      "alt": "Page 20: a food maze activity page where children help Sameer find the healthy foods"
+    },
+    {
+      "id": "back-cover",
+      "source": "back-cover.png",
+      "label": "Back cover",
+      "alt": "Back cover: story summary for ages four to ten on a blue comic-burst background with the publisher's logo and contact details"
+    }
+  ]
+}

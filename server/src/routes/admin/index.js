@@ -6,4 +6,5 @@ router.use(requireAdmin);
 router.use(require('./content'));
 router.use(require('./assessments'));
 router.use(require('./business'));
+router.use(require('./announcements'));
 module.exports = router;

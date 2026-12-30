@@ -13,7 +13,7 @@ const { safeEqual } = require('../lib/tokens');
 const SAFE = new Set(['GET', 'HEAD', 'OPTIONS']);
 
 // Pre-login endpoints: no session exists yet, protected by originGuard + rate limits.
-const CSRF_EXEMPT = new Set(['/auth/login', '/auth/register', '/auth/forgot-password', '/auth/reset-password']);
+const CSRF_EXEMPT = new Set(['/auth/login', '/auth/register', '/auth/forgot-password', '/auth/reset-password', '/auth/verify-email', '/auth/resend-verification', '/auth/unsubscribe']);
 
 function originOf(url) { try { return new URL(url).origin; } catch (_) { return null; } }
 

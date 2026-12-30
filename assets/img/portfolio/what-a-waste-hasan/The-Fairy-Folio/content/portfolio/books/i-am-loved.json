@@ -1,0 +1,99 @@
+{
+  "slug": "i-am-loved",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "_note": "Credits, publisher, website and ISBN were read from the supplied title page and back cover. The website is the one printed on the book; it is stored as unverified until the owner confirms it.",
+  "title": "I Am Loved!",
+  "subtitle": "أنا محبوبة! · Bilingual “Asma’ul Husna” Story Series",
+  "author": "Sara Annuri",
+  "illustrators": [
+    "Sidra Saqib",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": "978-627-7685-84-3",
+  "featured": true,
+  "sortOrder": 4,
+  "description": "A bilingual Arabic–English story from the Asma’ul Husna series. A little white kitten asks questions about the kindness she sees around her, from a sick rabbit being nursed to ants helping each other, and discovers two of Allah’s beautiful names, Ar-Raheem (the Most Merciful) and Al-Wadood (the Most Loving), when she feels afraid in the forest.",
+  "images": [
+    {
+      "id": "cover",
+      "source": "cover.png",
+      "label": "Front cover",
+      "alt": "Front cover of I Am Loved!: a happy white kitten reaches for a blue butterfly on a sunlit forest path, under the Arabic and English titles"
+    },
+    {
+      "id": "title-page",
+      "source": "title-page.png",
+      "label": "Title page",
+      "alt": "Title page with the Arabic and English titles, six labelled animals (cat, sparrow, rabbit, butterfly, fox and ant) and the book credits"
+    },
+    {
+      "id": "sick-rabbit",
+      "source": "sick-rabbit.png",
+      "label": "Caring for the sick rabbit",
+      "alt": "A mother cat and her kitten beside a basket of carrots and medicine, looking at a sick rabbit resting in a burrow with a cold pack on its head, in front of a thatched cottage"
+    },
+    {
+      "id": "ants",
+      "source": "ants.png",
+      "label": "The hard-working ants",
+      "alt": "A big white cat watches a line of red ants carrying leaves, one ant with a bandaged head carried on another's back, near a tree-root nest"
+    },
+    {
+      "id": "sparrow-nest",
+      "source": "sparrow-nest.png",
+      "label": "The sparrow and her chicks",
+      "alt": "A smiling kitten waves up at a mother sparrow feeding two chicks in a nest on a tree beside a stream and flower meadow"
+    },
+    {
+      "id": "butterfly-web",
+      "source": "butterfly-web.png",
+      "label": "The butterfly in the web",
+      "alt": "A sad white kitten rests its paws on a mossy branch and watches a blue butterfly caught in a spider's web"
+    },
+    {
+      "id": "butterfly-freed",
+      "source": "butterfly-freed.png",
+      "label": "Setting the butterfly free",
+      "alt": "The kitten happily swats the web so the blue butterfly can fly away, in a forest with red mushrooms and flowers"
+    },
+    {
+      "id": "dark-shadow",
+      "source": "dark-shadow.png",
+      "label": "A dark shadow in the forest",
+      "alt": "A frightened kitten cries on a dark forest path while the black silhouette of an animal looms behind her"
+    },
+    {
+      "id": "fox",
+      "source": "fox.png",
+      "label": "The fox",
+      "alt": "A fox licks its lips as it leans over the crying kitten on a dim forest path beside red mushrooms"
+    },
+    {
+      "id": "ants-and-stones",
+      "source": "ants-and-stones.png",
+      "label": "Help arrives",
+      "alt": "The fox yelps as ants swarm over him and stones fall, while a sparrow flies above and the white cat and kitten look on"
+    },
+    {
+      "id": "hug",
+      "source": "hug.png",
+      "label": "Safe again",
+      "alt": "The fox runs away while three sparrows and a few ants celebrate and the white cat hugs the kitten tightly"
+    },
+    {
+      "id": "names-page",
+      "source": "names-page.png",
+      "label": "Two beautiful names",
+      "alt": "A page about Allah's Most Beautiful Names showing Ar-Raheem, the Most Merciful, and Al-Wadood, the Most Loving, on watercolour clouds, with a verse from Surah Hud"
+    },
+    {
+      "id": "back-cover",
+      "source": "back-cover.png",
+      "label": "Back cover",
+      "alt": "Back cover with a story summary on a parchment scroll over a forest path, and the publisher's logo, website and ISBN barcode"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "_note": "Credits and ISBN read from the supplied cover; the interior files were named 2-14 plus Cover. Title is my transliteration of the Urdu title. English names of the 'Asma ul Husna' are from the signboards.",
+  "slug": "allah-taala-ke-pyare-naam",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "title": "Allah Ta’ala Ke Pyare Naam",
+  "subtitle": "اللہ تعالیٰ کے پیارے نام · An Urdu picture book on the names of Allah",
+  "author": "Ayesha Rana",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": "978-627-7685-56-0",
+  "featured": false,
+  "sortOrder": 13,
+  "description": "Ahmad and Umar go for a walk in the jungle and meet animals who each introduce one of Allah’s beautiful names: the elephants say Al-Kabeer, the rabbits Al-Baseer, the cows Al-Ahad, and so on through the peacocks, foxes, squirrels, giraffes, lion, bears and deer. Wooden signboards give each name and its meaning, and the story ends with the parrots’ Kalima and the boys’ promise to love Allah most.",
+  "images": [
+    {
+      "id": "cover",
+      "source": "cover.png",
+      "label": "Full cover (front and back)",
+      "alt": "Full cover wrap: pink Urdu title on a pastel meadow with a fox, cow, giraffe, peacock, rabbit and squirrel, and a back cover with the story blurb, publisher logo and barcode"
+    },
+    {
+      "id": "p02-the-walk",
+      "source": "p02-the-walk.png",
+      "label": "Page 2 · Ahmad and Umar set out",
+      "alt": "Page 2: two friends in white and orange kurtas with backpacks walk along a forest path and wonder whether the animals know about Allah"
+    },
+    {
+      "id": "p03-the-elephants",
+      "source": "p03-the-elephants.png",
+      "label": "Page 3 · Al-Kabeer, the Greatest",
+      "alt": "Page 3: two elephants bathe in a waterhole in a golden desert, with a signboard explaining Al-Kabeer"
+    },
+    {
+      "id": "p04-the-rabbits",
+      "source": "p04-the-rabbits.png",
+      "label": "Page 4 · Al-Baseer, the All-Seeing",
+      "alt": "Page 4: a white and a brown rabbit hold carrots in a flower-filled pine forest, with a signboard explaining Al-Baseer"
+    },
+    {
+      "id": "p05-the-cows",
+      "source": "p05-the-cows.png",
+      "label": "Page 5 · Al-Ahad, the One",
+      "alt": "Page 5: two cows graze in front of a red barn, with a signboard explaining Al-Ahad"
+    },
+    {
+      "id": "p06-the-peacocks",
+      "source": "p06-the-peacocks.png",
+      "label": "Page 6 · Al-Waliyy, the Friend",
+      "alt": "Page 6: two peacocks, one by a white fence and one on a tree trunk, with a signboard explaining Al-Waliyy"
+    },
+    {
+      "id": "p07-the-foxes",
+      "source": "p07-the-foxes.png",
+      "label": "Page 7 · As-Samee’, the All-Hearing",
+      "alt": "Page 7: two orange foxes, one in a red hat, in a misty autumn forest, with a signboard explaining As-Samee’"
+    },
+    {
+      "id": "p08-the-squirrels",
+      "source": "p08-the-squirrels.png",
+      "label": "Page 8 · Al-Wadood, the Most Loving",
+      "alt": "Page 8: a grey squirrel holding corn and an orange squirrel on a branch in an autumn wood, with a signboard explaining Al-Wadood"
+    },
+    {
+      "id": "p09-the-giraffes",
+      "source": "p09-the-giraffes.png",
+      "label": "Page 9 · Al-Aleem, the All-Knowing",
+      "alt": "Page 9: two giraffes on a golden savanna, with a signboard explaining Al-Aleem"
+    },
+    {
+      "id": "p10-the-lion",
+      "source": "p10-the-lion.png",
+      "label": "Page 10 · Al-Qawiyy, the Strong",
+      "alt": "Page 10: a lion with a red mane stands on a rock against pink mountains, with a signboard explaining Al-Qawiyy"
+    },
+    {
+      "id": "p11-the-bears",
+      "source": "p11-the-bears.png",
+      "label": "Page 11 · Ar-Razzaq, the Provider",
+      "alt": "Page 11: a brown bear and a white bear share a bowl of honey beside a river, with a signboard explaining Ar-Razzaq"
+    },
+    {
+      "id": "p12-the-deer",
+      "source": "p12-the-deer.png",
+      "label": "Page 12 · Al-Khaliq, the Creator",
+      "alt": "Page 12: two spotted deer rest by a stream beneath snowy mountains at dusk, with a signboard explaining Al-Khaliq"
+    },
+    {
+      "id": "p13-the-parrots",
+      "source": "p13-the-parrots.png",
+      "label": "Page 13 · La ilaha illallah",
+      "alt": "Page 13: four colourful macaws perch on a branch before a waterfall at night, saying that there is no god but Allah"
+    },
+    {
+      "id": "p14-the-way-home",
+      "source": "p14-the-way-home.png",
+      "label": "Page 14 · The way home",
+      "alt": "Page 14: Ahmad and Umar walk home through a garden gate under a starry sky, followed by a peacock, fox, rabbit and giraffe"
+    }
+  ]
+}

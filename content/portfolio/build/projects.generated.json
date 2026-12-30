@@ -1,6 +1,1386 @@
 [
  {
   "_manifest": {
+   "slug": "cover-tickle-time",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Tickle Time",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-89-8",
+   "featured": true,
+   "sortOrder": 1,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Tickle Time."
+  },
+  "id": "book-cover-tickle-time",
+  "slug": "cover-tickle-time",
+  "cat": "book-cover",
+  "title": "Tickle Time",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Tickle Time.",
+  "images": [
+   "assets/img/portfolio/cover-tickle-time/front-1280.webp",
+   "assets/img/portfolio/cover-tickle-time/inside-front-1280.webp",
+   "assets/img/portfolio/cover-tickle-time/inside-back-1280.webp",
+   "assets/img/portfolio/cover-tickle-time/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-tickle-time/front-640.webp 640w, assets/img/portfolio/cover-tickle-time/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-tickle-time/inside-front-640.webp 640w, assets/img/portfolio/cover-tickle-time/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-tickle-time/inside-back-640.webp 640w, assets/img/portfolio/cover-tickle-time/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-tickle-time/back-640.webp 640w, assets/img/portfolio/cover-tickle-time/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Tickle Time",
+   "Inside front cover of Tickle Time",
+   "Inside back cover of Tickle Time",
+   "Back cover of Tickle Time"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-89-8",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "tickle-time",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "Tickle Time",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-89-8",
+   "featured": true,
+   "sortOrder": 1,
+   "description": "Baba sits quietly with his book — until Ali starts a tickle game and the whole family piles in! A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-yellow-duck hunt and an after-reading match-the-name activity."
+  },
+  "id": "book-tickle-time",
+  "slug": "tickle-time",
+  "cat": "childrens-book",
+  "title": "Tickle Time",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "Baba sits quietly with his book — until Ali starts a tickle game and the whole family piles in! A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-yellow-duck hunt and an after-reading match-the-name activity.",
+  "images": [
+   "assets/img/portfolio/tickle-time/front-1280.webp",
+   "assets/img/portfolio/tickle-time/inside-front-1280.webp",
+   "assets/img/portfolio/tickle-time/p01-baba-sits-1280.webp",
+   "assets/img/portfolio/tickle-time/p03-ali-and-baba-1280.webp",
+   "assets/img/portfolio/tickle-time/p04-sara-and-baba-1280.webp",
+   "assets/img/portfolio/tickle-time/p06-omar-1280.webp",
+   "assets/img/portfolio/tickle-time/p07-hiba-and-lulu-1280.webp",
+   "assets/img/portfolio/tickle-time/p08-mama-1280.webp",
+   "assets/img/portfolio/tickle-time/inside-back-1280.webp",
+   "assets/img/portfolio/tickle-time/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/tickle-time/front-640.webp 640w, assets/img/portfolio/tickle-time/front-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/inside-front-640.webp 640w, assets/img/portfolio/tickle-time/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/p01-baba-sits-640.webp 640w, assets/img/portfolio/tickle-time/p01-baba-sits-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/p03-ali-and-baba-640.webp 640w, assets/img/portfolio/tickle-time/p03-ali-and-baba-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/p04-sara-and-baba-640.webp 640w, assets/img/portfolio/tickle-time/p04-sara-and-baba-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/p06-omar-640.webp 640w, assets/img/portfolio/tickle-time/p06-omar-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/p07-hiba-and-lulu-640.webp 640w, assets/img/portfolio/tickle-time/p07-hiba-and-lulu-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/p08-mama-640.webp 640w, assets/img/portfolio/tickle-time/p08-mama-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/inside-back-640.webp 640w, assets/img/portfolio/tickle-time/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/tickle-time/back-640.webp 640w, assets/img/portfolio/tickle-time/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Tickle Time: a girl in a yellow dress tickles a grey cat on a blue rug",
+   "Inside front cover with word practice, names and a reading guide",
+   "Page 1: Baba reads a book on the floor with a cat curled beside him",
+   "Page 3: Ali tickles Baba and the book flies into the air",
+   "Page 4: Sara joins the tickle game",
+   "Page 6: Omar in a red cape runs in to join the fun",
+   "Page 7: Hiba and Lulu the cat join the pile",
+   "Page 8: Mama joins and the whole family tumbles together while Lulu watches",
+   "Inside back cover with after-reading questions, a match-the-name activity and credits",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Baba sits.",
+   "Page 3 · Ali and Baba.",
+   "Page 4 · Sara and Baba.",
+   "Page 6 · Omar.",
+   "Page 7 · Hiba and Lulu.",
+   "Page 8 · Mama.",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-89-8",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-in-the-tent",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "In the Tent",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-90-4",
+   "featured": true,
+   "sortOrder": 2,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader In the Tent."
+  },
+  "id": "book-cover-in-the-tent",
+  "slug": "cover-in-the-tent",
+  "cat": "book-cover",
+  "title": "In the Tent",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader In the Tent.",
+  "images": [
+   "assets/img/portfolio/cover-in-the-tent/front-1280.webp",
+   "assets/img/portfolio/cover-in-the-tent/inside-front-1280.webp",
+   "assets/img/portfolio/cover-in-the-tent/inside-back-1280.webp",
+   "assets/img/portfolio/cover-in-the-tent/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-in-the-tent/front-640.webp 640w, assets/img/portfolio/cover-in-the-tent/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-in-the-tent/inside-front-640.webp 640w, assets/img/portfolio/cover-in-the-tent/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-in-the-tent/inside-back-640.webp 640w, assets/img/portfolio/cover-in-the-tent/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-in-the-tent/back-640.webp 640w, assets/img/portfolio/cover-in-the-tent/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of In the Tent",
+   "Inside front cover of In the Tent",
+   "Inside back cover of In the Tent",
+   "Back cover of In the Tent"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-90-4",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "in-the-tent",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "In the Tent",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-90-4",
+   "featured": true,
+   "sortOrder": 2,
+   "description": "Hiba is in a tent — then Baba, Sara and Ali squeeze in too. But what happens when Lulu the cat leaps on top? A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-ladybird hunt and an after-reading match-the-name activity."
+  },
+  "id": "book-in-the-tent",
+  "slug": "in-the-tent",
+  "cat": "childrens-book",
+  "title": "In the Tent",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "Hiba is in a tent — then Baba, Sara and Ali squeeze in too. But what happens when Lulu the cat leaps on top? A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-ladybird hunt and an after-reading match-the-name activity.",
+  "images": [
+   "assets/img/portfolio/in-the-tent/front-1280.webp",
+   "assets/img/portfolio/in-the-tent/inside-front-1280.webp",
+   "assets/img/portfolio/in-the-tent/p01-hiba-in-a-tent-1280.webp",
+   "assets/img/portfolio/in-the-tent/p02-baba-in-the-tent-1280.webp",
+   "assets/img/portfolio/in-the-tent/p04-sara-in-the-tent-1280.webp",
+   "assets/img/portfolio/in-the-tent/p05-ali-in-the-tent-1280.webp",
+   "assets/img/portfolio/in-the-tent/p07-lulu-on-the-tent-1280.webp",
+   "assets/img/portfolio/in-the-tent/p08-the-tent-is-a-mess-1280.webp",
+   "assets/img/portfolio/in-the-tent/inside-back-1280.webp",
+   "assets/img/portfolio/in-the-tent/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/in-the-tent/front-640.webp 640w, assets/img/portfolio/in-the-tent/front-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/inside-front-640.webp 640w, assets/img/portfolio/in-the-tent/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/p01-hiba-in-a-tent-640.webp 640w, assets/img/portfolio/in-the-tent/p01-hiba-in-a-tent-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/p02-baba-in-the-tent-640.webp 640w, assets/img/portfolio/in-the-tent/p02-baba-in-the-tent-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/p04-sara-in-the-tent-640.webp 640w, assets/img/portfolio/in-the-tent/p04-sara-in-the-tent-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/p05-ali-in-the-tent-640.webp 640w, assets/img/portfolio/in-the-tent/p05-ali-in-the-tent-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/p07-lulu-on-the-tent-640.webp 640w, assets/img/portfolio/in-the-tent/p07-lulu-on-the-tent-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/p08-the-tent-is-a-mess-640.webp 640w, assets/img/portfolio/in-the-tent/p08-the-tent-is-a-mess-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/inside-back-640.webp 640w, assets/img/portfolio/in-the-tent/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/in-the-tent/back-640.webp 640w, assets/img/portfolio/in-the-tent/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of In the Tent: a family squeezed into a garden tent while Lulu the cat leaps on top",
+   "Inside front cover with word practice, tricky words, names and a reading guide",
+   "Page 1: Hiba sits in a garden tent holding a torch and a toy rabbit",
+   "Page 2: Baba joins Hiba in the tent",
+   "Page 4: Sara crawls into the tent with the family",
+   "Page 5: Ali kneels beside the tent entrance",
+   "Page 7: Lulu the cat jumps on top of the tent",
+   "Page 8: the tent has collapsed and the family laughs among the blankets",
+   "Inside back cover with after-reading questions, a match-the-name activity and credits",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Hiba is in a tent.",
+   "Page 2 · Baba is in the tent.",
+   "Page 4 · Sara is in the tent.",
+   "Page 5 · Ali is in the tent.",
+   "Page 7 · Lulu is on the tent!",
+   "Page 8 · The tent is a mess!",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-90-4",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-under-the-umbrella",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Under the Umbrella",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-91-1",
+   "featured": true,
+   "sortOrder": 3,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Under the Umbrella."
+  },
+  "id": "book-cover-under-the-umbrella",
+  "slug": "cover-under-the-umbrella",
+  "cat": "book-cover",
+  "title": "Under the Umbrella",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Under the Umbrella.",
+  "images": [
+   "assets/img/portfolio/cover-under-the-umbrella/front-1280.webp",
+   "assets/img/portfolio/cover-under-the-umbrella/inside-front-1280.webp",
+   "assets/img/portfolio/cover-under-the-umbrella/inside-back-1280.webp",
+   "assets/img/portfolio/cover-under-the-umbrella/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-under-the-umbrella/front-640.webp 640w, assets/img/portfolio/cover-under-the-umbrella/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-under-the-umbrella/inside-front-640.webp 640w, assets/img/portfolio/cover-under-the-umbrella/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-under-the-umbrella/inside-back-640.webp 640w, assets/img/portfolio/cover-under-the-umbrella/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-under-the-umbrella/back-640.webp 640w, assets/img/portfolio/cover-under-the-umbrella/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Under the Umbrella",
+   "Inside front cover of Under the Umbrella",
+   "Inside back cover of Under the Umbrella",
+   "Back cover of Under the Umbrella"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-91-1",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "under-the-umbrella",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "Under the Umbrella",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-91-1",
+   "featured": true,
+   "sortOrder": 3,
+   "description": "Baba opens an umbrella, but can everyone fit under it? Mama, Hiba and Omar all get wet — until a gust of wind turns the umbrella inside out! A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice (the sounds t i n e w g s), a hidden-green-frog hunt and an after-reading trace-and-colour activity."
+  },
+  "id": "book-under-the-umbrella",
+  "slug": "under-the-umbrella",
+  "cat": "childrens-book",
+  "title": "Under the Umbrella",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "Baba opens an umbrella, but can everyone fit under it? Mama, Hiba and Omar all get wet — until a gust of wind turns the umbrella inside out! A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice (the sounds t i n e w g s), a hidden-green-frog hunt and an after-reading trace-and-colour activity.",
+  "images": [
+   "assets/img/portfolio/under-the-umbrella/front-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/inside-front-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/p01-it-is-wet-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/p02-mama-is-wet-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/p03-mama-gets-in-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/p04-hiba-is-wet-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/p06-omar-is-wet-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/p08-wet-wet-wet-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/inside-back-1280.webp",
+   "assets/img/portfolio/under-the-umbrella/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/under-the-umbrella/front-640.webp 640w, assets/img/portfolio/under-the-umbrella/front-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/inside-front-640.webp 640w, assets/img/portfolio/under-the-umbrella/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/p01-it-is-wet-640.webp 640w, assets/img/portfolio/under-the-umbrella/p01-it-is-wet-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/p02-mama-is-wet-640.webp 640w, assets/img/portfolio/under-the-umbrella/p02-mama-is-wet-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/p03-mama-gets-in-640.webp 640w, assets/img/portfolio/under-the-umbrella/p03-mama-gets-in-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/p04-hiba-is-wet-640.webp 640w, assets/img/portfolio/under-the-umbrella/p04-hiba-is-wet-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/p06-omar-is-wet-640.webp 640w, assets/img/portfolio/under-the-umbrella/p06-omar-is-wet-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/p08-wet-wet-wet-640.webp 640w, assets/img/portfolio/under-the-umbrella/p08-wet-wet-wet-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/inside-back-640.webp 640w, assets/img/portfolio/under-the-umbrella/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/under-the-umbrella/back-640.webp 640w, assets/img/portfolio/under-the-umbrella/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Under the Umbrella: Baba struggles with an umbrella blown inside out in the rain",
+   "Inside front cover with before-reading prompts, word practice, tricky words, names and a reading guide",
+   "Page 1: Baba walks in the rain under a yellow umbrella",
+   "Page 2: Mama hurries through the rain in a dark blue abaya and grey hijab",
+   "Page 3: Mama steps under the umbrella beside Baba",
+   "Page 4: Hiba in a yellow raincoat splashes in puddles while Baba and Mama share the umbrella",
+   "Page 6: Omar in a striped shirt runs through puddles towards the family",
+   "Page 8: the wind turns the umbrella inside out and the whole family gets soaked",
+   "Inside back cover with talk-about-the-story questions, a trace-and-colour umbrella and credits",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · It is wet.",
+   "Page 2 · Mama is wet.",
+   "Page 3 · Mama gets in.",
+   "Page 4 · Hiba is wet.",
+   "Page 6 · Omar is wet.",
+   "Page 8 · It is wet, wet, WET!",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-91-1",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-wheres-my-sock",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Where’s My Sock?",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-94-2",
+   "featured": true,
+   "sortOrder": 4,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Where’s My Sock?."
+  },
+  "id": "book-cover-wheres-my-sock",
+  "slug": "cover-wheres-my-sock",
+  "cat": "book-cover",
+  "title": "Where’s My Sock?",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Where’s My Sock?.",
+  "images": [
+   "assets/img/portfolio/cover-wheres-my-sock/front-1280.webp",
+   "assets/img/portfolio/cover-wheres-my-sock/inside-front-1280.webp",
+   "assets/img/portfolio/cover-wheres-my-sock/inside-back-1280.webp",
+   "assets/img/portfolio/cover-wheres-my-sock/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-wheres-my-sock/front-640.webp 640w, assets/img/portfolio/cover-wheres-my-sock/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-wheres-my-sock/inside-front-640.webp 640w, assets/img/portfolio/cover-wheres-my-sock/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-wheres-my-sock/inside-back-640.webp 640w, assets/img/portfolio/cover-wheres-my-sock/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-wheres-my-sock/back-640.webp 640w, assets/img/portfolio/cover-wheres-my-sock/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Where’s My Sock?",
+   "Inside front cover of Where’s My Sock?",
+   "Inside back cover of Where’s My Sock?",
+   "Back cover of Where’s My Sock?"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-94-2",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "wheres-my-sock",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "Where’s My Sock?",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-94-2",
+   "featured": true,
+   "sortOrder": 4,
+   "description": "Sara’s sock is missing! Mama, Baba and Ali all help her look — but who has it? A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-orange-sock hunt and an after-reading find-the-matching-sock activity."
+  },
+  "id": "book-wheres-my-sock",
+  "slug": "wheres-my-sock",
+  "cat": "childrens-book",
+  "title": "Where’s My Sock?",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "Sara’s sock is missing! Mama, Baba and Ali all help her look — but who has it? A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-orange-sock hunt and an after-reading find-the-matching-sock activity.",
+  "images": [
+   "assets/img/portfolio/wheres-my-sock/front-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/inside-front-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/p01-sara-has-a-sock-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/p03-ali-looks-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/p04-mama-looks-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/p05-baba-looks-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/p07-lulu-has-it-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/p08-sara-smiles-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/inside-back-1280.webp",
+   "assets/img/portfolio/wheres-my-sock/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/wheres-my-sock/front-640.webp 640w, assets/img/portfolio/wheres-my-sock/front-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/inside-front-640.webp 640w, assets/img/portfolio/wheres-my-sock/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/p01-sara-has-a-sock-640.webp 640w, assets/img/portfolio/wheres-my-sock/p01-sara-has-a-sock-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/p03-ali-looks-640.webp 640w, assets/img/portfolio/wheres-my-sock/p03-ali-looks-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/p04-mama-looks-640.webp 640w, assets/img/portfolio/wheres-my-sock/p04-mama-looks-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/p05-baba-looks-640.webp 640w, assets/img/portfolio/wheres-my-sock/p05-baba-looks-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/p07-lulu-has-it-640.webp 640w, assets/img/portfolio/wheres-my-sock/p07-lulu-has-it-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/p08-sara-smiles-640.webp 640w, assets/img/portfolio/wheres-my-sock/p08-sara-smiles-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/inside-back-640.webp 640w, assets/img/portfolio/wheres-my-sock/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/wheres-my-sock/back-640.webp 640w, assets/img/portfolio/wheres-my-sock/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Where’s My Sock?: Sara in a blue hijab searches under a pink striped pillow",
+   "Inside front cover with word practice, tricky words, names and a reading guide",
+   "Page 1: Sara sits on her bed holding a pink sock while an orange sock lies beside her",
+   "Page 3: Ali pulls back the curtains to look for the sock",
+   "Page 4: Mama lifts a rug to look for the sock",
+   "Page 5: Baba checks a shoe by the shoe rack",
+   "Page 7: the family points at Lulu the cat running off with the sock",
+   "Page 8: the family gathers around Lulu while Sara smiles",
+   "Inside back cover with after-reading questions, a find-the-matching-sock activity and credits",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Sara has a sock.",
+   "Page 3 · Ali looks.",
+   "Page 4 · Mama looks.",
+   "Page 5 · Baba looks.",
+   "Page 7 · Lulu has it!",
+   "Page 8 · Sara smiles.",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    1800,
+    2100
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-94-2",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-lulu",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Lulu!",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "featured": true,
+   "sortOrder": 5,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Lulu!."
+  },
+  "id": "book-cover-lulu",
+  "slug": "cover-lulu",
+  "cat": "book-cover",
+  "title": "Lulu!",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Lulu!.",
+  "images": [
+   "assets/img/portfolio/cover-lulu/front-1280.webp",
+   "assets/img/portfolio/cover-lulu/inside-front-1280.webp",
+   "assets/img/portfolio/cover-lulu/inside-back-1280.webp",
+   "assets/img/portfolio/cover-lulu/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-lulu/front-640.webp 640w, assets/img/portfolio/cover-lulu/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-lulu/inside-front-640.webp 640w, assets/img/portfolio/cover-lulu/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-lulu/inside-back-640.webp 640w, assets/img/portfolio/cover-lulu/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-lulu/back-640.webp 640w, assets/img/portfolio/cover-lulu/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Lulu!",
+   "Inside front cover of Lulu!",
+   "Inside back cover of Lulu!",
+   "Back cover of Lulu!"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    1800,
+    2100
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "lulu",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "Lulu!",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "featured": true,
+   "sortOrder": 5,
+   "description": "Lulu the cat is up and ready for fun! A Level 1 early reader about family, in the First Reading Series for Little Muslims: short, repeated sentences (“Lulu jumps on Mama”) with warm kitchen scenes, plus before-reading word practice, a hidden-object hunt and after-reading questions."
+  },
+  "id": "book-lulu",
+  "slug": "lulu",
+  "cat": "childrens-book",
+  "title": "Lulu!",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "Lulu the cat is up and ready for fun! A Level 1 early reader about family, in the First Reading Series for Little Muslims: short, repeated sentences (“Lulu jumps on Mama”) with warm kitchen scenes, plus before-reading word practice, a hidden-object hunt and after-reading questions.",
+  "images": [
+   "assets/img/portfolio/lulu/front-1280.webp",
+   "assets/img/portfolio/lulu/inside-front-1280.webp",
+   "assets/img/portfolio/lulu/p01-lulu-is-up-1280.webp",
+   "assets/img/portfolio/lulu/p02-jumps-on-mama-1280.webp",
+   "assets/img/portfolio/lulu/p04-jumps-on-omar-1280.webp",
+   "assets/img/portfolio/lulu/p05-jumps-on-ali-1280.webp",
+   "assets/img/portfolio/lulu/p06-jumps-on-sara-1280.webp",
+   "assets/img/portfolio/lulu/p08-lulu-naps-1280.webp",
+   "assets/img/portfolio/lulu/inside-back-1280.webp",
+   "assets/img/portfolio/lulu/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/lulu/front-640.webp 640w, assets/img/portfolio/lulu/front-1280.webp 1280w",
+   "assets/img/portfolio/lulu/inside-front-640.webp 640w, assets/img/portfolio/lulu/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p01-lulu-is-up-640.webp 640w, assets/img/portfolio/lulu/p01-lulu-is-up-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p02-jumps-on-mama-640.webp 640w, assets/img/portfolio/lulu/p02-jumps-on-mama-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p04-jumps-on-omar-640.webp 640w, assets/img/portfolio/lulu/p04-jumps-on-omar-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p05-jumps-on-ali-640.webp 640w, assets/img/portfolio/lulu/p05-jumps-on-ali-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p06-jumps-on-sara-640.webp 640w, assets/img/portfolio/lulu/p06-jumps-on-sara-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p08-lulu-naps-640.webp 640w, assets/img/portfolio/lulu/p08-lulu-naps-1280.webp 1280w",
+   "assets/img/portfolio/lulu/inside-back-640.webp 640w, assets/img/portfolio/lulu/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/lulu/back-640.webp 640w, assets/img/portfolio/lulu/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Lulu!: the title with the series line Level 1: Family Fun",
+   "Inside front cover with word practice, tricky words, character names and a reading guide",
+   "Page 1: Lulu the cat stretches on a pink cushion in the kitchen",
+   "Page 2: Lulu jumps on Mama",
+   "Page 4: Lulu jumps on Omar",
+   "Page 5: Lulu jumps on Ali",
+   "Page 6: Lulu jumps on Sara",
+   "Page 8: Lulu naps",
+   "Inside back cover with after-reading questions, fill-in-the-blanks and credits",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Lulu is up.",
+   "Page 2 · Lulu jumps on Mama.",
+   "Page 4 · Lulu jumps on Omar.",
+   "Page 5 · Lulu jumps on Ali.",
+   "Page 6 · Lulu jumps on Sara.",
+   "Page 8 · Lulu naps.",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    1800,
+    2100
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "at-the-market",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "At the Market",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "featured": true,
+   "sortOrder": 6,
+   "description": "A Level 1 early reader in the First Reading Series for Little Muslims. Mama, Omar, Hiba and Baba shop at the market with simple sentences (“Mama has a bin”) — and Lulu the cat ends up in the pan! Includes before-reading word practice with a hidden red apple, and an after-reading match-the-word activity."
+  },
+  "id": "book-at-the-market",
+  "slug": "at-the-market",
+  "cat": "childrens-book",
+  "title": "At the Market",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "A Level 1 early reader in the First Reading Series for Little Muslims. Mama, Omar, Hiba and Baba shop at the market with simple sentences (“Mama has a bin”) — and Lulu the cat ends up in the pan! Includes before-reading word practice with a hidden red apple, and an after-reading match-the-word activity.",
+  "images": [
+   "assets/img/portfolio/at-the-market/front-1280.webp",
+   "assets/img/portfolio/at-the-market/inside-front-1280.webp",
+   "assets/img/portfolio/at-the-market/p01-mama-has-a-bin-1280.webp",
+   "assets/img/portfolio/at-the-market/p03-omar-has-a-bag-1280.webp",
+   "assets/img/portfolio/at-the-market/p05-hiba-has-a-hat-1280.webp",
+   "assets/img/portfolio/at-the-market/p06-baba-has-a-pan-1280.webp",
+   "assets/img/portfolio/at-the-market/p07-lulu-in-the-pan-1280.webp",
+   "assets/img/portfolio/at-the-market/p08-lets-go-1280.webp",
+   "assets/img/portfolio/at-the-market/inside-back-1280.webp",
+   "assets/img/portfolio/at-the-market/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/at-the-market/front-640.webp 640w, assets/img/portfolio/at-the-market/front-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/inside-front-640.webp 640w, assets/img/portfolio/at-the-market/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p01-mama-has-a-bin-640.webp 640w, assets/img/portfolio/at-the-market/p01-mama-has-a-bin-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p03-omar-has-a-bag-640.webp 640w, assets/img/portfolio/at-the-market/p03-omar-has-a-bag-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p05-hiba-has-a-hat-640.webp 640w, assets/img/portfolio/at-the-market/p05-hiba-has-a-hat-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p06-baba-has-a-pan-640.webp 640w, assets/img/portfolio/at-the-market/p06-baba-has-a-pan-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p07-lulu-in-the-pan-640.webp 640w, assets/img/portfolio/at-the-market/p07-lulu-in-the-pan-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p08-lets-go-640.webp 640w, assets/img/portfolio/at-the-market/p08-lets-go-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/inside-back-640.webp 640w, assets/img/portfolio/at-the-market/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/back-640.webp 640w, assets/img/portfolio/at-the-market/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of At the Market with the series line Level 1: Family Fun",
+   "Inside front cover with word practice and a reading guide",
+   "Page 1: Mama has a bin",
+   "Page 3: Omar has a bag",
+   "Page 5: Hiba has a hat",
+   "Page 6: Baba has a pan",
+   "Page 7: Lulu is in the pan",
+   "Page 8: Let’s go!",
+   "Inside back cover with after-reading questions and a match-the-word activity",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Mama has a bin.",
+   "Page 3 · Omar has a bag.",
+   "Page 5 · Hiba has a hat.",
+   "Page 6 · Baba has a pan.",
+   "Page 7 · Lulu is in the pan.",
+   "Page 8 · Let’s go!",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-at-the-market",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "At the Market",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "featured": true,
+   "sortOrder": 6,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader At the Market."
+  },
+  "id": "book-cover-at-the-market",
+  "slug": "cover-at-the-market",
+  "cat": "book-cover",
+  "title": "At the Market",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader At the Market.",
+  "images": [
+   "assets/img/portfolio/cover-at-the-market/front-1280.webp",
+   "assets/img/portfolio/cover-at-the-market/inside-front-1280.webp",
+   "assets/img/portfolio/cover-at-the-market/inside-back-1280.webp",
+   "assets/img/portfolio/cover-at-the-market/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-at-the-market/front-640.webp 640w, assets/img/portfolio/cover-at-the-market/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-at-the-market/inside-front-640.webp 640w, assets/img/portfolio/cover-at-the-market/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-at-the-market/inside-back-640.webp 640w, assets/img/portfolio/cover-at-the-market/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-at-the-market/back-640.webp 640w, assets/img/portfolio/cover-at-the-market/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of At the Market",
+   "Inside front cover of At the Market",
+   "Inside back cover of At the Market",
+   "Back cover of At the Market"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
    "slug": "cover-burger-ki-gadbad",
    "category": "book-cover",
    "projectType": "Illustrated cover",
@@ -15,7 +1395,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": null,
    "featured": true,
-   "sortOrder": 1,
+   "sortOrder": 7,
    "description": "Cover design for an Urdu children’s story on healthy eating: a bold blue comic-style front with a boy hiding behind a giant burger, and a back cover with the story summary for ages four to ten and publisher details."
   },
   "id": "book-cover-burger-ki-gadbad",
@@ -89,7 +1469,7 @@
    "publisherUrl": null,
    "isbn": null,
    "featured": true,
-   "sortOrder": 1,
+   "sortOrder": 7,
    "description": "A gentle rhyming picture book that follows a mother and her young son on a journey through special places in Islam, beginning with Makkah and Madinah and ending with a treasure-map page of more places to explore."
   },
   "id": "book-places-allah-loves",
@@ -208,7 +1588,7 @@
    "publisherUrl": null,
    "isbn": null,
    "featured": false,
-   "sortOrder": 2,
+   "sortOrder": 8,
    "description": "Front cover design for an Urdu picture book. Only the front cover was supplied."
   },
   "id": "book-cover-ek-thi-maano",
@@ -262,7 +1642,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-84-3",
    "featured": true,
-   "sortOrder": 2,
+   "sortOrder": 8,
    "description": "A bilingual Arabic–English story from the Asma’ul Husna series. A little white kitten asks questions about the kindness she sees around her, from a sick rabbit being nursed to ants helping each other, and discovers two of Allah’s beautiful names, Ar-Raheem (the Most Merciful) and Al-Wadood (the Most Loving), when she feels afraid in the forest."
   },
   "id": "book-i-am-loved",
@@ -415,7 +1795,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-56-0",
    "featured": false,
-   "sortOrder": 3,
+   "sortOrder": 9,
    "description": "Front and back cover for an Urdu children’s book introducing the names of Allah through a story of two children and the jungle animals."
   },
   "id": "book-cover-allah-taala-ke-pyare-naam",
@@ -477,7 +1857,7 @@
    "publisherUrl": null,
    "isbn": null,
    "featured": false,
-   "sortOrder": 3,
+   "sortOrder": 9,
    "description": "A warm Urdu picture book about Maano, a fluffy ginger cat. Wandering from busy bazaar streets to a quiet garden pond, she wonders whom to ask for food, decides to ask the One who made her and loves her, prays for food and water, and ends the night grateful, saying Alhamdulillah."
   },
   "id": "book-ek-thi-maano",
@@ -563,7 +1943,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": null,
    "featured": false,
-   "sortOrder": 4,
+   "sortOrder": 10,
    "description": "Front and back cover for an Arabic reader about family. The back cover carries a family-tree illustration and the publisher details."
   },
   "id": "book-cover-my-beautiful-family",
@@ -628,7 +2008,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-80-5",
    "featured": true,
-   "sortOrder": 4,
+   "sortOrder": 10,
    "description": "A heartwarming picture book about Hasan, whose curious mind leads him to tear paper plates, take apart toy cars and play a rusty fridge, and about Mama, who sighs “What a waste!” each time. Until she sees what Hasan is really doing, and learns to understand him and to marvel at how Allah has made every child different."
   },
   "id": "book-what-a-waste-hasan",
@@ -805,7 +2185,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-84-3",
    "featured": true,
-   "sortOrder": 5,
+   "sortOrder": 11,
    "description": "Front and back cover for a bilingual Arabic–English book from the Asma’ul Husna story series."
   },
   "id": "book-cover-i-am-loved",
@@ -870,7 +2250,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": null,
    "featured": false,
-   "sortOrder": 5,
+   "sortOrder": 11,
    "description": "A simple Arabic reader that introduces a girl's family one member at a time: father, mother, little brother, sister, grandmother and grandfather. Short vowelled sentences sit beside warm full-page illustrations, and the book closes with Urdu translations, a word-meaning table and an illustrated family tree."
   },
   "id": "book-my-beautiful-family",
@@ -1063,7 +2443,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": null,
    "featured": false,
-   "sortOrder": 6,
+   "sortOrder": 12,
    "description": "A comic-style Urdu story for ages four to ten. Sameer loves burgers, and eats them day and night, until a stale burger from a dirty street cart lands him in hospital. Light-hearted humour, vocabulary notes at the foot of each page, a food-safety checklist and a maze activity encourage children to eat well and safely."
   },
   "id": "book-burger-ki-gadbad",
@@ -1233,7 +2613,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": null,
    "featured": false,
-   "sortOrder": 6,
+   "sortOrder": 12,
    "description": "Front and back cover for a picture book that journeys through special places in Islam."
   },
   "id": "book-cover-places-allah-loves",
@@ -1285,6 +2665,167 @@
  },
  {
   "_manifest": {
+   "slug": "allah-taala-ke-pyare-naam",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Allah Ta’ala Ke Pyare Naam",
+   "subtitle": "اللہ تعالیٰ کے پیارے نام · An Urdu picture book on the names of Allah",
+   "author": "Ayesha Rana",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-56-0",
+   "featured": false,
+   "sortOrder": 13,
+   "description": "Ahmad and Umar go for a walk in the jungle and meet animals who each introduce one of Allah’s beautiful names: the elephants say Al-Kabeer, the rabbits Al-Baseer, the cows Al-Ahad, and so on through the peacocks, foxes, squirrels, giraffes, lion, bears and deer. Wooden signboards give each name and its meaning, and the story ends with the parrots’ Kalima and the boys’ promise to love Allah most."
+  },
+  "id": "book-allah-taala-ke-pyare-naam",
+  "slug": "allah-taala-ke-pyare-naam",
+  "cat": "childrens-book",
+  "title": "Allah Ta’ala Ke Pyare Naam",
+  "type": "Picture book",
+  "featured": false,
+  "sample": false,
+  "desc": "Ahmad and Umar go for a walk in the jungle and meet animals who each introduce one of Allah’s beautiful names: the elephants say Al-Kabeer, the rabbits Al-Baseer, the cows Al-Ahad, and so on through the peacocks, foxes, squirrels, giraffes, lion, bears and deer. Wooden signboards give each name and its meaning, and the story ends with the parrots’ Kalima and the boys’ promise to love Allah most.",
+  "images": [
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/cover-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/cover-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/cover-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/cover-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-2400.webp 2400w"
+  ],
+  "alts": [
+   "Full cover wrap: pink Urdu title on a pastel meadow with a fox, cow, giraffe, peacock, rabbit and squirrel, and a back cover with the story blurb, publisher logo and barcode",
+   "Page 2: two friends in white and orange kurtas with backpacks walk along a forest path and wonder whether the animals know about Allah",
+   "Page 3: two elephants bathe in a waterhole in a golden desert, with a signboard explaining Al-Kabeer",
+   "Page 4: a white and a brown rabbit hold carrots in a flower-filled pine forest, with a signboard explaining Al-Baseer",
+   "Page 5: two cows graze in front of a red barn, with a signboard explaining Al-Ahad",
+   "Page 6: two peacocks, one by a white fence and one on a tree trunk, with a signboard explaining Al-Waliyy",
+   "Page 7: two orange foxes, one in a red hat, in a misty autumn forest, with a signboard explaining As-Samee’",
+   "Page 8: a grey squirrel holding corn and an orange squirrel on a branch in an autumn wood, with a signboard explaining Al-Wadood",
+   "Page 9: two giraffes on a golden savanna, with a signboard explaining Al-Aleem",
+   "Page 10: a lion with a red mane stands on a rock against pink mountains, with a signboard explaining Al-Qawiyy",
+   "Page 11: a brown bear and a white bear share a bowl of honey beside a river, with a signboard explaining Ar-Razzaq",
+   "Page 12: two spotted deer rest by a stream beneath snowy mountains at dusk, with a signboard explaining Al-Khaliq",
+   "Page 13: four colourful macaws perch on a branch before a waterfall at night, saying that there is no god but Allah",
+   "Page 14: Ahmad and Umar walk home through a garden gate under a starry sky, followed by a peacock, fox, rabbit and giraffe"
+  ],
+  "labels": [
+   "Full cover (front and back)",
+   "Page 2 · Ahmad and Umar set out",
+   "Page 3 · Al-Kabeer, the Greatest",
+   "Page 4 · Al-Baseer, the All-Seeing",
+   "Page 5 · Al-Ahad, the One",
+   "Page 6 · Al-Waliyy, the Friend",
+   "Page 7 · As-Samee’, the All-Hearing",
+   "Page 8 · Al-Wadood, the Most Loving",
+   "Page 9 · Al-Aleem, the All-Knowing",
+   "Page 10 · Al-Qawiyy, the Strong",
+   "Page 11 · Ar-Razzaq, the Provider",
+   "Page 12 · Al-Khaliq, the Creator",
+   "Page 13 · La ilaha illallah",
+   "Page 14 · The way home"
+  ],
+  "dims": [
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ]
+  ],
+  "book": {
+   "subtitle": "اللہ تعالیٰ کے پیارے نام · An Urdu picture book on the names of Allah",
+   "author": "Ayesha Rana",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-56-0"
+  }
+ },
+ {
+  "_manifest": {
    "slug": "cover-arey-arey-dua-toh-parh-lo",
    "category": "book-cover",
    "projectType": "Illustrated cover",
@@ -1299,7 +2840,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-86-7",
    "featured": false,
-   "sortOrder": 7,
+   "sortOrder": 13,
    "description": "Front and back cover for an Urdu children’s book that teaches eleven masnoon duas through the story of little Ibrahim."
   },
   "id": "book-cover-arey-arey-dua-toh-parh-lo",
@@ -1364,7 +2905,7 @@
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-80-5",
    "featured": false,
-   "sortOrder": 8,
+   "sortOrder": 14,
    "description": "Front and back cover for a picture book celebrating that every child learns differently."
   },
   "id": "book-cover-what-a-waste-hasan",
@@ -1411,6 +2952,315 @@
    "publisher": "Flowers of Jannah Publications",
    "publisherUrl": "https://www.flowersofjannah.com",
    "isbn": "978-627-7685-80-5"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-kachhua-aur-khargosh",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Kachhua aur Khargosh",
+   "subtitle": "کچھوا اور خرگوش · Front & back cover",
+   "author": "Fatima Amir",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-99-7",
+   "featured": false,
+   "sortOrder": 99,
+   "description": "Front cover and full cover wrap (back + front) for an Urdu picture book about a rabbit and a tortoise."
+  },
+  "id": "book-cover-kachhua-aur-khargosh",
+  "slug": "cover-kachhua-aur-khargosh",
+  "cat": "book-cover",
+  "title": "Kachhua aur Khargosh",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front cover and full cover wrap (back + front) for an Urdu picture book about a rabbit and a tortoise.",
+  "images": [
+   "assets/img/portfolio/cover-kachhua-aur-khargosh/front-1280.webp",
+   "assets/img/portfolio/cover-kachhua-aur-khargosh/wrap-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-kachhua-aur-khargosh/front-640.webp 640w, assets/img/portfolio/cover-kachhua-aur-khargosh/front-1280.webp 1280w, assets/img/portfolio/cover-kachhua-aur-khargosh/front-2400.webp 2400w",
+   "assets/img/portfolio/cover-kachhua-aur-khargosh/wrap-640.webp 640w, assets/img/portfolio/cover-kachhua-aur-khargosh/wrap-1280.webp 1280w, assets/img/portfolio/cover-kachhua-aur-khargosh/wrap-2400.webp 2400w"
+  ],
+  "alts": [
+   "Front cover of Kachhua aur Khargosh",
+   "Full cover wrap of Kachhua aur Khargosh with back-cover blurb and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Full cover · back + front"
+  ],
+  "dims": [
+   [
+    2551,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ]
+  ],
+  "book": {
+   "subtitle": "کچھوا اور خرگوش · Front & back cover",
+   "author": "Fatima Amir",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-99-7"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "kachhua-aur-khargosh",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Kachhua aur Khargosh",
+   "subtitle": "کچھوا اور خرگوش · ایک دفعہ کا ذکر ہے… · An Urdu story",
+   "author": "Fatima Amir",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-99-7",
+   "featured": false,
+   "sortOrder": 99,
+   "description": "A rabbit and a tortoise race twice — once on land and once in the river — and learn that everyone has different strengths and that Allah made us different, so we should use our gifts to help each other instead of competing. An Urdu picture book."
+  },
+  "id": "book-kachhua-aur-khargosh",
+  "slug": "kachhua-aur-khargosh",
+  "cat": "childrens-book",
+  "title": "Kachhua aur Khargosh",
+  "type": "Picture book",
+  "featured": false,
+  "sample": false,
+  "desc": "A rabbit and a tortoise race twice — once on land and once in the river — and learn that everyone has different strengths and that Allah made us different, so we should use our gifts to help each other instead of competing. An Urdu picture book.",
+  "images": [
+   "assets/img/portfolio/kachhua-aur-khargosh/front-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p02-03-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p05-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p06-07-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p08-09-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p10-11-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p12-13-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p14-15-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/p16-1280.webp",
+   "assets/img/portfolio/kachhua-aur-khargosh/wrap-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/kachhua-aur-khargosh/front-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/front-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/front-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p02-03-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p02-03-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p02-03-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p05-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p05-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p05-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p06-07-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p06-07-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p06-07-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p08-09-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p08-09-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p08-09-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p10-11-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p10-11-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p10-11-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p12-13-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p12-13-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p12-13-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p14-15-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p14-15-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p14-15-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/p16-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/p16-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/p16-2400.webp 2400w",
+   "assets/img/portfolio/kachhua-aur-khargosh/wrap-640.webp 640w, assets/img/portfolio/kachhua-aur-khargosh/wrap-1280.webp 1280w, assets/img/portfolio/kachhua-aur-khargosh/wrap-2400.webp 2400w"
+  ],
+  "alts": [
+   "Front cover with the Urdu title: a rabbit and a tortoise in glasses sit on a country path in front of the tortoise-shell house",
+   "Pages 2–3: a mother reads a storybook to two boys and a toddler sitting in a cardboard box",
+   "Page 5: the school bell rings and the tortoise walks home while the rabbit calls after him",
+   "Pages 6–7: the rabbit challenges the tortoise to a race beside the river",
+   "Pages 8–9: the rabbit runs ahead and wins the first race on land",
+   "Pages 10–11: the worried rabbit paces his bedroom before the water race",
+   "Pages 12–13: the water race, the tortoise rescues the rabbit and brings him home",
+   "Pages 14–15: a wise owl teacher explains that everyone has different strengths",
+   "Page 16: the rabbit and the tortoise now work together as rescue helpers",
+   "Full cover wrap with the back-cover blurb, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Pages 2–3",
+   "Page 5",
+   "Pages 6–7",
+   "Pages 8–9",
+   "Pages 10–11",
+   "Pages 12–13",
+   "Pages 14–15",
+   "Page 16",
+   "Full cover · back + front"
+  ],
+  "dims": [
+   [
+    2551,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ],
+   [
+    2551,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ],
+   [
+    2551,
+    3579
+   ],
+   [
+    5102,
+    3579
+   ]
+  ],
+  "book": {
+   "subtitle": "کچھوا اور خرگوش · ایک دفعہ کا ذکر ہے… · An Urdu story",
+   "author": "Fatima Amir",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-99-7"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "kis-ne-sikhaya",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Kis Ne Sikhaya?",
+   "subtitle": "کس نے سکھایا؟ · Who taught them? · An Urdu story",
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 100,
+   "description": "A little boy asks his Baba how the animals know what to do. Birds fly, fish swim, the hoopoe pecks the tree, the spider spins her web, the bee makes honey, ants march in a line and the silkworm spins silk — and every time the answer comes: Allah taught them! An Urdu picture book of wonder and gratitude."
+  },
+  "id": "book-kis-ne-sikhaya",
+  "slug": "kis-ne-sikhaya",
+  "cat": "childrens-book",
+  "title": "Kis Ne Sikhaya?",
+  "type": "Picture book",
+  "featured": false,
+  "sample": false,
+  "desc": "A little boy asks his Baba how the animals know what to do. Birds fly, fish swim, the hoopoe pecks the tree, the spider spins her web, the bee makes honey, ants march in a line and the silkworm spins silk — and every time the answer comes: Allah taught them! An Urdu picture book of wonder and gratitude.",
+  "images": [
+   "assets/img/portfolio/kis-ne-sikhaya/spread-01-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-02-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-03-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-04-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-06-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-07-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-08-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-09-1280.webp",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-10-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/kis-ne-sikhaya/spread-01-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-01-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-01-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-02-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-02-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-02-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-03-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-03-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-03-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-04-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-04-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-04-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-06-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-06-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-06-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-07-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-07-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-07-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-08-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-08-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-08-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-09-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-09-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-09-2400.webp 2400w",
+   "assets/img/portfolio/kis-ne-sikhaya/spread-10-640.webp 640w, assets/img/portfolio/kis-ne-sikhaya/spread-10-1280.webp 1280w, assets/img/portfolio/kis-ne-sikhaya/spread-10-2400.webp 2400w"
+  ],
+  "alts": [
+   "Spread 1: a father and his son walk hand in hand through a garden with a hen, a snail and a nest of chicks; the son asks how animals know what to do",
+   "Spread 2: a boy with a bicycle watches colourful birds fly across a pink sky",
+   "Spread 3: a boy kneels by a pond full of colourful fish and a frog",
+   "Spread 4: a boy in a yellow kurta watches a hoopoe peck a hole in a tree trunk",
+   "Spread 6: two children look up at a spider in a huge web under a starry night sky",
+   "Spread 7: four children watch bees around a golden beehive among flowers",
+   "Spread 8: a boy on a stool watches a line of ants march along a yellow kitchen counter",
+   "Spread 9: a girl in an orange hijab gasps at a silkworm on a mulberry leaf",
+   "Spread 10: the father and son sit under a rainbow watching sheep, ducks and goats"
+  ],
+  "labels": [
+   "Spread 1",
+   "Spread 2 · Birds",
+   "Spread 3 · Fish",
+   "Spread 4 · Hoopoe",
+   "Spread 6 · Spider",
+   "Spread 7 · Bees",
+   "Spread 8 · Ants",
+   "Spread 9 · Silkworm",
+   "Spread 10 · The end"
+  ],
+  "dims": [
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ],
+   [
+    3600,
+    1800
+   ]
+  ],
+  "book": {
+   "subtitle": "کس نے سکھایا؟ · Who taught them? · An Urdu story",
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null
   }
  },
  {

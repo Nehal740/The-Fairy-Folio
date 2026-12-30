@@ -101,9 +101,11 @@
       </div></article>`;
   }
 
+  // Home/hub category tiles: chosen cover image per category (project id + image index)
+  const CAT_TILE = { "character-design": { id: "work-animal-friends", i: 2 }, "book-cover": { id: "book-cover-burger-ki-gadbad", i: 2 } };
   function catCard(c) {
     return `<a class="cat-card reveal" href="#/category/${c.slug}">
-      ${(() => { const r = realIn(c.slug); return r ? `<div class="thumb thumb--book">${projectImg(r, 0, "(max-width: 700px) 90vw, 380px")}</div>` : `<div class="thumb">${window.FF_ART(c.kind, c.slug, "")}</div>`; })()}
+      ${(() => { const f = CAT_TILE[c.slug], fp = f && PROJ.find((p) => p.id === f.id), r = fp || realIn(c.slug); return r ? `<div class="thumb thumb--book">${projectImg(r, fp ? Math.min(f.i, fp.images.length - 1) : 0, "(max-width: 700px) 90vw, 380px")}</div>` : `<div class="thumb">${window.FF_ART(c.kind, c.slug, "")}</div>`; })()}
       <div class="body"><h3>${c.icon} ${esc(c.name)}</h3><p>${esc(c.short)}</p><span class="arrow-link">Explore →</span></div></a>`;
   }
 
@@ -121,7 +123,18 @@
   const pages = {};
 
   pages.home = () => {
-    const featured = PROJ.filter((p) => p.featured);
+    /* Home showcase: a curated pick per category (manifest "homeFeatured" = position on the home page).
+       A book and its own cover card are never both shown: titles are de-duplicated across the whole section. */
+    const seenTitles = new Set();
+    const homeGroups = ["childrens-book", "book-cover", "character-design"].map((slug) => ({
+      c: cat(slug),
+      items: PROJ.filter((p) => p.cat === slug && p.home != null).sort((a, b) => a.home - b.home).filter((p) => {
+        const k = p.title.trim().toLowerCase(); if (seenTitles.has(k)) return false; seenTitles.add(k); return true; })
+    })).filter((g) => g.items.length);
+    const featuredHtml = homeGroups.length
+      ? homeGroups.map((g) => `<div class="home-group"><div class="home-group-head"><h3>${esc(g.c.name)}</h3><a class="home-viewall" href="#/category/${g.c.slug}">View all →</a></div>
+          <div class="grid grid--cards">${g.items.map(projectCard).join("")}</div></div>`).join("")
+      : `<div class="grid grid--cards">${PROJ.filter((p) => p.featured).map(projectCard).join("")}</div>`;
     const testi = TESTI.length ? `<section class="section section--cream"><div class="container"><div class="section-head center"><span class="eyebrow">Kind words</span><h2>What clients say</h2></div>
       <div class="grid grid--3">${TESTI.map((t) => `<figure class="value-card reveal"><blockquote style="margin:0 0 12px">“${esc(t.quote)}”</blockquote><figcaption><b>${esc(t.name)}</b>${t.role ? ", " + esc(t.role) : ""}</figcaption></figure>`).join("")}</div></div></section>` : "";
     return {
@@ -155,7 +168,7 @@
       <section class="section section--cream" id="featured"><div class="container">
         <div class="section-head center"><span class="eyebrow">Featured projects</span><h2>A look inside the folio</h2>
           <p class="lead">A selection across our service areas. Open any project for details and related work.</p></div>
-        <div class="grid grid--cards">${featured.map(projectCard).join("")}</div>
+        ${featuredHtml}
       </div></section>
 
       <section class="section"><div class="container">
@@ -196,7 +209,7 @@
           <div><span class="eyebrow">${c.icon} Service hub</span><h1>${esc(c.name)}</h1><p class="lead">${esc(c.intro)}</p>
             <ul class="checklist">${c.covers.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
             <div class="hero-actions"><a class="btn btn--primary" href="#/contact?category=${c.slug}">Enquire about this service</a></div></div>
-          ${(() => { const r = realIn(slug); return r ? `<div class="art-wrap art-wrap--real">${projectImg(r, Math.min(2, r.images.length - 1), "(max-width: 900px) 92vw, 560px")}</div>` : `<div class="art-wrap">${window.FF_ART(c.kind, c.slug, c.name + " illustration")}</div>`; })()}
+          ${(() => { const r = realIn(slug); return r ? `<div class="art-wrap art-wrap--real">${projectImg(r, r.book ? 0 : Math.min(2, r.images.length - 1), "(max-width: 900px) 92vw, 560px")}</div>` : `<div class="art-wrap">${window.FF_ART(c.kind, c.slug, c.name + " illustration")}</div>`; })()}
         </div></div></section>
       <section class="section"><div class="container">
         <div class="toolbar" id="hubToolbar">
@@ -218,7 +231,7 @@
         const grid = $("#hubGrid");
         const paint = () => {
           let list = items.filter((p) => (!filter || p.type === filter) && (!featuredOnly || p.featured));
-          list = list.slice().sort((a, b) => sort === "az" ? a.title.localeCompare(b.title) : (b.featured - a.featured) || a.title.localeCompare(b.title));
+          list = list.slice().sort((a, b) => sort === "az" ? a.title.localeCompare(b.title) : (b.featured - a.featured));  /* stable: featured first, then manifest sortOrder */
           grid.innerHTML = list.length ? list.map(projectCard).join("") :
             `<div class="empty" style="grid-column:1/-1"><div class="big">🔍</div><p>No projects match these filters yet.</p><button class="btn btn--soft btn--sm" type="button" id="resetHub">Reset filters</button></div>`;
           revealAll(); const r = $("#resetHub"); if (r) r.onclick = () => { filter = ""; featuredOnly = false; syncChips(); paint(); };
@@ -231,6 +244,7 @@
           syncChips(); paint();
         });
         $("#hubSort").addEventListener("change", (e) => { sort = e.target.value; paint(); });
+        paint();   /* first paint already follows "Featured first, then sortOrder" */
       }
     };
   };
@@ -273,6 +287,7 @@
             ${p.book ? `${p.book.author ? `<li><b>Written by</b><span>${esc(p.book.author)}</span></li>` : ""}
             ${p.book.illustrators && p.book.illustrators.length ? `<li><b>Illustrated by</b><span>${esc(p.book.illustrators.join(", "))}</span></li>` : ""}
             ${p.book.publisher ? `<li><b>Published by</b><span>${esc(p.book.publisher)}</span></li>` : ""}
+            ${(p.book.extraCredits || []).map((c) => `<li><b>${esc(c.label)}</b><span>${esc(c.value)}</span></li>`).join("")}
             ${p.book.isbn ? `<li><b>ISBN</b><span>${esc(p.book.isbn)}</span></li>` : ""}` : ""}
             ${p.style ? `<li><b>Style</b><span>${esc(p.style)}</span></li>` : ""}
             ${p.client ? `<li><b>Client</b><span>${esc(p.client)}</span></li>` : ""}

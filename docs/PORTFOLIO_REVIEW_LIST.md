@@ -68,3 +68,32 @@ Credits and ISBNs were read only from the supplied covers. Please check:
 - **Hasan files:** the front cover was in a file named "Book_8_Back_Cover__2". Front/back was decided from the image content.
 - **Burger Ki Gadbad:** a third image (cover artwork on white, with credits) is included after front and back.
 - Publisher website (flowersofjannah.com) is still unverified.
+
+## Allah Ta’ala Ke Pyare Naam — interior book (v2.7)
+- Added to Children’s Book Illustration with 14 images (full cover wrap + pages 2–14). Credits and ISBN 978-627-7685-56-0 are the ones printed on the cover (same as the cover card).
+- Title is my transliteration; the English meanings of the names (Al-Kabeer, Al-Baseer, …) are taken from the signboards in the artwork.
+- Page 13 carries a baked-in “@thefairyfolio” watermark in the supplied file; left as supplied.
+- Page 1 was not supplied (files start at page 2).
+
+
+## v2.9 — Lulu! and At the Market (featured, top of Children's Books and Book Covers)
+- Books and 4-image cover cards (front, inside front, inside back, back) added; all four are featured and sorted first.
+- **Missing pages (not supplied):** Lulu! pages 3 and 7; At the Market pages 2 and 4.
+- ISBNs read from the barcodes (check digits valid): Lulu! 978-627-7685-93-5, At the Market 978-627-7685-92-8.
+- Extra credits shown in the detail panel: "Concept & creative direction: Um Musa"; "Edited by: Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)". The back cover prints "Ayshà" and the inside cover "Aysha" — the inside-cover spelling is used; please confirm.
+- Back cover lists other series titles (Tickle Time, In the Tent, Under the Umbrella, Where's My Sock?) — not supplied yet.
+- Publisher website (flowersofjannah.com) is still unverified.
+- Hub sorting is now "Featured first, then manifest sortOrder" (was alphabetical).
+
+## v3.0 — In the Tent, Where's My Sock?, Tickle Time (featured, top) and Kachhua aur Khargosh (Urdu, bottom)
+- Each has a book entry (Children's Books) and a cover card (Book Covers). The three English early readers are featured and sorted first; the Urdu book and its cover card are NOT featured and sit at the bottom.
+- **Missing pages (not supplied):** In the Tent p3, p6; Where's My Sock? p2, p6; Tickle Time p2, p5; Kachhua aur Khargosh p1, p4.
+- ISBNs from barcodes (check digits valid): Tickle Time 978-627-7685-89-8; In the Tent 978-627-7685-90-4; Where's My Sock? 978-627-7685-94-2; Kachhua aur Khargosh 978-627-7685-99-7.
+- Kachhua aur Khargosh: title, author (Fatima Amir) and illustrators are my English transliteration of the Urdu cover — please confirm spellings. Cover card has the front cover and the full back+front wrap (no inside covers supplied).
+- Series list on the back covers still names "Under the Umbrella" — not supplied yet.
+- Hub now paints in "Featured first, then sortOrder" order on first load (before, the order applied only after clicking a filter).
+
+## v3.1 — Under the Umbrella + Urdu book
+- **Under the Umbrella** (featured, 3rd in the series order): ISBN 978-627-7685-91-1 from the barcode (check digit valid). Credits as printed. Pages 5 and 7 not supplied. Book-cover card has front, inside front, inside back, back.
+- **Urdu book "Kis Ne Sikhaya?"** (not featured, last): no cover/title page/credits were supplied, so the title is a *working title* taken from the repeated line «کس نے سکھایا … ؟ اللہ نے!». Author, illustrator, publisher and ISBN are marked unavailable and are not shown. Spread 5 not supplied. **No book-cover card** (no cover supplied).
+- Existing manifests with sortOrder ≥ 3 were shifted by +1 to place Under the Umbrella third.

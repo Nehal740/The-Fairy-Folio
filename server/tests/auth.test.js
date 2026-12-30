@@ -13,9 +13,12 @@ test('registration validates input and rejects duplicates', async () => {
   r = await c.post('/api/auth/register', { fullName: 'Ayesha Khan', email: 'ayesha@test.local', password: 'short' });
   assert.equal(r.status, 400);
   r = await c.post('/api/auth/register', { fullName: 'Ayesha Khan', email: 'Ayesha@Test.local', password: 'Strong-pass-12345' });
-  assert.equal(r.status, 201);
-  assert.equal(r.data.user.role, 'student');
+  assert.equal(r.status, 202);
+  assert.equal(r.data.verificationRequired, true);
   assert.ok(!JSON.stringify(r.data).includes('password'));
+  const v = await c.post('/api/auth/verify-email', { email: 'ayesha@test.local', code: h.lastCode('ayesha@test.local') });
+  assert.equal(v.status, 200);
+  assert.equal(v.data.user.role, 'student');
   const dup = await new h.Client().post('/api/auth/register', { fullName: 'Ayesha Again', email: 'ayesha@test.local', password: 'Strong-pass-12345' });
   assert.equal(dup.status, 409);
 });

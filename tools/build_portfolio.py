@@ -64,7 +64,7 @@ def build_project(m, is_book):
                       "publisher": m.get("publisher"), "publisherUrl": m.get("publisherUrl"), "isbn": m.get("isbn"), "featured": bool(m.get("featured")), "sortOrder": m.get("sortOrder", 999),
                       "description": m["description"]},
         "id": ("book-" if is_book else "work-") + slug, "slug": slug, "cat": m["category"], "title": m["title"],
-        "type": m["projectType"], "featured": bool(m.get("featured")), "sample": False,
+        "type": m["projectType"], "featured": bool(m.get("featured")), "home": m.get("homeFeatured"), "sample": False,
         "desc": m["description"],
         "images": images, "srcsets": srcsets, "alts": alts, "labels": labels, "dims": dims,
     }
@@ -72,6 +72,7 @@ def build_project(m, is_book):
         out["book"] = {"subtitle": m.get("subtitle"), "author": m.get("author"),
                        "illustrators": m.get("illustrators", []), "publisher": m.get("publisher"),
                        "publisherUrl": m.get("publisherUrl"), "isbn": m.get("isbn")}
+        if m.get("extraCredits"): out["book"]["extraCredits"] = m["extraCredits"]
     else:
         out["fit"] = "contain"                               # artwork is shown whole (never cropped) on a soft backdrop
         if m.get("style"): out["style"] = m["style"]

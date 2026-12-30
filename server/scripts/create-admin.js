@@ -17,10 +17,10 @@ const { hashPassword, passwordProblem } = require('../src/lib/password');
   await db.withTx(async (c) => {
     const { rows } = await c.query('SELECT id FROM users WHERE email=$1', [email]);
     if (rows[0]) {
-      await c.query('UPDATE users SET role_id=2, password_hash=$2, is_active=true, failed_login_count=0, locked_until=NULL WHERE id=$1', [rows[0].id, hash]);
+      await c.query('UPDATE users SET role_id=2, password_hash=$2, is_active=true, failed_login_count=0, locked_until=NULL, email_verified_at=COALESCE(email_verified_at, now()), welcome_sent_at=COALESCE(welcome_sent_at, now()) WHERE id=$1', [rows[0].id, hash]);
       console.log(`Existing account ${email} is now an administrator and its password was updated.`);
     } else {
-      const r = await c.query('INSERT INTO users (email, password_hash, role_id) VALUES ($1,$2,2) RETURNING id', [email, hash]);
+      const r = await c.query('INSERT INTO users (email, password_hash, role_id, email_verified_at, welcome_sent_at) VALUES ($1,$2,2, now(), now()) RETURNING id', [email, hash]);
       await c.query('INSERT INTO user_profiles (user_id, full_name) VALUES ($1,$2)', [r.rows[0].id, name]);
       console.log(`Administrator ${email} created.`);
     }

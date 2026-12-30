@@ -1,0 +1,91 @@
+{
+  "slug": "in-the-tent",
+  "category": "childrens-book",
+  "projectType": "Early reader",
+  "title": "In the Tent",
+  "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+  "isbn": "978-627-7685-90-4",
+  "featured": true,
+  "sortOrder": 2,
+  "description": "Hiba is in a tent — then Baba, Sara and Ali squeeze in too. But what happens when Lulu the cat leaps on top? A Level 1 early reader in the First Reading Series for Little Muslims, with before-reading word practice, a hidden-ladybird hunt and an after-reading match-the-name activity.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN from the barcode; check digit valid). Pages 3 and 6 not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of In the Tent: a family squeezed into a garden tent while Lulu the cat leaps on top"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover · Before reading",
+      "alt": "Inside front cover with word practice, tricky words, names and a reading guide"
+    },
+    {
+      "id": "p01-hiba-in-a-tent",
+      "source": "p01-hiba-in-a-tent.png",
+      "label": "Page 1 · Hiba is in a tent.",
+      "alt": "Page 1: Hiba sits in a garden tent holding a torch and a toy rabbit"
+    },
+    {
+      "id": "p02-baba-in-the-tent",
+      "source": "p02-baba-in-the-tent.png",
+      "label": "Page 2 · Baba is in the tent.",
+      "alt": "Page 2: Baba joins Hiba in the tent"
+    },
+    {
+      "id": "p04-sara-in-the-tent",
+      "source": "p04-sara-in-the-tent.png",
+      "label": "Page 4 · Sara is in the tent.",
+      "alt": "Page 4: Sara crawls into the tent with the family"
+    },
+    {
+      "id": "p05-ali-in-the-tent",
+      "source": "p05-ali-in-the-tent.png",
+      "label": "Page 5 · Ali is in the tent.",
+      "alt": "Page 5: Ali kneels beside the tent entrance"
+    },
+    {
+      "id": "p07-lulu-on-the-tent",
+      "source": "p07-lulu-on-the-tent.png",
+      "label": "Page 7 · Lulu is on the tent!",
+      "alt": "Page 7: Lulu the cat jumps on top of the tent"
+    },
+    {
+      "id": "p08-the-tent-is-a-mess",
+      "source": "p08-the-tent-is-a-mess.png",
+      "label": "Page 8 · The tent is a mess!",
+      "alt": "Page 8: the tent has collapsed and the family laughs among the blankets"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover · After reading",
+      "alt": "Inside back cover with after-reading questions, a match-the-name activity and credits"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with blurb, series list, publisher details and barcode"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

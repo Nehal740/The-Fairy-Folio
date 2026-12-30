@@ -1,0 +1,67 @@
+{
+  "slug": "kis-ne-sikhaya",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "title": "Kis Ne Sikhaya?",
+  "subtitle": "کس نے سکھایا؟ · Who taught them? · An Urdu story",
+  "featured": false,
+  "sortOrder": 100,
+  "description": "A little boy asks his Baba how the animals know what to do. Birds fly, fish swim, the hoopoe pecks the tree, the spider spins her web, the bee makes honey, ants march in a line and the silkworm spins silk — and every time the answer comes: Allah taught them! An Urdu picture book of wonder and gratitude.",
+  "_note": "No cover, title page or credits were supplied, so the title is a working title taken from the repeated line “کس نے سکھایا … ؟ اللہ نے!”. Author, illustrator, publisher and ISBN are unavailable and are not shown. Spread 5 not supplied.",
+  "images": [
+    {
+      "id": "spread-01",
+      "source": "s01.png",
+      "label": "Spread 1",
+      "alt": "Spread 1: a father and his son walk hand in hand through a garden with a hen, a snail and a nest of chicks; the son asks how animals know what to do"
+    },
+    {
+      "id": "spread-02",
+      "source": "s02.png",
+      "label": "Spread 2 · Birds",
+      "alt": "Spread 2: a boy with a bicycle watches colourful birds fly across a pink sky"
+    },
+    {
+      "id": "spread-03",
+      "source": "s03.png",
+      "label": "Spread 3 · Fish",
+      "alt": "Spread 3: a boy kneels by a pond full of colourful fish and a frog"
+    },
+    {
+      "id": "spread-04",
+      "source": "s04.png",
+      "label": "Spread 4 · Hoopoe",
+      "alt": "Spread 4: a boy in a yellow kurta watches a hoopoe peck a hole in a tree trunk"
+    },
+    {
+      "id": "spread-06",
+      "source": "s06.png",
+      "label": "Spread 6 · Spider",
+      "alt": "Spread 6: two children look up at a spider in a huge web under a starry night sky"
+    },
+    {
+      "id": "spread-07",
+      "source": "s07.png",
+      "label": "Spread 7 · Bees",
+      "alt": "Spread 7: four children watch bees around a golden beehive among flowers"
+    },
+    {
+      "id": "spread-08",
+      "source": "s08.png",
+      "label": "Spread 8 · Ants",
+      "alt": "Spread 8: a boy on a stool watches a line of ants march along a yellow kitchen counter"
+    },
+    {
+      "id": "spread-09",
+      "source": "s09.png",
+      "label": "Spread 9 · Silkworm",
+      "alt": "Spread 9: a girl in an orange hijab gasps at a silkworm on a mulberry leaf"
+    },
+    {
+      "id": "spread-10",
+      "source": "s10.png",
+      "label": "Spread 10 · The end",
+      "alt": "Spread 10: the father and son sit under a rainbow watching sheep, ducks and goats"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import re
 """Playwright UI checks for the LMS pages. Needs the server running on :3000 with the sample course seeded
 and an admin account (see docs/LMS_TEST_REPORT.md). Run: python3 tests/lms_ui.py"""
 import sys, time, json
@@ -49,6 +50,18 @@ with sync_playwright() as p:
     pg.click("#regForm button[type=submit]"); pg.wait_for_selector("#rgStatus .lms-note--error", timeout=5000)
     check("weak password rejected with message", True)
     pg.fill("#rg_pw", "Student-Pass-2026!"); pg.click("#regForm button[type=submit]")
+    pg.wait_for_selector("#veForm", timeout=8000)       # a 6-digit code is emailed first
+    check("register leads to the email verification screen", "#/verify-email" in pg.url)
+    pg.fill("#ve_code", "000000"); pg.click("#veForm button[type=submit]"); pg.wait_for_selector("#veStatus .lms-note--error", timeout=5000)
+    check("wrong code is rejected with a message", "not correct" in pg.locator("#veStatus").inner_text().lower())
+    code = None
+    for _ in range(20):
+        txt = open("/tmp/ff-server.log", encoding="utf-8", errors="ignore").read()
+        m = re.findall(r"To: " + re.escape(email) + r"\s+Subject:[^\n]*\n\n(?:[^\n]*\n)*?[^\n]*code is: (\d{6})", txt)
+        if m: code = m[-1]; break
+        time.sleep(0.5)
+    check("verification code was emailed (dev console)", bool(code))
+    pg.fill("#ve_code", code); pg.click("#veForm button[type=submit]")
     pg.wait_for_selector(".lms-detail", timeout=8000)   # returned to the course they tried to enrol in
     check("after register, returned to the course they wanted", "#/courses/" in pg.url)
 

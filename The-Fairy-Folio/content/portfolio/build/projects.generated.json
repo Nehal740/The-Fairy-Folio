@@ -1,0 +1,2536 @@
+[
+ {
+  "_manifest": {
+   "slug": "cover-lulu",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Lulu!",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "featured": true,
+   "sortOrder": 1,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Lulu!."
+  },
+  "id": "book-cover-lulu",
+  "slug": "cover-lulu",
+  "cat": "book-cover",
+  "title": "Lulu!",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Lulu!.",
+  "images": [
+   "assets/img/portfolio/cover-lulu/front-1280.webp",
+   "assets/img/portfolio/cover-lulu/inside-front-1280.webp",
+   "assets/img/portfolio/cover-lulu/inside-back-1280.webp",
+   "assets/img/portfolio/cover-lulu/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-lulu/front-640.webp 640w, assets/img/portfolio/cover-lulu/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-lulu/inside-front-640.webp 640w, assets/img/portfolio/cover-lulu/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-lulu/inside-back-640.webp 640w, assets/img/portfolio/cover-lulu/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-lulu/back-640.webp 640w, assets/img/portfolio/cover-lulu/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Lulu!",
+   "Inside front cover of Lulu!",
+   "Inside back cover of Lulu!",
+   "Back cover of Lulu!"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    1800,
+    2100
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "lulu",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "Lulu!",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "featured": true,
+   "sortOrder": 1,
+   "description": "Lulu the cat is up and ready for fun! A Level 1 early reader about family, in the First Reading Series for Little Muslims: short, repeated sentences (“Lulu jumps on Mama”) with warm kitchen scenes, plus before-reading word practice, a hidden-object hunt and after-reading questions."
+  },
+  "id": "book-lulu",
+  "slug": "lulu",
+  "cat": "childrens-book",
+  "title": "Lulu!",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "Lulu the cat is up and ready for fun! A Level 1 early reader about family, in the First Reading Series for Little Muslims: short, repeated sentences (“Lulu jumps on Mama”) with warm kitchen scenes, plus before-reading word practice, a hidden-object hunt and after-reading questions.",
+  "images": [
+   "assets/img/portfolio/lulu/front-1280.webp",
+   "assets/img/portfolio/lulu/inside-front-1280.webp",
+   "assets/img/portfolio/lulu/p01-lulu-is-up-1280.webp",
+   "assets/img/portfolio/lulu/p02-jumps-on-mama-1280.webp",
+   "assets/img/portfolio/lulu/p04-jumps-on-omar-1280.webp",
+   "assets/img/portfolio/lulu/p05-jumps-on-ali-1280.webp",
+   "assets/img/portfolio/lulu/p06-jumps-on-sara-1280.webp",
+   "assets/img/portfolio/lulu/p08-lulu-naps-1280.webp",
+   "assets/img/portfolio/lulu/inside-back-1280.webp",
+   "assets/img/portfolio/lulu/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/lulu/front-640.webp 640w, assets/img/portfolio/lulu/front-1280.webp 1280w",
+   "assets/img/portfolio/lulu/inside-front-640.webp 640w, assets/img/portfolio/lulu/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p01-lulu-is-up-640.webp 640w, assets/img/portfolio/lulu/p01-lulu-is-up-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p02-jumps-on-mama-640.webp 640w, assets/img/portfolio/lulu/p02-jumps-on-mama-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p04-jumps-on-omar-640.webp 640w, assets/img/portfolio/lulu/p04-jumps-on-omar-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p05-jumps-on-ali-640.webp 640w, assets/img/portfolio/lulu/p05-jumps-on-ali-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p06-jumps-on-sara-640.webp 640w, assets/img/portfolio/lulu/p06-jumps-on-sara-1280.webp 1280w",
+   "assets/img/portfolio/lulu/p08-lulu-naps-640.webp 640w, assets/img/portfolio/lulu/p08-lulu-naps-1280.webp 1280w",
+   "assets/img/portfolio/lulu/inside-back-640.webp 640w, assets/img/portfolio/lulu/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/lulu/back-640.webp 640w, assets/img/portfolio/lulu/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Lulu!: the title with the series line Level 1: Family Fun",
+   "Inside front cover with word practice, tricky words, character names and a reading guide",
+   "Page 1: Lulu the cat stretches on a pink cushion in the kitchen",
+   "Page 2: Lulu jumps on Mama",
+   "Page 4: Lulu jumps on Omar",
+   "Page 5: Lulu jumps on Ali",
+   "Page 6: Lulu jumps on Sara",
+   "Page 8: Lulu naps",
+   "Inside back cover with after-reading questions, fill-in-the-blanks and credits",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Lulu is up.",
+   "Page 2 · Lulu jumps on Mama.",
+   "Page 4 · Lulu jumps on Omar.",
+   "Page 5 · Lulu jumps on Ali.",
+   "Page 6 · Lulu jumps on Sara.",
+   "Page 8 · Lulu naps.",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    1800,
+    2100
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-93-5",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "at-the-market",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "At the Market",
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "featured": true,
+   "sortOrder": 2,
+   "description": "A Level 1 early reader in the First Reading Series for Little Muslims. Mama, Omar, Hiba and Baba shop at the market with simple sentences (“Mama has a bin”) — and Lulu the cat ends up in the pan! Includes before-reading word practice with a hidden red apple, and an after-reading match-the-word activity."
+  },
+  "id": "book-at-the-market",
+  "slug": "at-the-market",
+  "cat": "childrens-book",
+  "title": "At the Market",
+  "type": "Early reader",
+  "featured": true,
+  "sample": false,
+  "desc": "A Level 1 early reader in the First Reading Series for Little Muslims. Mama, Omar, Hiba and Baba shop at the market with simple sentences (“Mama has a bin”) — and Lulu the cat ends up in the pan! Includes before-reading word practice with a hidden red apple, and an after-reading match-the-word activity.",
+  "images": [
+   "assets/img/portfolio/at-the-market/front-1280.webp",
+   "assets/img/portfolio/at-the-market/inside-front-1280.webp",
+   "assets/img/portfolio/at-the-market/p01-mama-has-a-bin-1280.webp",
+   "assets/img/portfolio/at-the-market/p03-omar-has-a-bag-1280.webp",
+   "assets/img/portfolio/at-the-market/p05-hiba-has-a-hat-1280.webp",
+   "assets/img/portfolio/at-the-market/p06-baba-has-a-pan-1280.webp",
+   "assets/img/portfolio/at-the-market/p07-lulu-in-the-pan-1280.webp",
+   "assets/img/portfolio/at-the-market/p08-lets-go-1280.webp",
+   "assets/img/portfolio/at-the-market/inside-back-1280.webp",
+   "assets/img/portfolio/at-the-market/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/at-the-market/front-640.webp 640w, assets/img/portfolio/at-the-market/front-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/inside-front-640.webp 640w, assets/img/portfolio/at-the-market/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p01-mama-has-a-bin-640.webp 640w, assets/img/portfolio/at-the-market/p01-mama-has-a-bin-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p03-omar-has-a-bag-640.webp 640w, assets/img/portfolio/at-the-market/p03-omar-has-a-bag-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p05-hiba-has-a-hat-640.webp 640w, assets/img/portfolio/at-the-market/p05-hiba-has-a-hat-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p06-baba-has-a-pan-640.webp 640w, assets/img/portfolio/at-the-market/p06-baba-has-a-pan-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p07-lulu-in-the-pan-640.webp 640w, assets/img/portfolio/at-the-market/p07-lulu-in-the-pan-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/p08-lets-go-640.webp 640w, assets/img/portfolio/at-the-market/p08-lets-go-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/inside-back-640.webp 640w, assets/img/portfolio/at-the-market/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/at-the-market/back-640.webp 640w, assets/img/portfolio/at-the-market/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of At the Market with the series line Level 1: Family Fun",
+   "Inside front cover with word practice and a reading guide",
+   "Page 1: Mama has a bin",
+   "Page 3: Omar has a bag",
+   "Page 5: Hiba has a hat",
+   "Page 6: Baba has a pan",
+   "Page 7: Lulu is in the pan",
+   "Page 8: Let’s go!",
+   "Inside back cover with after-reading questions and a match-the-word activity",
+   "Back cover with blurb, series list, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover · Before reading",
+   "Page 1 · Mama has a bin.",
+   "Page 3 · Omar has a bag.",
+   "Page 5 · Hiba has a hat.",
+   "Page 6 · Baba has a pan.",
+   "Page 7 · Lulu is in the pan.",
+   "Page 8 · Let’s go!",
+   "Inside back cover · After reading",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-at-the-market",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "At the Market",
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "featured": true,
+   "sortOrder": 2,
+   "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader At the Market."
+  },
+  "id": "book-cover-at-the-market",
+  "slug": "cover-at-the-market",
+  "cat": "book-cover",
+  "title": "At the Market",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader At the Market.",
+  "images": [
+   "assets/img/portfolio/cover-at-the-market/front-1280.webp",
+   "assets/img/portfolio/cover-at-the-market/inside-front-1280.webp",
+   "assets/img/portfolio/cover-at-the-market/inside-back-1280.webp",
+   "assets/img/portfolio/cover-at-the-market/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-at-the-market/front-640.webp 640w, assets/img/portfolio/cover-at-the-market/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-at-the-market/inside-front-640.webp 640w, assets/img/portfolio/cover-at-the-market/inside-front-1280.webp 1280w",
+   "assets/img/portfolio/cover-at-the-market/inside-back-640.webp 640w, assets/img/portfolio/cover-at-the-market/inside-back-1280.webp 1280w",
+   "assets/img/portfolio/cover-at-the-market/back-640.webp 640w, assets/img/portfolio/cover-at-the-market/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of At the Market",
+   "Inside front cover of At the Market",
+   "Inside back cover of At the Market",
+   "Back cover of At the Market"
+  ],
+  "labels": [
+   "Front cover",
+   "Inside front cover",
+   "Inside back cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ],
+   [
+    2025,
+    2363
+   ]
+  ],
+  "book": {
+   "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+   "author": "Zara Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-92-8",
+   "extraCredits": [
+    {
+     "label": "Concept & creative direction",
+     "value": "Um Musa"
+    },
+    {
+     "label": "Edited by",
+     "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+   ]
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-burger-ki-gadbad",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Burger Ki Gadbad",
+   "subtitle": "برگر کی گڑبڑ · Front & back cover",
+   "author": "Maheen Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null,
+   "featured": true,
+   "sortOrder": 3,
+   "description": "Cover design for an Urdu children’s story on healthy eating: a bold blue comic-style front with a boy hiding behind a giant burger, and a back cover with the story summary for ages four to ten and publisher details."
+  },
+  "id": "book-cover-burger-ki-gadbad",
+  "slug": "cover-burger-ki-gadbad",
+  "cat": "book-cover",
+  "title": "Burger Ki Gadbad",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Cover design for an Urdu children’s story on healthy eating: a bold blue comic-style front with a boy hiding behind a giant burger, and a back cover with the story summary for ages four to ten and publisher details.",
+  "images": [
+   "assets/img/portfolio/cover-burger-ki-gadbad/front-1280.webp",
+   "assets/img/portfolio/cover-burger-ki-gadbad/back-1280.webp",
+   "assets/img/portfolio/cover-burger-ki-gadbad/front-artwork-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-burger-ki-gadbad/front-640.webp 640w, assets/img/portfolio/cover-burger-ki-gadbad/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-burger-ki-gadbad/back-640.webp 640w, assets/img/portfolio/cover-burger-ki-gadbad/back-1280.webp 1280w",
+   "assets/img/portfolio/cover-burger-ki-gadbad/front-artwork-640.webp 640w, assets/img/portfolio/cover-burger-ki-gadbad/front-artwork-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover: a boy hides his face behind a giant sesame burger on a blue comic-style background with yellow bursts under the yellow Urdu title",
+   "Back cover with the Urdu story summary for ages four to ten, the publisher logo, website and contact email",
+   "Cover artwork on white with the Urdu title and the writer and illustrator credits"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover",
+   "Cover artwork · Title and credits"
+  ],
+  "dims": [
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ]
+  ],
+  "book": {
+   "subtitle": "برگر کی گڑبڑ · Front & back cover",
+   "author": "Maheen Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "places-allah-loves",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Places Allah Loves",
+   "subtitle": "A journey through special places in Islam",
+   "author": "Reema Zaman",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib",
+    "Sidra Saqib"
+   ],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": true,
+   "sortOrder": 3,
+   "description": "A gentle rhyming picture book that follows a mother and her young son on a journey through special places in Islam, beginning with Makkah and Madinah and ending with a treasure-map page of more places to explore."
+  },
+  "id": "book-places-allah-loves",
+  "slug": "places-allah-loves",
+  "cat": "childrens-book",
+  "title": "Places Allah Loves",
+  "type": "Picture book",
+  "featured": true,
+  "sample": false,
+  "desc": "A gentle rhyming picture book that follows a mother and her young son on a journey through special places in Islam, beginning with Makkah and Madinah and ending with a treasure-map page of more places to explore.",
+  "images": [
+   "assets/img/portfolio/places-allah-loves/cover-1280.webp",
+   "assets/img/portfolio/places-allah-loves/title-page-1280.webp",
+   "assets/img/portfolio/places-allah-loves/makkah-1280.webp",
+   "assets/img/portfolio/places-allah-loves/madinah-1280.webp",
+   "assets/img/portfolio/places-allah-loves/p10-11-1280.webp",
+   "assets/img/portfolio/places-allah-loves/p14-15-1280.webp",
+   "assets/img/portfolio/places-allah-loves/p18-19-1280.webp",
+   "assets/img/portfolio/places-allah-loves/more-places-1280.webp",
+   "assets/img/portfolio/places-allah-loves/back-cover-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/places-allah-loves/cover-640.webp 640w, assets/img/portfolio/places-allah-loves/cover-1280.webp 1280w, assets/img/portfolio/places-allah-loves/cover-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/title-page-640.webp 640w, assets/img/portfolio/places-allah-loves/title-page-1280.webp 1280w, assets/img/portfolio/places-allah-loves/title-page-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/makkah-640.webp 640w, assets/img/portfolio/places-allah-loves/makkah-1280.webp 1280w, assets/img/portfolio/places-allah-loves/makkah-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/madinah-640.webp 640w, assets/img/portfolio/places-allah-loves/madinah-1280.webp 1280w, assets/img/portfolio/places-allah-loves/madinah-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/p10-11-640.webp 640w, assets/img/portfolio/places-allah-loves/p10-11-1280.webp 1280w, assets/img/portfolio/places-allah-loves/p10-11-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/p14-15-640.webp 640w, assets/img/portfolio/places-allah-loves/p14-15-1280.webp 1280w",
+   "assets/img/portfolio/places-allah-loves/p18-19-640.webp 640w, assets/img/portfolio/places-allah-loves/p18-19-1280.webp 1280w, assets/img/portfolio/places-allah-loves/p18-19-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/more-places-640.webp 640w, assets/img/portfolio/places-allah-loves/more-places-1280.webp 1280w, assets/img/portfolio/places-allah-loves/more-places-2400.webp 2400w",
+   "assets/img/portfolio/places-allah-loves/back-cover-640.webp 640w, assets/img/portfolio/places-allah-loves/back-cover-1280.webp 1280w, assets/img/portfolio/places-allah-loves/back-cover-2400.webp 2400w"
+  ],
+  "alts": [
+   "Front cover of Places Allah Loves: a smiling mother in a hijab holds her laughing young son's hand in front of a mosque at night, with camels behind them",
+   "Title page of Places Allah Loves with the book credits, a crescent moon, stars, clouds and a minaret",
+   "Pages 4 and 5, Makkah: a mother and her young son in white ihram pointing at the Kaaba, surrounded by pilgrims",
+   "Pages 6 and 7, Madinah: a mother and her son pointing toward a green-domed mosque, with market stalls and palm trees",
+   "Pages 10 and 11: a group of children and adults in a sunlit stone courtyard in front of a mosque with a black dome, a golden dome beside it",
+   "Pages 14 and 15: a mother and her young son kneeling at the edge of a lake, the boy touching the water",
+   "Pages 18 and 19: a boy and his mother at the entrance of a rocky cave, with two white doves and a spider web",
+   "Page 20, More Places to Explore: a treasure-map page showing the Red Sea, Mount Sinai, the River Nile and the Zamzam Well",
+   "Back cover of Places Allah Loves with a short introduction to the book on a night-sky background"
+  ],
+  "labels": [
+   "Front cover",
+   "Title page",
+   "Pages 4–5 · Makkah",
+   "Pages 6–7 · Madinah",
+   "Pages 10–11",
+   "Pages 14–15",
+   "Pages 18–19",
+   "Page 20 · More places to explore",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    4800,
+    2400
+   ],
+   [
+    4800,
+    2400
+   ],
+   [
+    2797,
+    2400
+   ],
+   [
+    2256,
+    1717
+   ],
+   [
+    2752,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "A journey through special places in Islam",
+   "author": "Reema Zaman",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib",
+    "Sidra Saqib"
+   ],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-ek-thi-maano",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Ek Thi Maano",
+   "subtitle": "ایک تھی مانو · Front cover",
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 4,
+   "description": "Front cover design for an Urdu picture book. Only the front cover was supplied."
+  },
+  "id": "book-cover-ek-thi-maano",
+  "slug": "cover-ek-thi-maano",
+  "cat": "book-cover",
+  "title": "Ek Thi Maano",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front cover design for an Urdu picture book. Only the front cover was supplied.",
+  "images": [
+   "assets/img/portfolio/cover-ek-thi-maano/front-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-ek-thi-maano/front-640.webp 640w, assets/img/portfolio/cover-ek-thi-maano/front-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of the Urdu picture book Ek Thi Maano"
+  ],
+  "labels": [
+   "Front cover"
+  ],
+  "dims": [
+   [
+    1800,
+    1875
+   ]
+  ],
+  "book": {
+   "subtitle": "ایک تھی مانو · Front cover",
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "i-am-loved",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "I Am Loved!",
+   "subtitle": "أنا محبوبة! · Bilingual “Asma’ul Husna” Story Series",
+   "author": "Sara Annuri",
+   "illustrators": [
+    "Sidra Saqib",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-84-3",
+   "featured": true,
+   "sortOrder": 4,
+   "description": "A bilingual Arabic–English story from the Asma’ul Husna series. A little white kitten asks questions about the kindness she sees around her, from a sick rabbit being nursed to ants helping each other, and discovers two of Allah’s beautiful names, Ar-Raheem (the Most Merciful) and Al-Wadood (the Most Loving), when she feels afraid in the forest."
+  },
+  "id": "book-i-am-loved",
+  "slug": "i-am-loved",
+  "cat": "childrens-book",
+  "title": "I Am Loved!",
+  "type": "Picture book",
+  "featured": true,
+  "sample": false,
+  "desc": "A bilingual Arabic–English story from the Asma’ul Husna series. A little white kitten asks questions about the kindness she sees around her, from a sick rabbit being nursed to ants helping each other, and discovers two of Allah’s beautiful names, Ar-Raheem (the Most Merciful) and Al-Wadood (the Most Loving), when she feels afraid in the forest.",
+  "images": [
+   "assets/img/portfolio/i-am-loved/cover-1280.webp",
+   "assets/img/portfolio/i-am-loved/title-page-1280.webp",
+   "assets/img/portfolio/i-am-loved/sick-rabbit-640.webp",
+   "assets/img/portfolio/i-am-loved/ants-640.webp",
+   "assets/img/portfolio/i-am-loved/sparrow-nest-640.webp",
+   "assets/img/portfolio/i-am-loved/butterfly-web-640.webp",
+   "assets/img/portfolio/i-am-loved/butterfly-freed-640.webp",
+   "assets/img/portfolio/i-am-loved/dark-shadow-640.webp",
+   "assets/img/portfolio/i-am-loved/fox-640.webp",
+   "assets/img/portfolio/i-am-loved/ants-and-stones-640.webp",
+   "assets/img/portfolio/i-am-loved/hug-640.webp",
+   "assets/img/portfolio/i-am-loved/names-page-1280.webp",
+   "assets/img/portfolio/i-am-loved/back-cover-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/i-am-loved/cover-640.webp 640w, assets/img/portfolio/i-am-loved/cover-1280.webp 1280w",
+   "assets/img/portfolio/i-am-loved/title-page-640.webp 640w, assets/img/portfolio/i-am-loved/title-page-1280.webp 1280w",
+   "assets/img/portfolio/i-am-loved/sick-rabbit-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/ants-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/sparrow-nest-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/butterfly-web-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/butterfly-freed-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/dark-shadow-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/fox-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/ants-and-stones-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/hug-640.webp 640w",
+   "assets/img/portfolio/i-am-loved/names-page-640.webp 640w, assets/img/portfolio/i-am-loved/names-page-1280.webp 1280w",
+   "assets/img/portfolio/i-am-loved/back-cover-640.webp 640w, assets/img/portfolio/i-am-loved/back-cover-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of I Am Loved!: a happy white kitten reaches for a blue butterfly on a sunlit forest path, under the Arabic and English titles",
+   "Title page with the Arabic and English titles, six labelled animals (cat, sparrow, rabbit, butterfly, fox and ant) and the book credits",
+   "A mother cat and her kitten beside a basket of carrots and medicine, looking at a sick rabbit resting in a burrow with a cold pack on its head, in front of a thatched cottage",
+   "A big white cat watches a line of red ants carrying leaves, one ant with a bandaged head carried on another's back, near a tree-root nest",
+   "A smiling kitten waves up at a mother sparrow feeding two chicks in a nest on a tree beside a stream and flower meadow",
+   "A sad white kitten rests its paws on a mossy branch and watches a blue butterfly caught in a spider's web",
+   "The kitten happily swats the web so the blue butterfly can fly away, in a forest with red mushrooms and flowers",
+   "A frightened kitten cries on a dark forest path while the black silhouette of an animal looms behind her",
+   "A fox licks its lips as it leans over the crying kitten on a dim forest path beside red mushrooms",
+   "The fox yelps as ants swarm over him and stones fall, while a sparrow flies above and the white cat and kitten look on",
+   "The fox runs away while three sparrows and a few ants celebrate and the white cat hugs the kitten tightly",
+   "A page about Allah's Most Beautiful Names showing Ar-Raheem, the Most Merciful, and Al-Wadood, the Most Loving, on watercolour clouds, with a verse from Surah Hud",
+   "Back cover with a story summary on a parchment scroll over a forest path, and the publisher's logo, website and ISBN barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Title page",
+   "Caring for the sick rabbit",
+   "The hard-working ants",
+   "The sparrow and her chicks",
+   "The butterfly in the web",
+   "Setting the butterfly free",
+   "A dark shadow in the forest",
+   "The fox",
+   "Help arrives",
+   "Safe again",
+   "Two beautiful names",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    1556,
+    2000
+   ],
+   [
+    1556,
+    2000
+   ],
+   [
+    1190,
+    1196
+   ],
+   [
+    1189,
+    1186
+   ],
+   [
+    1185,
+    1183
+   ],
+   [
+    1191,
+    1211
+   ],
+   [
+    1200,
+    1214
+   ],
+   [
+    1218,
+    1234
+   ],
+   [
+    1190,
+    1188
+   ],
+   [
+    1183,
+    1138
+   ],
+   [
+    1195,
+    1121
+   ],
+   [
+    1556,
+    2000
+   ],
+   [
+    1556,
+    2000
+   ]
+  ],
+  "book": {
+   "subtitle": "أنا محبوبة! · Bilingual “Asma’ul Husna” Story Series",
+   "author": "Sara Annuri",
+   "illustrators": [
+    "Sidra Saqib",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-84-3"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-allah-taala-ke-pyare-naam",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Allah Ta’ala Ke Pyare Naam",
+   "subtitle": "اللہ تعالیٰ کے پیارے نام · Front & back cover",
+   "author": "Ayesha Rana",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-56-0",
+   "featured": false,
+   "sortOrder": 5,
+   "description": "Front and back cover for an Urdu children’s book introducing the names of Allah through a story of two children and the jungle animals."
+  },
+  "id": "book-cover-allah-taala-ke-pyare-naam",
+  "slug": "cover-allah-taala-ke-pyare-naam",
+  "cat": "book-cover",
+  "title": "Allah Ta’ala Ke Pyare Naam",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front and back cover for an Urdu children’s book introducing the names of Allah through a story of two children and the jungle animals.",
+  "images": [
+   "assets/img/portfolio/cover-allah-taala-ke-pyare-naam/front-1280.webp",
+   "assets/img/portfolio/cover-allah-taala-ke-pyare-naam/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-allah-taala-ke-pyare-naam/front-640.webp 640w, assets/img/portfolio/cover-allah-taala-ke-pyare-naam/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-allah-taala-ke-pyare-naam/back-640.webp 640w, assets/img/portfolio/cover-allah-taala-ke-pyare-naam/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of the Urdu book on the beautiful names of Allah",
+   "Back cover with the story blurb, publisher logo and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2096,
+    2100
+   ],
+   [
+    2047,
+    2100
+   ]
+  ],
+  "book": {
+   "subtitle": "اللہ تعالیٰ کے پیارے نام · Front & back cover",
+   "author": "Ayesha Rana",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-56-0"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "ek-thi-maano",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Ek Thi Maano",
+   "subtitle": "ایک تھی مانو · An Urdu picture book",
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 5,
+   "description": "A warm Urdu picture book about Maano, a fluffy ginger cat. Wandering from busy bazaar streets to a quiet garden pond, she wonders whom to ask for food, decides to ask the One who made her and loves her, prays for food and water, and ends the night grateful, saying Alhamdulillah."
+  },
+  "id": "book-ek-thi-maano",
+  "slug": "ek-thi-maano",
+  "cat": "childrens-book",
+  "title": "Ek Thi Maano",
+  "type": "Picture book",
+  "featured": false,
+  "sample": false,
+  "desc": "A warm Urdu picture book about Maano, a fluffy ginger cat. Wandering from busy bazaar streets to a quiet garden pond, she wonders whom to ask for food, decides to ask the One who made her and loves her, prays for food and water, and ends the night grateful, saying Alhamdulillah.",
+  "images": [
+   "assets/img/portfolio/ek-thi-maano/cover-1280.webp",
+   "assets/img/portfolio/ek-thi-maano/street-1280.webp",
+   "assets/img/portfolio/ek-thi-maano/pond-1280.webp",
+   "assets/img/portfolio/ek-thi-maano/prayer-1280.webp",
+   "assets/img/portfolio/ek-thi-maano/night-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/ek-thi-maano/cover-640.webp 640w, assets/img/portfolio/ek-thi-maano/cover-1280.webp 1280w",
+   "assets/img/portfolio/ek-thi-maano/street-640.webp 640w, assets/img/portfolio/ek-thi-maano/street-1280.webp 1280w, assets/img/portfolio/ek-thi-maano/street-2400.webp 2400w",
+   "assets/img/portfolio/ek-thi-maano/pond-640.webp 640w, assets/img/portfolio/ek-thi-maano/pond-1280.webp 1280w, assets/img/portfolio/ek-thi-maano/pond-2400.webp 2400w",
+   "assets/img/portfolio/ek-thi-maano/prayer-640.webp 640w, assets/img/portfolio/ek-thi-maano/prayer-1280.webp 1280w, assets/img/portfolio/ek-thi-maano/prayer-2400.webp 2400w",
+   "assets/img/portfolio/ek-thi-maano/night-640.webp 640w, assets/img/portfolio/ek-thi-maano/night-1280.webp 1280w, assets/img/portfolio/ek-thi-maano/night-2400.webp 2400w"
+  ],
+  "alts": [
+   "Front cover of Ek Thi Maano: a fluffy ginger cat with question marks above her head sits by a white picket fence among flowers, beside the red Urdu title",
+   "Spread of a busy bazaar street with a butcher, a biryani stall and a chips corner, two boys running, and a ginger cat crossing in front of a green and yellow rickshaw, with Urdu text",
+   "Spread of a stone bridge over a lily pond with butterflies and a kite, and the ginger cat dreaming of a drumstick in a thought bubble, with Urdu text",
+   "Spread of the ginger cat praying with raised paws in a flower garden, with two thought clouds of Urdu dua text and 'meow' sounds",
+   "Spread of the cat lying happily on a red cushioned ledge under a full moon, golden blossoms and fireflies, with Urdu text and Alhamdulillah"
+  ],
+  "labels": [
+   "Front cover",
+   "The busy street",
+   "By the garden pond",
+   "Asking Allah",
+   "Grateful at night"
+  ],
+  "dims": [
+   [
+    1800,
+    1875
+   ],
+   [
+    4800,
+    2400
+   ],
+   [
+    4800,
+    2400
+   ],
+   [
+    4800,
+    2400
+   ],
+   [
+    4800,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "ایک تھی مانو · An Urdu picture book",
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-my-beautiful-family",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "My Beautiful Family",
+   "subtitle": "عائلتي الجميلة · Front & back cover",
+   "author": "Amna Umar",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 6,
+   "description": "Front and back cover for an Arabic reader about family. The back cover carries a family-tree illustration and the publisher details."
+  },
+  "id": "book-cover-my-beautiful-family",
+  "slug": "cover-my-beautiful-family",
+  "cat": "book-cover",
+  "title": "My Beautiful Family",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front and back cover for an Arabic reader about family. The back cover carries a family-tree illustration and the publisher details.",
+  "images": [
+   "assets/img/portfolio/cover-my-beautiful-family/front-1280.webp",
+   "assets/img/portfolio/cover-my-beautiful-family/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-my-beautiful-family/front-640.webp 640w, assets/img/portfolio/cover-my-beautiful-family/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-my-beautiful-family/back-640.webp 640w, assets/img/portfolio/cover-my-beautiful-family/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of the Arabic family reader My Beautiful Family",
+   "Back cover with a family-tree illustration, publisher logo and website"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "عائلتي الجميلة · Front & back cover",
+   "author": "Amna Umar",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "what-a-waste-hasan",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "What A Waste, Hasan!",
+   "subtitle": "Allah has given every child a super power to learn differently!",
+   "author": "Anisa Saba Abbasi",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-80-5",
+   "featured": true,
+   "sortOrder": 6,
+   "description": "A heartwarming picture book about Hasan, whose curious mind leads him to tear paper plates, take apart toy cars and play a rusty fridge, and about Mama, who sighs “What a waste!” each time. Until she sees what Hasan is really doing, and learns to understand him and to marvel at how Allah has made every child different."
+  },
+  "id": "book-what-a-waste-hasan",
+  "slug": "what-a-waste-hasan",
+  "cat": "childrens-book",
+  "title": "What A Waste, Hasan!",
+  "type": "Picture book",
+  "featured": true,
+  "sample": false,
+  "desc": "A heartwarming picture book about Hasan, whose curious mind leads him to tear paper plates, take apart toy cars and play a rusty fridge, and about Mama, who sighs “What a waste!” each time. Until she sees what Hasan is really doing, and learns to understand him and to marvel at how Allah has made every child different.",
+  "images": [
+   "assets/img/portfolio/what-a-waste-hasan/cover-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p02-paper-plate-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p03-plate-robot-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p04-remote-car-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p05-how-it-works-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p06-the-fridge-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p07-on-stage-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p08-story-workshop-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p09-lego-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p10-tijarat-stall-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p11-fixed-price-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p12-story-room-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p13-robots-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p14-15-other-children-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/p16-learn-differently-1280.webp",
+   "assets/img/portfolio/what-a-waste-hasan/back-cover-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/what-a-waste-hasan/cover-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/cover-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/cover-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p02-paper-plate-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p02-paper-plate-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p02-paper-plate-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p03-plate-robot-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p03-plate-robot-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p03-plate-robot-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p04-remote-car-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p04-remote-car-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p04-remote-car-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p05-how-it-works-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p05-how-it-works-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p05-how-it-works-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p06-the-fridge-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p06-the-fridge-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p06-the-fridge-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p07-on-stage-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p07-on-stage-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p07-on-stage-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p08-story-workshop-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p08-story-workshop-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p08-story-workshop-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p09-lego-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p09-lego-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p09-lego-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p10-tijarat-stall-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p10-tijarat-stall-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p10-tijarat-stall-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p11-fixed-price-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p11-fixed-price-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p11-fixed-price-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p12-story-room-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p12-story-room-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p12-story-room-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p13-robots-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p13-robots-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p13-robots-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p14-15-other-children-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p14-15-other-children-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p14-15-other-children-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/p16-learn-differently-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/p16-learn-differently-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/p16-learn-differently-2400.webp 2400w",
+   "assets/img/portfolio/what-a-waste-hasan/back-cover-640.webp 640w, assets/img/portfolio/what-a-waste-hasan/back-cover-1280.webp 1280w, assets/img/portfolio/what-a-waste-hasan/back-cover-2400.webp 2400w"
+  ],
+  "alts": [
+   "Front cover of What A Waste, Hasan!: crayon-style lettering, with a curly-haired boy in a yellow shirt drawing on the wall with a yellow crayon, surrounded by a rocket, building blocks and gears",
+   "Page 2: a boy sits cross-legged on a round rug tearing a paper plate into pieces while his mother in a green hijab leans over him with her hands on her hips",
+   "Page 3: the boy has arranged the torn plate pieces into a large robot shape on the rug while his mother covers her mouth and says Mashallah",
+   "Page 4: the boy kneels with a screwdriver over a remote-controlled car he has taken apart, with tools and wheels on the rug, while his mother in a brown hijab sighs beside him",
+   "Page 5: the boy proudly holds up the opened car and its remote control while his mother covers her face in amazement",
+   "Page 6: a mother in a pink hijab raises her hand as the boy imagines playing a rusty fridge, while two friends dressed as a fairy princess and a doctor look on",
+   "Page 7: on a stage with red curtains the boy, dressed as a cardboard fridge, hands out chocolates to the children while his mother smiles with her hands together",
+   "Page 8: at a story-writing workshop two children write quietly while the boy dances away by a chalk-drawn rainbow and his mother rests her chin on her hand",
+   "Page 9: the boy crouches on a green and yellow play mat building a small house from Lego pieces while his mother covers her face in wonder",
+   "Page 10: at a fair, a mother in a maroon hijab rests her head on her hand behind a Soaps and Candles stall while the boy stands to one side near a toy shop and a chaat corner",
+   "Page 11: the boy politely tells customers who ask for a discount that the price is fixed, while his mother watches with her hands together",
+   "Page 12: an elderly storyteller reads a big book to children sitting on cushions in the Story Room while the boy slips out of the open door and his mother sighs",
+   "Page 13: the boy sits on the floor with a tablet beside two small robots, asking how they work, while his mother smiles from behind a door",
+   "Pages 14 and 15: three more children who learn differently: Maryam watching a snail on a plant, Mustafa building a volcano from blocks, and Wahaj making a wooden frame",
+   "Page 16: three children enjoying their own interests, one in a cardboard spaceship, one drawing a dinosaur and one with a blue dinosaur toy, while Mama covers her face with joy",
+   "Back cover with the story summary on a torn paper note, crayon doodles of blocks and stars, the publisher's logo, website and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Page 2 · The torn paper plate",
+   "Page 3 · A robot from the plate",
+   "Page 4 · The remote-control car",
+   "Page 5 · How it works",
+   "Page 6 · Playing a fridge",
+   "Page 7 · Entertaining everyone",
+   "Page 8 · The story-writing workshop",
+   "Page 9 · Building with Lego",
+   "Page 10 · The Tijarat stall",
+   "Page 11 · Fixed price, sir!",
+   "Page 12 · The storytelling event",
+   "Page 13 · The robots",
+   "Pages 14–15 · Other children, other ways",
+   "Page 16 · We learn differently",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    4800,
+    2400
+   ],
+   [
+    2400,
+    2400
+   ],
+   [
+    2440,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "Allah has given every child a super power to learn differently!",
+   "author": "Anisa Saba Abbasi",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-80-5"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-i-am-loved",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "I Am Loved!",
+   "subtitle": "أنا محبوبة! · Front & back cover",
+   "author": "Sara Annuri",
+   "illustrators": [
+    "Sidra Saqib",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-84-3",
+   "featured": true,
+   "sortOrder": 7,
+   "description": "Front and back cover for a bilingual Arabic–English book from the Asma’ul Husna story series."
+  },
+  "id": "book-cover-i-am-loved",
+  "slug": "cover-i-am-loved",
+  "cat": "book-cover",
+  "title": "I Am Loved!",
+  "type": "Illustrated cover",
+  "featured": true,
+  "sample": false,
+  "desc": "Front and back cover for a bilingual Arabic–English book from the Asma’ul Husna story series.",
+  "images": [
+   "assets/img/portfolio/cover-i-am-loved/front-1280.webp",
+   "assets/img/portfolio/cover-i-am-loved/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-i-am-loved/front-640.webp 640w, assets/img/portfolio/cover-i-am-loved/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-i-am-loved/back-640.webp 640w, assets/img/portfolio/cover-i-am-loved/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of I Am Loved!",
+   "Back cover with blurb, publisher details and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    1556,
+    2000
+   ],
+   [
+    1556,
+    2000
+   ]
+  ],
+  "book": {
+   "subtitle": "أنا محبوبة! · Front & back cover",
+   "author": "Sara Annuri",
+   "illustrators": [
+    "Sidra Saqib",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-84-3"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "my-beautiful-family",
+   "category": "childrens-book",
+   "projectType": "Early reader",
+   "title": "My Beautiful Family",
+   "subtitle": "عائلتي الجميلة · میرا پیارا خاندان · An Arabic reader",
+   "author": "Amna Umar",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 7,
+   "description": "A simple Arabic reader that introduces a girl's family one member at a time: father, mother, little brother, sister, grandmother and grandfather. Short vowelled sentences sit beside warm full-page illustrations, and the book closes with Urdu translations, a word-meaning table and an illustrated family tree."
+  },
+  "id": "book-my-beautiful-family",
+  "slug": "my-beautiful-family",
+  "cat": "childrens-book",
+  "title": "My Beautiful Family",
+  "type": "Early reader",
+  "featured": false,
+  "sample": false,
+  "desc": "A simple Arabic reader that introduces a girl's family one member at a time: father, mother, little brother, sister, grandmother and grandfather. Short vowelled sentences sit beside warm full-page illustrations, and the book closes with Urdu translations, a word-meaning table and an illustrated family tree.",
+  "images": [
+   "assets/img/portfolio/my-beautiful-family/cover-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p01-this-is-me-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p02-father-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p03-father-at-the-door-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p04-mother-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p05-mother-reading-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p06-little-brother-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p07-football-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p08-sister-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p09-garden-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p10-grandmother-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p11-knitting-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p12-grandfather-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p13-newspaper-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p14-picnic-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p15-sentences-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p16-vocabulary-1280.webp",
+   "assets/img/portfolio/my-beautiful-family/p17-family-tree-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/my-beautiful-family/cover-640.webp 640w, assets/img/portfolio/my-beautiful-family/cover-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p01-this-is-me-640.webp 640w, assets/img/portfolio/my-beautiful-family/p01-this-is-me-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p02-father-640.webp 640w, assets/img/portfolio/my-beautiful-family/p02-father-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p03-father-at-the-door-640.webp 640w, assets/img/portfolio/my-beautiful-family/p03-father-at-the-door-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p04-mother-640.webp 640w, assets/img/portfolio/my-beautiful-family/p04-mother-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p05-mother-reading-640.webp 640w, assets/img/portfolio/my-beautiful-family/p05-mother-reading-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p06-little-brother-640.webp 640w, assets/img/portfolio/my-beautiful-family/p06-little-brother-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p07-football-640.webp 640w, assets/img/portfolio/my-beautiful-family/p07-football-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p08-sister-640.webp 640w, assets/img/portfolio/my-beautiful-family/p08-sister-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p09-garden-640.webp 640w, assets/img/portfolio/my-beautiful-family/p09-garden-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p10-grandmother-640.webp 640w, assets/img/portfolio/my-beautiful-family/p10-grandmother-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p11-knitting-640.webp 640w, assets/img/portfolio/my-beautiful-family/p11-knitting-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p12-grandfather-640.webp 640w, assets/img/portfolio/my-beautiful-family/p12-grandfather-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p13-newspaper-640.webp 640w, assets/img/portfolio/my-beautiful-family/p13-newspaper-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p14-picnic-640.webp 640w, assets/img/portfolio/my-beautiful-family/p14-picnic-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p15-sentences-640.webp 640w, assets/img/portfolio/my-beautiful-family/p15-sentences-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p16-vocabulary-640.webp 640w, assets/img/portfolio/my-beautiful-family/p16-vocabulary-1280.webp 1280w",
+   "assets/img/portfolio/my-beautiful-family/p17-family-tree-640.webp 640w, assets/img/portfolio/my-beautiful-family/p17-family-tree-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover with the Arabic title and Urdu subtitle: a girl in a teal hijab welcomes the viewer toward her family seated at a round table in front of a white house with blooming bougainvillea",
+   "Page 1: a girl in a pink hijab and embroidered pink kurta waves hello inside a warm hallway with a staircase and a framed Urdu sign",
+   "Page 2: portrait of the father in a white kurta and embroidered white cap, arms folded",
+   "Page 3: the father steps out of the front door carrying a brown briefcase, between two potted plants",
+   "Page 4: portrait of the mother in a navy hijab and mustard top",
+   "Page 5: the mother in a peach hijab reads a book on a cream sofa beside a lamp and a cup of tea",
+   "Page 6: portrait of the little brother with tousled brown hair in an olive green kurta",
+   "Page 7: the little brother in a blue shalwar kameez kicks a football in a rose garden while a tabby kitten watches",
+   "Page 8: portrait of the sister in a pink hijab and purple dress holding a red book",
+   "Page 9: the sister in a blue polka-dot dress and yellow boots waters a potted plant of tulips while a cream kitten plays with daisies",
+   "Page 10: portrait of the grandmother in a tan shawl and round glasses, resting her hands on a walking stick",
+   "Page 11: the grandmother in a blue hijab knits an orange scarf in a rocking chair by the window",
+   "Page 12: portrait of the grandfather with a white beard and moustache, in a white cap and black waistcoat",
+   "Page 13: the grandfather sits in a brown armchair reading an Urdu newspaper with a cup of tea beside him",
+   "Page 14: the whole family gathers on a checked blanket for a picnic on a green hill under the sun",
+   "Page 15: a table of the book's Arabic sentences with their Urdu translations",
+   "Page 16: a two-column vocabulary table giving the Urdu meaning of each Arabic word in the book",
+   "Closing page: an illustrated family tree with each family member's portrait and Arabic label, with the Flowers of Jannah logo and website below"
+  ],
+  "labels": [
+   "Front cover",
+   "Page 1 · This is me",
+   "Page 2 · Father",
+   "Page 3 · Father leaves for work",
+   "Page 4 · Mother",
+   "Page 5 · Mother reading",
+   "Page 6 · Little brother",
+   "Page 7 · Playing football",
+   "Page 8 · Sister",
+   "Page 9 · Watering the garden",
+   "Page 10 · Grandmother",
+   "Page 11 · Grandmother knitting",
+   "Page 12 · Grandfather",
+   "Page 13 · Grandfather reading",
+   "Page 14 · Family picnic",
+   "Page 15 · Sentences with Urdu meaning",
+   "Page 16 · Word meanings",
+   "Page 17 · My family tree"
+  ],
+  "dims": [
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ],
+   [
+    1650,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "عائلتي الجميلة · میرا پیارا خاندان · An Arabic reader",
+   "author": "Amna Umar",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "burger-ki-gadbad",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Burger Ki Gadbad",
+   "subtitle": "برگر کی گڑبڑ · An Urdu picture book on healthy eating",
+   "author": "Maheen Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 8,
+   "description": "A comic-style Urdu story for ages four to ten. Sameer loves burgers, and eats them day and night, until a stale burger from a dirty street cart lands him in hospital. Light-hearted humour, vocabulary notes at the foot of each page, a food-safety checklist and a maze activity encourage children to eat well and safely."
+  },
+  "id": "book-burger-ki-gadbad",
+  "slug": "burger-ki-gadbad",
+  "cat": "childrens-book",
+  "title": "Burger Ki Gadbad",
+  "type": "Picture book",
+  "featured": false,
+  "sample": false,
+  "desc": "A comic-style Urdu story for ages four to ten. Sameer loves burgers, and eats them day and night, until a stale burger from a dirty street cart lands him in hospital. Light-hearted humour, vocabulary notes at the foot of each page, a food-safety checklist and a maze activity encourage children to eat well and safely.",
+  "images": [
+   "assets/img/portfolio/burger-ki-gadbad/cover-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p01-title-page-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p02-breakfast-dua-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p03-chaat-and-fried-food-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p04-dreaming-of-burgers-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p05-every-kind-of-burger-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p08-the-street-cart-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p09-what-will-happen-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p12-hospital-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p13-recovering-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p15-mothers-comfort-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p16-home-cooked-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p19-food-safety-tips-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/p20-activity-maze-1280.webp",
+   "assets/img/portfolio/burger-ki-gadbad/back-cover-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/burger-ki-gadbad/cover-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/cover-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p01-title-page-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p01-title-page-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p02-breakfast-dua-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p02-breakfast-dua-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p03-chaat-and-fried-food-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p03-chaat-and-fried-food-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p04-dreaming-of-burgers-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p04-dreaming-of-burgers-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p05-every-kind-of-burger-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p05-every-kind-of-burger-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p08-the-street-cart-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p08-the-street-cart-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p09-what-will-happen-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p09-what-will-happen-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p12-hospital-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p12-hospital-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p13-recovering-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p13-recovering-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p15-mothers-comfort-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p15-mothers-comfort-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p16-home-cooked-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p16-home-cooked-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p19-food-safety-tips-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p19-food-safety-tips-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/p20-activity-maze-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/p20-activity-maze-1280.webp 1280w",
+   "assets/img/portfolio/burger-ki-gadbad/back-cover-640.webp 640w, assets/img/portfolio/burger-ki-gadbad/back-cover-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover: a boy hides his face behind a giant sesame burger on a blue comic-style background with yellow bursts, under the yellow Urdu title",
+   "Title page: the same burger-eating boy on a white background with the Urdu title and the writer and illustrator credits",
+   "Page 2: Sameer sits cross-legged on a red rug after breakfast with his hands raised, saying the dua after eating",
+   "Page 3: four panels of Sameer at a snack stall with samosas, eating kebabs at home, then holding his full tummy saying he ate too much",
+   "Page 4: Sameer dreams of burgers in bed and in class, walks home thinking of burgers, then sulks at yet another lunch of lauki gosht",
+   "Page 5: Sameer excitedly picks an egg burger from a row of burgers, then his mother, slicing fruit, explains why he needs a balanced diet",
+   "Page 8: on the way home from school Sameer is drawn to a burger cart beside a garbage heap, flies buzzing, while a boy washes plates in a dirty bucket",
+   "Page 9: Sameer eats a burger at the red-roofed cart while a cat rummages in the rubbish pile behind him and he wonders what harm it could do",
+   "Page 12: Sameer lies in a hospital bed on a drip while a doctor asks his worried mother what he ate",
+   "Page 13: Sameer rests in bed asking what has happened to him, beside a tray of boiled vegetables, fruit and a salad bowl",
+   "Page 15: Sameer cries in bed telling his mother about the stale street burger while she strokes his head",
+   "Page 16: Sameer eats a clean home-cooked meal with his mother and father sitting around a red dining rug",
+   "Page 19: an illustrated checklist of food safety dos and don'ts with ticks and crosses, and Sameer pointing upward",
+   "Page 20: a food maze activity page where children help Sameer find the healthy foods",
+   "Back cover: story summary for ages four to ten on a blue comic-burst background with the publisher's logo and contact details"
+  ],
+  "labels": [
+   "Front cover",
+   "Page 1 · Title page",
+   "Page 2 · Breakfast and dua",
+   "Page 3 · Fried food and chaat",
+   "Page 4 · Dreaming of burgers",
+   "Page 5 · Every kind of burger",
+   "Page 8 · The street cart",
+   "Page 9 · What could happen?",
+   "Page 12 · At the hospital",
+   "Page 13 · Fresh food",
+   "Page 15 · A mother’s comfort",
+   "Page 16 · Home-cooked meals",
+   "Page 19 · Food safety tips",
+   "Page 20 · Activity maze",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ],
+   [
+    2100,
+    2700
+   ]
+  ],
+  "book": {
+   "subtitle": "برگر کی گڑبڑ · An Urdu picture book on healthy eating",
+   "author": "Maheen Ali",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-places-allah-loves",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Places Allah Loves",
+   "subtitle": "Front & back cover",
+   "author": "Reema Zaman",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib",
+    "Sidra Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 8,
+   "description": "Front and back cover for a picture book that journeys through special places in Islam."
+  },
+  "id": "book-cover-places-allah-loves",
+  "slug": "cover-places-allah-loves",
+  "cat": "book-cover",
+  "title": "Places Allah Loves",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front and back cover for a picture book that journeys through special places in Islam.",
+  "images": [
+   "assets/img/portfolio/cover-places-allah-loves/front-1280.webp",
+   "assets/img/portfolio/cover-places-allah-loves/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-places-allah-loves/front-640.webp 640w, assets/img/portfolio/cover-places-allah-loves/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-places-allah-loves/back-640.webp 640w, assets/img/portfolio/cover-places-allah-loves/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of Places Allah Loves",
+   "Back cover text page"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2396,
+    2400
+   ],
+   [
+    2388,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "Front & back cover",
+   "author": "Reema Zaman",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib",
+    "Sidra Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": null
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "allah-taala-ke-pyare-naam",
+   "category": "childrens-book",
+   "projectType": "Picture book",
+   "title": "Allah Ta’ala Ke Pyare Naam",
+   "subtitle": "اللہ تعالیٰ کے پیارے نام · An Urdu picture book on the names of Allah",
+   "author": "Ayesha Rana",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-56-0",
+   "featured": false,
+   "sortOrder": 9,
+   "description": "Ahmad and Umar go for a walk in the jungle and meet animals who each introduce one of Allah’s beautiful names: the elephants say Al-Kabeer, the rabbits Al-Baseer, the cows Al-Ahad, and so on through the peacocks, foxes, squirrels, giraffes, lion, bears and deer. Wooden signboards give each name and its meaning, and the story ends with the parrots’ Kalima and the boys’ promise to love Allah most."
+  },
+  "id": "book-allah-taala-ke-pyare-naam",
+  "slug": "allah-taala-ke-pyare-naam",
+  "cat": "childrens-book",
+  "title": "Allah Ta’ala Ke Pyare Naam",
+  "type": "Picture book",
+  "featured": false,
+  "sample": false,
+  "desc": "Ahmad and Umar go for a walk in the jungle and meet animals who each introduce one of Allah’s beautiful names: the elephants say Al-Kabeer, the rabbits Al-Baseer, the cows Al-Ahad, and so on through the peacocks, foxes, squirrels, giraffes, lion, bears and deer. Wooden signboards give each name and its meaning, and the story ends with the parrots’ Kalima and the boys’ promise to love Allah most.",
+  "images": [
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/cover-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-1280.webp",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/cover-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/cover-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/cover-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p02-the-walk-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p03-the-elephants-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p04-the-rabbits-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p05-the-cows-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p06-the-peacocks-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p07-the-foxes-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p08-the-squirrels-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p09-the-giraffes-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p10-the-lion-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p11-the-bears-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p12-the-deer-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p13-the-parrots-2400.webp 2400w",
+   "assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-640.webp 640w, assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-1280.webp 1280w, assets/img/portfolio/allah-taala-ke-pyare-naam/p14-the-way-home-2400.webp 2400w"
+  ],
+  "alts": [
+   "Full cover wrap: pink Urdu title on a pastel meadow with a fox, cow, giraffe, peacock, rabbit and squirrel, and a back cover with the story blurb, publisher logo and barcode",
+   "Page 2: two friends in white and orange kurtas with backpacks walk along a forest path and wonder whether the animals know about Allah",
+   "Page 3: two elephants bathe in a waterhole in a golden desert, with a signboard explaining Al-Kabeer",
+   "Page 4: a white and a brown rabbit hold carrots in a flower-filled pine forest, with a signboard explaining Al-Baseer",
+   "Page 5: two cows graze in front of a red barn, with a signboard explaining Al-Ahad",
+   "Page 6: two peacocks, one by a white fence and one on a tree trunk, with a signboard explaining Al-Waliyy",
+   "Page 7: two orange foxes, one in a red hat, in a misty autumn forest, with a signboard explaining As-Samee’",
+   "Page 8: a grey squirrel holding corn and an orange squirrel on a branch in an autumn wood, with a signboard explaining Al-Wadood",
+   "Page 9: two giraffes on a golden savanna, with a signboard explaining Al-Aleem",
+   "Page 10: a lion with a red mane stands on a rock against pink mountains, with a signboard explaining Al-Qawiyy",
+   "Page 11: a brown bear and a white bear share a bowl of honey beside a river, with a signboard explaining Ar-Razzaq",
+   "Page 12: two spotted deer rest by a stream beneath snowy mountains at dusk, with a signboard explaining Al-Khaliq",
+   "Page 13: four colourful macaws perch on a branch before a waterfall at night, saying that there is no god but Allah",
+   "Page 14: Ahmad and Umar walk home through a garden gate under a starry sky, followed by a peacock, fox, rabbit and giraffe"
+  ],
+  "labels": [
+   "Full cover (front and back)",
+   "Page 2 · Ahmad and Umar set out",
+   "Page 3 · Al-Kabeer, the Greatest",
+   "Page 4 · Al-Baseer, the All-Seeing",
+   "Page 5 · Al-Ahad, the One",
+   "Page 6 · Al-Waliyy, the Friend",
+   "Page 7 · As-Samee’, the All-Hearing",
+   "Page 8 · Al-Wadood, the Most Loving",
+   "Page 9 · Al-Aleem, the All-Knowing",
+   "Page 10 · Al-Qawiyy, the Strong",
+   "Page 11 · Ar-Razzaq, the Provider",
+   "Page 12 · Al-Khaliq, the Creator",
+   "Page 13 · La ilaha illallah",
+   "Page 14 · The way home"
+  ],
+  "dims": [
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ],
+   [
+    4200,
+    2100
+   ]
+  ],
+  "book": {
+   "subtitle": "اللہ تعالیٰ کے پیارے نام · An Urdu picture book on the names of Allah",
+   "author": "Ayesha Rana",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-56-0"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-arey-arey-dua-toh-parh-lo",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "Arey Arey, Dua Toh Parh Lo!",
+   "subtitle": "ارے ارے دعا تو پڑھ لو! · Front & back cover",
+   "author": "Fatima Aamir",
+   "illustrators": [
+    "Rida Saqib",
+    "Sidra Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-86-7",
+   "featured": false,
+   "sortOrder": 9,
+   "description": "Front and back cover for an Urdu children’s book that teaches eleven masnoon duas through the story of little Ibrahim."
+  },
+  "id": "book-cover-arey-arey-dua-toh-parh-lo",
+  "slug": "cover-arey-arey-dua-toh-parh-lo",
+  "cat": "book-cover",
+  "title": "Arey Arey, Dua Toh Parh Lo!",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front and back cover for an Urdu children’s book that teaches eleven masnoon duas through the story of little Ibrahim.",
+  "images": [
+   "assets/img/portfolio/cover-arey-arey-dua-toh-parh-lo/front-1280.webp",
+   "assets/img/portfolio/cover-arey-arey-dua-toh-parh-lo/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-arey-arey-dua-toh-parh-lo/front-640.webp 640w, assets/img/portfolio/cover-arey-arey-dua-toh-parh-lo/front-1280.webp 1280w",
+   "assets/img/portfolio/cover-arey-arey-dua-toh-parh-lo/back-640.webp 640w, assets/img/portfolio/cover-arey-arey-dua-toh-parh-lo/back-1280.webp 1280w"
+  ],
+  "alts": [
+   "Front cover of the Urdu duas book, eleven masnoon duas",
+   "Back cover with the story blurb and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2250,
+    2250
+   ],
+   [
+    2250,
+    2250
+   ]
+  ],
+  "book": {
+   "subtitle": "ارے ارے دعا تو پڑھ لو! · Front & back cover",
+   "author": "Fatima Aamir",
+   "illustrators": [
+    "Rida Saqib",
+    "Sidra Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-86-7"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "cover-what-a-waste-hasan",
+   "category": "book-cover",
+   "projectType": "Illustrated cover",
+   "title": "What A Waste, Hasan!",
+   "subtitle": "Front & back cover",
+   "author": "Anisa Saba Abbasi",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-80-5",
+   "featured": false,
+   "sortOrder": 10,
+   "description": "Front and back cover for a picture book celebrating that every child learns differently."
+  },
+  "id": "book-cover-what-a-waste-hasan",
+  "slug": "cover-what-a-waste-hasan",
+  "cat": "book-cover",
+  "title": "What A Waste, Hasan!",
+  "type": "Illustrated cover",
+  "featured": false,
+  "sample": false,
+  "desc": "Front and back cover for a picture book celebrating that every child learns differently.",
+  "images": [
+   "assets/img/portfolio/cover-what-a-waste-hasan/front-1280.webp",
+   "assets/img/portfolio/cover-what-a-waste-hasan/back-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/cover-what-a-waste-hasan/front-640.webp 640w, assets/img/portfolio/cover-what-a-waste-hasan/front-1280.webp 1280w, assets/img/portfolio/cover-what-a-waste-hasan/front-2400.webp 2400w",
+   "assets/img/portfolio/cover-what-a-waste-hasan/back-640.webp 640w, assets/img/portfolio/cover-what-a-waste-hasan/back-1280.webp 1280w, assets/img/portfolio/cover-what-a-waste-hasan/back-2400.webp 2400w"
+  ],
+  "alts": [
+   "Front cover of What A Waste, Hasan!",
+   "Back cover with the story text and barcode"
+  ],
+  "labels": [
+   "Front cover",
+   "Back cover"
+  ],
+  "dims": [
+   [
+    2400,
+    2400
+   ],
+   [
+    2440,
+    2400
+   ]
+  ],
+  "book": {
+   "subtitle": "Front & back cover",
+   "author": "Anisa Saba Abbasi",
+   "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+   ],
+   "publisher": "Flowers of Jannah Publications",
+   "publisherUrl": "https://www.flowersofjannah.com",
+   "isbn": "978-627-7685-80-5"
+  }
+ },
+ {
+  "_manifest": {
+   "slug": "family-portraits",
+   "category": "character-design",
+   "projectType": "Character set",
+   "title": "Family Portraits",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": true,
+   "sortOrder": 10,
+   "description": "A trio of warm, faceless family characters painted in a soft gouache-style: a grandfather in a cushioned armchair, a little girl in a pink hijab, and a woman in a pink dupatta carrying a tray of tea. Each one is delivered on a transparent background so it can be dropped straight into any scene."
+  },
+  "id": "work-family-portraits",
+  "slug": "family-portraits",
+  "cat": "character-design",
+  "title": "Family Portraits",
+  "type": "Character set",
+  "featured": true,
+  "sample": false,
+  "desc": "A trio of warm, faceless family characters painted in a soft gouache-style: a grandfather in a cushioned armchair, a little girl in a pink hijab, and a woman in a pink dupatta carrying a tray of tea. Each one is delivered on a transparent background so it can be dropped straight into any scene.",
+  "images": [
+   "assets/img/portfolio/family-portraits/grandfather-and-girl-640.webp",
+   "assets/img/portfolio/family-portraits/grandfather-with-cup-640.webp",
+   "assets/img/portfolio/family-portraits/woman-with-tea-tray-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/family-portraits/grandfather-and-girl-640.webp 640w",
+   "assets/img/portfolio/family-portraits/grandfather-with-cup-640.webp 640w",
+   "assets/img/portfolio/family-portraits/woman-with-tea-tray-640.webp 640w, assets/img/portfolio/family-portraits/woman-with-tea-tray-1280.webp 1280w"
+  ],
+  "alts": [
+   "A white-bearded grandfather in a white kurta and prayer cap sits in a brown armchair reading a large book, while a little girl in a pink hijab and pink outfit sits on his lap",
+   "The same grandfather alone in his brown armchair, holding a white teacup in one hand",
+   "A woman in a pink dupatta and a blue embroidered kurta carries a wooden tray holding three white teacups"
+  ],
+  "labels": [
+   "Grandfather reading to his granddaughter",
+   "Grandfather with a cup of tea",
+   "Woman carrying a tea tray"
+  ],
+  "dims": [
+   [
+    1240,
+    1684
+   ],
+   [
+    1240,
+    1684
+   ],
+   [
+    1529,
+    1750
+   ]
+  ],
+  "fit": "contain",
+  "style": "Soft painterly gouache, faceless characters, transparent PNG cut-outs"
+ },
+ {
+  "_manifest": {
+   "slug": "little-ones",
+   "category": "character-design",
+   "projectType": "Character set",
+   "title": "Little Ones",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 20,
+   "description": "Two playful child characters in a bright, friendly style: a boy and a girl in a pink hijab sharing a rainbow beach ball, and a boy in a blue kurta sitting cross-legged as he lets golden birds fly from an open cage."
+  },
+  "id": "work-little-ones",
+  "slug": "little-ones",
+  "cat": "character-design",
+  "title": "Little Ones",
+  "type": "Character set",
+  "featured": false,
+  "sample": false,
+  "desc": "Two playful child characters in a bright, friendly style: a boy and a girl in a pink hijab sharing a rainbow beach ball, and a boy in a blue kurta sitting cross-legged as he lets golden birds fly from an open cage.",
+  "images": [
+   "assets/img/portfolio/little-ones/ball-friends-1280.webp",
+   "assets/img/portfolio/little-ones/birds-from-the-cage-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/little-ones/ball-friends-640.webp 640w, assets/img/portfolio/little-ones/ball-friends-1280.webp 1280w",
+   "assets/img/portfolio/little-ones/birds-from-the-cage-640.webp 640w, assets/img/portfolio/little-ones/birds-from-the-cage-1280.webp 1280w"
+  ],
+  "alts": [
+   "A boy in blue pyjamas hands a rainbow-coloured ball to a smiling girl in a pink hijab and pink outfit",
+   "A boy in a white cap and blue kurta sits cross-legged holding an open cage while a flock of golden and orange birds flies out of it"
+  ],
+  "labels": [
+   "A boy and a girl passing a ball",
+   "Boy releasing the golden birds"
+  ],
+  "dims": [
+   [
+    1959,
+    1799
+   ],
+   [
+    1674,
+    1103
+   ]
+  ],
+  "fit": "contain",
+  "style": "Bright, friendly children's illustration, transparent cut-outs"
+ },
+ {
+  "_manifest": {
+   "slug": "animal-friends",
+   "category": "character-design",
+   "projectType": "Animal characters",
+   "title": "Animal Friends",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 30,
+   "description": "A small menagerie of animal characters: a soft brown rabbit with a white chest, a spotted puppy begging for a piece of flatbread, and a large forest gathering of lion, fox, elephants, rhino, wolves, goats, monkeys and birds under a banyan tree."
+  },
+  "id": "work-animal-friends",
+  "slug": "animal-friends",
+  "cat": "character-design",
+  "title": "Animal Friends",
+  "type": "Animal characters",
+  "featured": false,
+  "sample": false,
+  "desc": "A small menagerie of animal characters: a soft brown rabbit with a white chest, a spotted puppy begging for a piece of flatbread, and a large forest gathering of lion, fox, elephants, rhino, wolves, goats, monkeys and birds under a banyan tree.",
+  "images": [
+   "assets/img/portfolio/animal-friends/rabbit-1280.webp",
+   "assets/img/portfolio/animal-friends/puppy-and-roti-1280.webp",
+   "assets/img/portfolio/animal-friends/forest-gathering-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/animal-friends/rabbit-640.webp 640w, assets/img/portfolio/animal-friends/rabbit-1280.webp 1280w",
+   "assets/img/portfolio/animal-friends/puppy-and-roti-640.webp 640w, assets/img/portfolio/animal-friends/puppy-and-roti-1280.webp 1280w",
+   "assets/img/portfolio/animal-friends/forest-gathering-640.webp 640w, assets/img/portfolio/animal-friends/forest-gathering-1280.webp 1280w"
+  ],
+  "alts": [
+   "A brown rabbit with a white chest and a pink inner ear sits upright on a cream background",
+   "A hand in a blue sleeve holds out a round flatbread to an excited orange, white and brown puppy standing on a tuft of grass with its tail wagging",
+   "A lion sits on a rock under a huge banyan tree, with a fox, elephants, a rhino, wolves, white goats, monkeys and birds gathered around him"
+  ],
+  "labels": [
+   "Brown rabbit",
+   "Puppy and the flatbread",
+   "Forest gathering"
+  ],
+  "dims": [
+   [
+    1860,
+    2190
+   ],
+   [
+    1775,
+    1200
+   ],
+   [
+    2100,
+    2700
+   ]
+  ],
+  "fit": "contain",
+  "style": "Painterly children's-book animals"
+ },
+ {
+  "_manifest": {
+   "slug": "everyday-scenes",
+   "category": "character-design",
+   "projectType": "Story scenes",
+   "title": "Everyday Scenes",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 40,
+   "description": "Three storybook scenes with hand-torn edges: neighbours building a birdhouse in a spring garden, two men embracing on a stage in front of red curtains, and two boys exchanging letters carried by a pigeon."
+  },
+  "id": "work-everyday-scenes",
+  "slug": "everyday-scenes",
+  "cat": "character-design",
+  "title": "Everyday Scenes",
+  "type": "Story scenes",
+  "featured": false,
+  "sample": false,
+  "desc": "Three storybook scenes with hand-torn edges: neighbours building a birdhouse in a spring garden, two men embracing on a stage in front of red curtains, and two boys exchanging letters carried by a pigeon.",
+  "images": [
+   "assets/img/portfolio/everyday-scenes/garden-birdhouse-1280.webp",
+   "assets/img/portfolio/everyday-scenes/stage-embrace-1280.webp",
+   "assets/img/portfolio/everyday-scenes/letters-and-pigeon-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/everyday-scenes/garden-birdhouse-640.webp 640w, assets/img/portfolio/everyday-scenes/garden-birdhouse-1280.webp 1280w, assets/img/portfolio/everyday-scenes/garden-birdhouse-2400.webp 2400w",
+   "assets/img/portfolio/everyday-scenes/stage-embrace-640.webp 640w, assets/img/portfolio/everyday-scenes/stage-embrace-1280.webp 1280w, assets/img/portfolio/everyday-scenes/stage-embrace-2400.webp 2400w",
+   "assets/img/portfolio/everyday-scenes/letters-and-pigeon-640.webp 640w, assets/img/portfolio/everyday-scenes/letters-and-pigeon-1280.webp 1280w, assets/img/portfolio/everyday-scenes/letters-and-pigeon-2400.webp 2400w"
+  ],
+  "alts": [
+   "A man on a ladder fixes a yellow birdhouse to a tree, a woman in a hijab holds a nest, and another man tends a bird bath in front of a lilac house",
+   "Two men in kurtas hug at a wooden podium on a stage with deep red curtains, with the silhouettes of an audience in front",
+   "Two boys at wooden desks: one writes a letter with a quill, the other reads one, while a grey pigeon carrying a letter flies between them"
+  ],
+  "labels": [
+   "Garden birdhouse",
+   "Embrace on stage",
+   "Letters and the pigeon"
+  ],
+  "dims": [
+   [
+    2694,
+    2000
+   ],
+   [
+    2700,
+    1873
+   ],
+   [
+    2778,
+    2450
+   ]
+  ],
+  "fit": "contain",
+  "style": "Storybook scenes with torn-paper edges"
+ },
+ {
+  "_manifest": {
+   "slug": "story-scenes-home-and-market",
+   "category": "character-design",
+   "projectType": "Story scenes",
+   "title": "Story Scenes: Home & Market",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": true,
+   "sortOrder": 50,
+   "description": "A sequence of warm period scenes: a grandmother and a boy beside a bedside lamp, a father figure kissing a boy's forehead on a green rug, a bustling cloth market, and two moments of a boy being given a gold coin."
+  },
+  "id": "work-story-scenes-home-and-market",
+  "slug": "story-scenes-home-and-market",
+  "cat": "character-design",
+  "title": "Story Scenes: Home & Market",
+  "type": "Story scenes",
+  "featured": true,
+  "sample": false,
+  "desc": "A sequence of warm period scenes: a grandmother and a boy beside a bedside lamp, a father figure kissing a boy's forehead on a green rug, a bustling cloth market, and two moments of a boy being given a gold coin.",
+  "images": [
+   "assets/img/portfolio/story-scenes-home-and-market/grandmother-and-boy-1280.webp",
+   "assets/img/portfolio/story-scenes-home-and-market/forehead-kiss-1280.webp",
+   "assets/img/portfolio/story-scenes-home-and-market/cloth-market-1280.webp",
+   "assets/img/portfolio/story-scenes-home-and-market/coin-at-home-1280.webp",
+   "assets/img/portfolio/story-scenes-home-and-market/coin-at-the-window-1280.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/story-scenes-home-and-market/grandmother-and-boy-640.webp 640w, assets/img/portfolio/story-scenes-home-and-market/grandmother-and-boy-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-home-and-market/forehead-kiss-640.webp 640w, assets/img/portfolio/story-scenes-home-and-market/forehead-kiss-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-home-and-market/cloth-market-640.webp 640w, assets/img/portfolio/story-scenes-home-and-market/cloth-market-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-home-and-market/coin-at-home-640.webp 640w, assets/img/portfolio/story-scenes-home-and-market/coin-at-home-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-home-and-market/coin-at-the-window-640.webp 640w, assets/img/portfolio/story-scenes-home-and-market/coin-at-the-window-1280.webp 1280w"
+  ],
+  "alts": [
+   "An elderly woman with glasses and a red headscarf sits on a bed with a cane beside a glowing lamp, while a boy in white clothes and a cap stands in front of her",
+   "A man in a turban kisses a boy on the forehead on a green patterned rug, while a woman in cream stands beside them",
+   "A woman in a purple veil looks at fabrics at a market stall while a boy holds a piece of cloth and a turbaned man rests a hand on his shoulder",
+   "A woman in a green dress and orange headscarf sits on the floor of a wooden room and places a gold coin against a boy's chest",
+   "A boy in green receives a gold coin from a turbaned man while a woman stands beside them, with a crescent moon and a night-time city seen through the window"
+  ],
+  "labels": [
+   "Grandmother and the boy",
+   "A kiss on the forehead",
+   "At the cloth market",
+   "A gold coin at home",
+   "A gold coin at the window"
+  ],
+  "dims": [
+   [
+    1800,
+    1196
+   ],
+   [
+    1800,
+    1200
+   ],
+   [
+    1800,
+    1200
+   ],
+   [
+    1799,
+    1126
+   ],
+   [
+    2015,
+    2026
+   ]
+  ],
+  "fit": "contain",
+  "style": "Painterly story scenes with torn edges"
+ },
+ {
+  "_manifest": {
+   "slug": "story-scenes-learning-and-effort",
+   "category": "character-design",
+   "projectType": "Story scenes",
+   "title": "Story Scenes: Learning & Effort",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 60,
+   "description": "Scenes about learning and hard work: a teacher guiding a boy through an open book in a stone hall, a stern man scolding a sleeper, a boy being pointed out in front of onlookers, and a boy carrying a heavy sack on his back."
+  },
+  "id": "work-story-scenes-learning-and-effort",
+  "slug": "story-scenes-learning-and-effort",
+  "cat": "character-design",
+  "title": "Story Scenes: Learning & Effort",
+  "type": "Story scenes",
+  "featured": false,
+  "sample": false,
+  "desc": "Scenes about learning and hard work: a teacher guiding a boy through an open book in a stone hall, a stern man scolding a sleeper, a boy being pointed out in front of onlookers, and a boy carrying a heavy sack on his back.",
+  "images": [
+   "assets/img/portfolio/story-scenes-learning-and-effort/teaching-1280.webp",
+   "assets/img/portfolio/story-scenes-learning-and-effort/no-sleeping-1280.webp",
+   "assets/img/portfolio/story-scenes-learning-and-effort/pointing-1280.webp",
+   "assets/img/portfolio/story-scenes-learning-and-effort/heavy-sack-640.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/story-scenes-learning-and-effort/teaching-640.webp 640w, assets/img/portfolio/story-scenes-learning-and-effort/teaching-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-learning-and-effort/no-sleeping-640.webp 640w, assets/img/portfolio/story-scenes-learning-and-effort/no-sleeping-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-learning-and-effort/pointing-640.webp 640w, assets/img/portfolio/story-scenes-learning-and-effort/pointing-1280.webp 1280w",
+   "assets/img/portfolio/story-scenes-learning-and-effort/heavy-sack-640.webp 640w"
+  ],
+  "alts": [
+   "A turbaned man sits at a low table showing a boy an open book in a stone hall with arched windows and bookshelves",
+   "A turbaned man points sternly at a man asleep in bed under a no-sleeping sign, with a wall clock above",
+   "A turbaned man in an orange robe points at a boy in a yellow robe while other characters look on in a patterned room",
+   "A boy in a yellow robe carries a huge cloth sack on his shoulders, sweating from the effort"
+  ],
+  "labels": [
+   "The lesson",
+   "No sleeping!",
+   "Pointed out",
+   "The heavy sack"
+  ],
+  "dims": [
+   [
+    2048,
+    1790
+   ],
+   [
+    2048,
+    2048
+   ],
+   [
+    1690,
+    1130
+   ],
+   [
+    1175,
+    2045
+   ]
+  ],
+  "fit": "contain",
+  "style": "Painterly story scenes with torn edges"
+ },
+ {
+  "_manifest": {
+   "slug": "props-and-locations",
+   "category": "character-design",
+   "projectType": "Props & locations",
+   "title": "Props & Locations",
+   "subtitle": null,
+   "author": null,
+   "illustrators": [],
+   "publisher": null,
+   "publisherUrl": null,
+   "isbn": null,
+   "featured": false,
+   "sortOrder": 70,
+   "description": "A kit of storybook props and locations: a treasure chest, gold coins, a jewelled crown, a carved throne, a stone fortress, a mossy cave, a child's bedroom, a mosque, a prayer mat and a string of prayer beads. Swipe through the set. Each piece is on a transparent background."
+  },
+  "id": "work-props-and-locations",
+  "slug": "props-and-locations",
+  "cat": "character-design",
+  "title": "Props & Locations",
+  "type": "Props & locations",
+  "featured": false,
+  "sample": false,
+  "desc": "A kit of storybook props and locations: a treasure chest, gold coins, a jewelled crown, a carved throne, a stone fortress, a mossy cave, a child's bedroom, a mosque, a prayer mat and a string of prayer beads. Swipe through the set. Each piece is on a transparent background.",
+  "images": [
+   "assets/img/portfolio/props-and-locations/treasure-chest-1280.webp",
+   "assets/img/portfolio/props-and-locations/gold-coins-1280.webp",
+   "assets/img/portfolio/props-and-locations/crown-1280.webp",
+   "assets/img/portfolio/props-and-locations/throne-1280.webp",
+   "assets/img/portfolio/props-and-locations/fortress-1280.webp",
+   "assets/img/portfolio/props-and-locations/cave-1280.webp",
+   "assets/img/portfolio/props-and-locations/bedroom-1280.webp",
+   "assets/img/portfolio/props-and-locations/mosque-640.webp",
+   "assets/img/portfolio/props-and-locations/prayer-mat-640.webp",
+   "assets/img/portfolio/props-and-locations/prayer-beads-334.webp"
+  ],
+  "srcsets": [
+   "assets/img/portfolio/props-and-locations/treasure-chest-640.webp 640w, assets/img/portfolio/props-and-locations/treasure-chest-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/gold-coins-640.webp 640w, assets/img/portfolio/props-and-locations/gold-coins-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/crown-640.webp 640w, assets/img/portfolio/props-and-locations/crown-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/throne-640.webp 640w, assets/img/portfolio/props-and-locations/throne-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/fortress-640.webp 640w, assets/img/portfolio/props-and-locations/fortress-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/cave-640.webp 640w, assets/img/portfolio/props-and-locations/cave-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/bedroom-640.webp 640w, assets/img/portfolio/props-and-locations/bedroom-1280.webp 1280w",
+   "assets/img/portfolio/props-and-locations/mosque-640.webp 640w",
+   "assets/img/portfolio/props-and-locations/prayer-mat-640.webp 640w",
+   "assets/img/portfolio/props-and-locations/prayer-beads-334.webp 334w"
+  ],
+  "alts": [
+   "An open wooden treasure chest bound in gold with a gold padlock, pearl strings and a heap of gold coins",
+   "A scattered pile of gold coins stamped with crescents, stars and patterns",
+   "A gold crown set with red and green jewels, a crimson cushion and a blue orb on top",
+   "A tall golden throne with winged and lion-head carvings, a red quilted back and white seat on stone steps",
+   "A grey stone fortress with two watch towers, battlements, a wooden arched door and barred windows",
+   "A cave of brown rock with green moss and plants around its dark entrance",
+   "A wooden bed with a green quilt and blue pillow, a bedside table with a lamp and pencils, and a blue rug covered in books, blocks, a toy car and a teddy bear",
+   "A pale blue mosque with a teal dome, two minarets, golden trim and a crescent moon on top",
+   "A green prayer mat decorated with gold stars and golden fringes",
+   "A loop of blue prayer beads with a tassel"
+  ],
+  "labels": [
+   "Treasure chest",
+   "Gold coins",
+   "Royal crown",
+   "Carved throne",
+   "Stone fortress",
+   "Mossy cave",
+   "Child's bedroom",
+   "Mosque",
+   "Prayer mat",
+   "Prayer beads"
+  ],
+  "dims": [
+   [
+    1547,
+    1332
+   ],
+   [
+    1369,
+    876
+   ],
+   [
+    1501,
+    1426
+   ],
+   [
+    1742,
+    1987
+   ],
+   [
+    1713,
+    1509
+   ],
+   [
+    1968,
+    1302
+   ],
+   [
+    2003,
+    1850
+   ],
+   [
+    682,
+    874
+   ],
+   [
+    713,
+    1133
+   ],
+   [
+    334,
+    996
+   ]
+  ],
+  "fit": "contain",
+  "style": "Painterly props and backgrounds, transparent PNG cut-outs"
+ }
+]

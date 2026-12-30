@@ -89,7 +89,7 @@
   });
 
   /* ---------- router ---------- */
-  const OWNED = ["courses", "login", "register", "forgot-password", "reset-password", "dashboard", "learn", "admin", "verify", "privacy", "terms", "refund-policy", "course-policy", "certificate-policy"];
+  const OWNED = ["courses", "login", "register", "verify-email", "forgot-password", "reset-password", "dashboard", "learn", "admin", "verify", "privacy", "terms", "refund-policy", "course-policy", "certificate-policy"];
   L.owns = (a) => OWNED.includes(a) && typeof L.routes[a] === "function";
   L.page = (parts, query) => L.routes[parts[0]](parts.slice(1), query || {});
   L.afterRoute = function () {

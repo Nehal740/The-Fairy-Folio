@@ -1,0 +1,33 @@
+{
+  "slug": "cover-what-a-waste-hasan",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "What A Waste, Hasan!",
+  "subtitle": "Front & back cover",
+  "author": "Anisa Saba Abbasi",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "isbn": "978-627-7685-80-5",
+  "featured": false,
+  "sortOrder": 10,
+  "description": "Front and back cover for a picture book celebrating that every child learns differently.",
+  "_note": "Credits and ISBN read only from the supplied covers. English title/names are transliterations where the cover is Urdu/Arabic.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of What A Waste, Hasan!"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with the story text and barcode"
+    }
+  ]
+}

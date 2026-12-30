@@ -1,0 +1,46 @@
+{
+  "slug": "ek-thi-maano",
+  "category": "childrens-book",
+  "projectType": "Picture book",
+  "_note": "No title page, credits or publisher were included in the supplied pages, so author, illustrators, publisher and ISBN are left empty. The English title is a transliteration of the Urdu cover title; the owner should confirm it (docs/PORTFOLIO_REVIEW_LIST.md).",
+  "title": "Ek Thi Maano",
+  "subtitle": "ایک تھی مانو · An Urdu picture book",
+  "author": null,
+  "illustrators": [],
+  "publisher": null,
+  "featured": false,
+  "sortOrder": 5,
+  "description": "A warm Urdu picture book about Maano, a fluffy ginger cat. Wandering from busy bazaar streets to a quiet garden pond, she wonders whom to ask for food, decides to ask the One who made her and loves her, prays for food and water, and ends the night grateful, saying Alhamdulillah.",
+  "images": [
+    {
+      "id": "cover",
+      "source": "cover.png",
+      "label": "Front cover",
+      "alt": "Front cover of Ek Thi Maano: a fluffy ginger cat with question marks above her head sits by a white picket fence among flowers, beside the red Urdu title"
+    },
+    {
+      "id": "street",
+      "source": "street.png",
+      "label": "The busy street",
+      "alt": "Spread of a busy bazaar street with a butcher, a biryani stall and a chips corner, two boys running, and a ginger cat crossing in front of a green and yellow rickshaw, with Urdu text"
+    },
+    {
+      "id": "pond",
+      "source": "pond.png",
+      "label": "By the garden pond",
+      "alt": "Spread of a stone bridge over a lily pond with butterflies and a kite, and the ginger cat dreaming of a drumstick in a thought bubble, with Urdu text"
+    },
+    {
+      "id": "prayer",
+      "source": "prayer.png",
+      "label": "Asking Allah",
+      "alt": "Spread of the ginger cat praying with raised paws in a flower garden, with two thought clouds of Urdu dua text and 'meow' sounds"
+    },
+    {
+      "id": "night",
+      "source": "night.png",
+      "label": "Grateful at night",
+      "alt": "Spread of the cat lying happily on a red cushioned ledge under a full moon, golden blossoms and fireflies, with Urdu text and Alhamdulillah"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# The Fairy Folio — run the website + LMS + PostgreSQL with one command:  docker compose up --build
+# Local development setup. Passwords come from the .env file next to this one (copy .env.docker.example to .env).
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ff_app
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Create a .env file (copy .env.docker.example) and set DB_PASSWORD}
+      POSTGRES_DB: ff_lms
+    volumes:
+      - ff_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ff_app -d ff_lms"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    # no "ports:" on purpose: the database is only reachable by the web container, so it cannot clash with a PostgreSQL installed on your PC.
+
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: development
+      PORT: "3000"
+      PUBLIC_BASE_URL: http://localhost:3000
+      DATABASE_URL: postgres://ff_app:${DB_PASSWORD}@db:5432/ff_lms
+      DATABASE_SSL: "false"
+      AUTO_MIGRATE: "true"
+      COOKIE_SECURE: "false"
+      STORAGE_DIR: /app/server/storage
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_NAME: ${ADMIN_NAME:-Fairy Folio Admin}
+      # Email (Gmail SMTP). Leave SMTP_PASS empty to keep emails in the console/outbox only.
+      MAIL_FROM: ${MAIL_FROM:-The Fairy Folio <thefairyfolio@gmail.com>}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-465}
+      SMTP_SECURE: ${SMTP_SECURE:-true}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      MAIL_LOG_TO_CONSOLE: ${MAIL_LOG_TO_CONSOLE:-true}
+      ANNOUNCE_NEW_PROJECTS: ${ANNOUNCE_NEW_PROJECTS:-true}
+    volumes:
+      - ff_storage:/app/server/storage
+
+volumes:
+  ff_pgdata:
+  ff_storage:

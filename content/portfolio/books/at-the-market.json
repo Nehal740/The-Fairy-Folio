@@ -1,0 +1,91 @@
+{
+  "slug": "at-the-market",
+  "category": "childrens-book",
+  "projectType": "Early reader",
+  "title": "At the Market",
+  "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+  "isbn": "978-627-7685-92-8",
+  "sortOrder": 6,
+  "description": "A Level 1 early reader in the First Reading Series for Little Muslims. Mama, Omar, Hiba and Baba shop at the market with simple sentences (“Mama has a bin”) — and Lulu the cat ends up in the pan! Includes before-reading word practice with a hidden red apple, and an after-reading match-the-word activity.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN taken from the barcode; check digit valid). Pages 3 and 7 of Lulu! and pages 2 and 4 of At the Market were not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of At the Market with the series line Level 1: Family Fun"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover · Before reading",
+      "alt": "Inside front cover with word practice and a reading guide"
+    },
+    {
+      "id": "p01-mama-has-a-bin",
+      "source": "p01-mama-has-a-bin.png",
+      "label": "Page 1 · Mama has a bin.",
+      "alt": "Page 1: Mama has a bin"
+    },
+    {
+      "id": "p03-omar-has-a-bag",
+      "source": "p03-omar-has-a-bag.png",
+      "label": "Page 3 · Omar has a bag.",
+      "alt": "Page 3: Omar has a bag"
+    },
+    {
+      "id": "p05-hiba-has-a-hat",
+      "source": "p05-hiba-has-a-hat.png",
+      "label": "Page 5 · Hiba has a hat.",
+      "alt": "Page 5: Hiba has a hat"
+    },
+    {
+      "id": "p06-baba-has-a-pan",
+      "source": "p06-baba-has-a-pan.png",
+      "label": "Page 6 · Baba has a pan.",
+      "alt": "Page 6: Baba has a pan"
+    },
+    {
+      "id": "p07-lulu-in-the-pan",
+      "source": "p07-lulu-in-the-pan.png",
+      "label": "Page 7 · Lulu is in the pan.",
+      "alt": "Page 7: Lulu is in the pan"
+    },
+    {
+      "id": "p08-lets-go",
+      "source": "p08-lets-go.png",
+      "label": "Page 8 · Let’s go!",
+      "alt": "Page 8: Let’s go!"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover · After reading",
+      "alt": "Inside back cover with after-reading questions and a match-the-word activity"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with blurb, series list, publisher details and barcode"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "featured": true,
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

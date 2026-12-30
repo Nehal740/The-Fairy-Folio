@@ -152,3 +152,21 @@ Add real portfolio images → set email & socials → connect a form service →
 
 ## v2.6
 Book Cover Design category now holds 8 real cover cards (front + back each), built from `content/portfolio/books/cover-*.json`. Backend tests 51/51, e2e 108/108, LMS UI 39/39 (Chromium, PostgreSQL 16 sandbox).
+
+## v2.7
+Added the interior pages of Allah Ta’ala Ke Pyare Naam to Children’s Books. Backend 52/52, e2e 109/109, LMS UI 39/39.
+
+## Docker
+See docs/DOCKER.md: `copy .env.docker.example .env`, edit it, then `docker compose up --build`.
+
+## Email verification & announcements (v2.8)
+See docs/EMAIL_SETUP.md. Needs a Gmail App Password for thefairyfolio@gmail.com (not included).
+
+### v2.9
+Added *Lulu!* and *At the Market* (children's books + book-cover cards), featured at the top. Manifests may now carry optional `extraCredits: [{label, value}]`. Hub order is featured first, then `sortOrder`.
+
+### v3.0
+Added *Tickle Time*, *In the Tent*, *Where's My Sock?* (featured, top) and the Urdu book *Kachhua aur Khargosh* (not featured, bottom), each with a book-cover card. Hub grid is now sorted on first paint.
+
+### v3.1
+Added *Under the Umbrella* (featured, book + cover card) and the Urdu picture book *Kis Ne Sikhaya?* (working title, not featured, bottom of Children's Books). Tests: backend 63/63, e2e 118/118, LMS UI 42/42.

@@ -1,0 +1,91 @@
+{
+  "slug": "lulu",
+  "category": "childrens-book",
+  "projectType": "Early reader",
+  "title": "Lulu!",
+  "subtitle": "The First Reading Series for Little Muslims · Level 1: Family Fun",
+  "isbn": "978-627-7685-93-5",
+  "sortOrder": 5,
+  "description": "Lulu the cat is up and ready for fun! A Level 1 early reader about family, in the First Reading Series for Little Muslims: short, repeated sentences (“Lulu jumps on Mama”) with warm kitchen scenes, plus before-reading word practice, a hidden-object hunt and after-reading questions.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN taken from the barcode; check digit valid). Pages 3 and 7 of Lulu! and pages 2 and 4 of At the Market were not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Lulu!: the title with the series line Level 1: Family Fun"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover · Before reading",
+      "alt": "Inside front cover with word practice, tricky words, character names and a reading guide"
+    },
+    {
+      "id": "p01-lulu-is-up",
+      "source": "p01-lulu-is-up.png",
+      "label": "Page 1 · Lulu is up.",
+      "alt": "Page 1: Lulu the cat stretches on a pink cushion in the kitchen"
+    },
+    {
+      "id": "p02-jumps-on-mama",
+      "source": "p02-jumps-on-mama.png",
+      "label": "Page 2 · Lulu jumps on Mama.",
+      "alt": "Page 2: Lulu jumps on Mama"
+    },
+    {
+      "id": "p04-jumps-on-omar",
+      "source": "p04-jumps-on-omar.png",
+      "label": "Page 4 · Lulu jumps on Omar.",
+      "alt": "Page 4: Lulu jumps on Omar"
+    },
+    {
+      "id": "p05-jumps-on-ali",
+      "source": "p05-jumps-on-ali.png",
+      "label": "Page 5 · Lulu jumps on Ali.",
+      "alt": "Page 5: Lulu jumps on Ali"
+    },
+    {
+      "id": "p06-jumps-on-sara",
+      "source": "p06-jumps-on-sara.png",
+      "label": "Page 6 · Lulu jumps on Sara.",
+      "alt": "Page 6: Lulu jumps on Sara"
+    },
+    {
+      "id": "p08-lulu-naps",
+      "source": "p08-lulu-naps.png",
+      "label": "Page 8 · Lulu naps.",
+      "alt": "Page 8: Lulu naps"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover · After reading",
+      "alt": "Inside back cover with after-reading questions, fill-in-the-blanks and credits"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover with blurb, series list, publisher details and barcode"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "featured": true,
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

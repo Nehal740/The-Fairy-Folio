@@ -1,0 +1,55 @@
+{
+  "slug": "cover-lulu",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Lulu!",
+  "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+  "isbn": "978-627-7685-93-5",
+  "sortOrder": 5,
+  "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Lulu!.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN taken from the barcode; check digit valid). Pages 3 and 7 of Lulu! and pages 2 and 4 of At the Market were not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Lulu!"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover",
+      "alt": "Inside front cover of Lulu!"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover",
+      "alt": "Inside back cover of Lulu!"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover of Lulu!"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "featured": true,
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

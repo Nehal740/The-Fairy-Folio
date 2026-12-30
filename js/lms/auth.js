@@ -22,7 +22,7 @@
       ${field("li_pw", "Password", 'name="password" type="password" autocomplete="current-password" required')}
       <button class="btn btn--primary" type="submit">Sign in</button><div id="liStatus"></div>
       <p class="lms-links"><a href="#/forgot-password">Forgot your password?</a> · <a href="#/register">Create an account</a></p></form>`);
-    p.after = () => { submitter($("#loginForm"), $("#liStatus"), async (v) => { const r = await L.api.post("/auth/login", v); L.state.user = r.user; L.updateAccount(); F.toast("Welcome back, " + r.user.fullName.split(" ")[0] + "!"); r.user.role === "admin" && !sessionStorage.getItem("ff_after_login") ? (location.hash = "#/admin") : afterLogin(); }); };
+    p.after = () => { submitter($("#loginForm"), $("#liStatus"), async (v) => { let r; try { r = await L.api.post("/auth/login", v); } catch (err) { if (err.code === "EMAIL_NOT_VERIFIED") { F.toast("Please verify your email first."); location.hash = "#/verify-email?email=" + encodeURIComponent(v.email); return; } throw err; } L.state.user = r.user; L.updateAccount(); F.toast("Welcome back, " + r.user.fullName.split(" ")[0] + "!"); r.user.role === "admin" && !sessionStorage.getItem("ff_after_login") ? (location.hash = "#/admin") : afterLogin(); }); };
     return p;
   };
   L.routes.register = () => {
@@ -30,10 +30,40 @@
       ${field("rg_name", "Full name <span class='req'>*</span>", 'name="fullName" autocomplete="name" required', "This name appears on your certificate.")}
       ${field("rg_email", "Email <span class='req'>*</span>", 'name="email" type="email" autocomplete="email" required')}
       ${field("rg_pw", "Password <span class='req'>*</span>", 'name="password" type="password" autocomplete="new-password" required minlength="10"', "At least 10 characters. Avoid common passwords.")}
+      <div class="field"><label class="check"><input type="checkbox" name="marketing" checked> Email me about new books and updates (you can unsubscribe any time)</label></div>
       <button class="btn btn--primary" type="submit">Create account</button><div id="rgStatus"></div>
+      <p class="hint">We will email you a 6-digit code to verify your address.</p>
       <p class="hint">By creating an account you agree to our <a href="#/terms">Terms</a> and <a href="#/privacy">Privacy Policy</a>.</p>
       <p class="lms-links">Already registered? <a href="#/login">Sign in</a></p></form>`);
-    p.after = () => { submitter($("#regForm"), $("#rgStatus"), async (v) => { const r = await L.api.post("/auth/register", v); L.state.user = r.user; L.updateAccount(); F.toast("Account created. Welcome!"); afterLogin(); }); };
+    p.after = () => { submitter($("#regForm"), $("#rgStatus"), async (v) => { const r = await L.api.post("/auth/register", { fullName: v.fullName, email: v.email, password: v.password, marketingOptIn: v.marketing === "on" }); sessionStorage.setItem("ff_mail_cfg", r.emailConfigured ? "1" : "0"); location.hash = "#/verify-email?email=" + encodeURIComponent(r.email); }); };
+    return p;
+  };
+  L.routes["verify-email"] = (parts, q) => {
+    const em = String(q.email || "");
+    const cfg = sessionStorage.getItem("ff_mail_cfg");
+    const p = shell("Verify your email", `<form id="veForm" novalidate>
+      <p>We sent a 6-digit code to <b>${esc(em) || "your email"}</b>. Enter it below to finish creating your account. It expires in 15 minutes.</p>
+      ${cfg === "0" ? U.notice("Email sending is not set up on this server yet. When running locally, the code is printed in the server console (Docker: <code>docker compose logs web</code>).", "info") : ""}
+      ${em ? "" : field("ve_email", "Email", 'name="email" type="email" autocomplete="email" required')}
+      ${field("ve_code", "Verification code", 'name="code" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" required style="font-size:1.6rem;letter-spacing:.5rem;text-align:center"')}
+      <button class="btn btn--primary" type="submit">Verify &amp; continue</button><div id="veStatus"></div>
+      <p class="lms-links"><button class="btn btn--ghost btn--sm" type="button" id="veResend">Send a new code</button> · <a href="#/register">Use a different email</a></p></form>`,
+      { h: "Almost there", items: ["Checking your email keeps your account and certificates safe", "Didn’t get it? Look in spam, or send a new code"] });
+    p.after = () => {
+      submitter($("#veForm"), $("#veStatus"), async (v) => {
+        const r = await L.api.post("/auth/verify-email", { email: em || String(v.email || "").trim(), code: String(v.code || "").trim() });
+        sessionStorage.removeItem("ff_mail_cfg"); L.state.user = r.user; L.updateAccount(); F.toast("Email verified. Welcome to The Fairy Folio!"); afterLogin();
+      });
+      const btn = $("#veResend"); let left = 0, timer = null;
+      const tick = () => { btn.disabled = left > 0; btn.textContent = left > 0 ? `Send a new code (${left}s)` : "Send a new code"; };
+      const cool = (n) => { left = n; tick(); clearInterval(timer); timer = setInterval(() => { left--; tick(); if (left <= 0) clearInterval(timer); }, 1000); };
+      cool(60);
+      btn.addEventListener("click", async () => {
+        const target = em || ($("#ve_email") ? $("#ve_email").value.trim() : ""); if (!target) { $("#veStatus").innerHTML = U.notice("Enter your email first.", "error"); return; }
+        try { const r = await L.api.post("/auth/resend-verification", { email: target }); $("#veStatus").innerHTML = U.notice(esc(r.message), "ok"); cool(60); }
+        catch (err) { $("#veStatus").innerHTML = U.notice(esc(err.message), "error"); }
+      });
+    };
     return p;
   };
   L.routes["forgot-password"] = () => {

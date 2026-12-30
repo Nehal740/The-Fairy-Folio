@@ -21,6 +21,7 @@ module.exports = {
   api: make(15 * MIN, 3000),                 // generous: playback heartbeats are frequent
   login: make(15 * MIN, 30, { keyGenerator: (req) => ipKeyGenerator(req.ip) }),
   register: make(60 * MIN, 15, { keyGenerator: (req) => ipKeyGenerator(req.ip) }),
+  verifyCode: make(15 * MIN, 20, { keyGenerator: (req) => ipKeyGenerator(req.ip) }),
   forgot: make(60 * MIN, 8, { keyGenerator: (req) => ipKeyGenerator(req.ip) }),
   verify: make(MIN, 60, { keyGenerator: (req) => ipKeyGenerator(req.ip) }),
   upload: make(60 * MIN, 200),

@@ -23,7 +23,7 @@ test('import is idempotent and stores the book with real credits', async () => {
   const counts = (await h.db.query(`SELECT (SELECT count(*) FROM portfolio_projects) p, (SELECT count(*) FROM creators) c,
     (SELECT count(*) FROM project_images) i, (SELECT count(*) FROM publishers) pub`)).rows[0];
   assert.equal(counts.p, books.length);
-  assert.equal(counts.c, 10);              // 7 authors + 3 illustrators (Rida and Sidra shared across books), no duplicates after the re-run
+  assert.equal(counts.c, 12);              // 9 authors + 3 illustrators (Rida and Sidra shared across books), no duplicates after the re-run
   assert.equal(counts.pub, 1);             // only the publisher printed on a supplied book; none is invented
 });
 
@@ -126,9 +126,29 @@ test('database constraints block unsafe image paths and bad roles', async () => 
     SELECT p.id,c.id,'publisher' FROM portfolio_projects p, creators c LIMIT 1`));
 });
 
-test('book cover cards: 8 in the book-cover category, front/back images, credits only as printed', async () => {
+test('Tickle Time, In the Tent, Where is My Sock and the Urdu book: images, ISBNs, featured flags', async () => {
+  const exp = { 'tickle-time': ['978-627-7685-89-8', 10], 'in-the-tent': ['978-627-7685-90-4', 10], 'wheres-my-sock': ['978-627-7685-94-2', 10], 'kachhua-aur-khargosh': ['978-627-7685-99-7', 10] };
+  for (const [slug, [isbn, n]] of Object.entries(exp)) {
+    const p = await svc.get(slug);
+    assert.equal(p.isbn, isbn); assert.equal(p.images.length, n);
+  }
+  assert.equal((await svc.get('cover-kachhua-aur-khargosh')).images.length, 2);
+  assert.equal((await svc.get('cover-tickle-time')).images.length, 4);
+  assert.equal((await svc.get('kachhua-aur-khargosh')).featured, false);
+  assert.equal((await svc.get('tickle-time')).featured, true);
+});
+
+test('Lulu! and At the Market: books + 4-image cover cards, ISBNs from barcodes', async () => {
+  const lulu = await svc.get('lulu'), market = await svc.get('at-the-market');
+  assert.equal(lulu.images.length, 10); assert.equal(market.images.length, 10);
+  assert.equal(lulu.isbn, '978-627-7685-93-5'); assert.equal(market.isbn, '978-627-7685-92-8');
+  assert.equal((await svc.get('cover-lulu')).images.length, 4);
+  assert.equal((await svc.get('cover-at-the-market')).images.length, 4);
+});
+
+test('book cover cards: 15 in the book-cover category, front/back images, credits only as printed', async () => {
   const list = await svc.list({ category: 'book-cover' });
-  assert.equal(list.length, 8);
+  assert.equal(list.length, 15);
   const burger = await svc.get('cover-burger-ki-gadbad');
   assert.equal(burger.images.length, 3);
   const maano = await svc.get('cover-ek-thi-maano');
@@ -138,4 +158,20 @@ test('book cover cards: 8 in the book-cover category, front/back images, credits
   assert.equal(dua.isbn, '978-627-7685-86-7');
   const names = await svc.get('cover-allah-taala-ke-pyare-naam');
   assert.equal(names.isbn, '978-627-7685-56-0');
+});
+
+test('Allah Ta’ala Ke Pyare Naam interior book: 14 images, credits and ISBN as printed on the cover', async () => {
+  const p = await svc.get('allah-taala-ke-pyare-naam');
+  assert.equal(p.images.length, 14);
+  assert.equal(p.isbn, '978-627-7685-56-0');
+  assert.equal(p.category, 'childrens-book');
+});
+
+test('Under the Umbrella + Kis Ne Sikhaya?: ISBN from barcode, cover card 4 images, Urdu book unfeatured with no invented credits', async () => {
+  const u = await svc.get('under-the-umbrella');
+  assert.equal(u.images.length, 10); assert.equal(u.isbn, '978-627-7685-91-1'); assert.equal(u.featured, true);
+  assert.equal((await svc.get('cover-under-the-umbrella')).images.length, 4);
+  const k = await svc.get('kis-ne-sikhaya');
+  assert.equal(k.images.length, 9); assert.equal(k.featured, false); assert.equal(k.isbn, null);
+  assert.equal(k.authors.length, 0); assert.equal(k.publisher, null);
 });

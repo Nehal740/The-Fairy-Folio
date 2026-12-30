@@ -1,0 +1,55 @@
+{
+  "slug": "cover-under-the-umbrella",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Under the Umbrella",
+  "subtitle": "Front, inside & back covers · Level 1: Family Fun",
+  "isbn": "978-627-7685-91-1",
+  "featured": true,
+  "sortOrder": 3,
+  "description": "Front cover, inside front cover (before reading), inside back cover (after reading) and back cover for the Level 1 early reader Under the Umbrella.",
+  "_note": "Credits and ISBN read only from the supplied covers (ISBN from the barcode; check digit valid). Pages 5 and 7 not supplied.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Under the Umbrella"
+    },
+    {
+      "id": "inside-front",
+      "source": "inside-front.png",
+      "label": "Inside front cover",
+      "alt": "Inside front cover of Under the Umbrella"
+    },
+    {
+      "id": "inside-back",
+      "source": "inside-back.png",
+      "label": "Inside back cover",
+      "alt": "Inside back cover of Under the Umbrella"
+    },
+    {
+      "id": "back",
+      "source": "back.png",
+      "label": "Back cover",
+      "alt": "Back cover of Under the Umbrella"
+    }
+  ],
+  "author": "Zara Ali",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com",
+  "extraCredits": [
+    {
+      "label": "Concept & creative direction",
+      "value": "Um Musa"
+    },
+    {
+      "label": "Edited by",
+      "value": "Friederike Fischlein & Dr. Syeda Aysha Bokhari (PhD English)"
+    }
+  ]
+}

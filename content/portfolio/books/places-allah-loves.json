@@ -6,29 +6,81 @@
   "title": "Places Allah Loves",
   "subtitle": "A journey through special places in Islam",
   "author": "Reema Zaman",
-  "illustrators": ["Maria Saeed", "Rida Saqib", "Sidra Saqib"],
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib",
+    "Sidra Saqib"
+  ],
   "publisher": null,
   "featured": true,
-  "sortOrder": 1,
+  "sortOrder": 7,
   "description": "A gentle rhyming picture book that follows a mother and her young son on a journey through special places in Islam, beginning with Makkah and Madinah and ending with a treasure-map page of more places to explore.",
   "images": [
-    { "id": "cover", "source": "cover-wrap.png", "crop": [0.5, 0, 1, 1], "label": "Front cover",
-      "alt": "Front cover of Places Allah Loves: a smiling mother in a hijab holds her laughing young son's hand in front of a mosque at night, with camels behind them" },
-    { "id": "title-page", "source": "p01-title-page.png", "label": "Title page",
-      "alt": "Title page of Places Allah Loves with the book credits, a crescent moon, stars, clouds and a minaret" },
-    { "id": "makkah", "source": "p04-05-makkah.png", "label": "Pages 4–5 · Makkah",
-      "alt": "Pages 4 and 5, Makkah: a mother and her young son in white ihram pointing at the Kaaba, surrounded by pilgrims" },
-    { "id": "madinah", "source": "p06-07-madinah.png", "label": "Pages 6–7 · Madinah",
-      "alt": "Pages 6 and 7, Madinah: a mother and her son pointing toward a green-domed mosque, with market stalls and palm trees" },
-    { "id": "p10-11", "source": "p10-11.png", "label": "Pages 10–11",
-      "alt": "Pages 10 and 11: a group of children and adults in a sunlit stone courtyard in front of a mosque with a black dome, a golden dome beside it" },
-    { "id": "p14-15", "source": "p14-15.png", "label": "Pages 14–15",
-      "alt": "Pages 14 and 15: a mother and her young son kneeling at the edge of a lake, the boy touching the water" },
-    { "id": "p18-19", "source": "p18-19.png", "label": "Pages 18–19",
-      "alt": "Pages 18 and 19: a boy and his mother at the entrance of a rocky cave, with two white doves and a spider web" },
-    { "id": "more-places", "source": "p20-more-places.png", "label": "Page 20 · More places to explore",
-      "alt": "Page 20, More Places to Explore: a treasure-map page showing the Red Sea, Mount Sinai, the River Nile and the Zamzam Well" },
-    { "id": "back-cover", "source": "cover-wrap.png", "crop": [0, 0, 0.5, 1], "label": "Back cover",
-      "alt": "Back cover of Places Allah Loves with a short introduction to the book on a night-sky background" }
+    {
+      "id": "cover",
+      "source": "cover-wrap.png",
+      "crop": [
+        0.5,
+        0,
+        1,
+        1
+      ],
+      "label": "Front cover",
+      "alt": "Front cover of Places Allah Loves: a smiling mother in a hijab holds her laughing young son's hand in front of a mosque at night, with camels behind them"
+    },
+    {
+      "id": "title-page",
+      "source": "p01-title-page.png",
+      "label": "Title page",
+      "alt": "Title page of Places Allah Loves with the book credits, a crescent moon, stars, clouds and a minaret"
+    },
+    {
+      "id": "makkah",
+      "source": "p04-05-makkah.png",
+      "label": "Pages 4–5 · Makkah",
+      "alt": "Pages 4 and 5, Makkah: a mother and her young son in white ihram pointing at the Kaaba, surrounded by pilgrims"
+    },
+    {
+      "id": "madinah",
+      "source": "p06-07-madinah.png",
+      "label": "Pages 6–7 · Madinah",
+      "alt": "Pages 6 and 7, Madinah: a mother and her son pointing toward a green-domed mosque, with market stalls and palm trees"
+    },
+    {
+      "id": "p10-11",
+      "source": "p10-11.png",
+      "label": "Pages 10–11",
+      "alt": "Pages 10 and 11: a group of children and adults in a sunlit stone courtyard in front of a mosque with a black dome, a golden dome beside it"
+    },
+    {
+      "id": "p14-15",
+      "source": "p14-15.png",
+      "label": "Pages 14–15",
+      "alt": "Pages 14 and 15: a mother and her young son kneeling at the edge of a lake, the boy touching the water"
+    },
+    {
+      "id": "p18-19",
+      "source": "p18-19.png",
+      "label": "Pages 18–19",
+      "alt": "Pages 18 and 19: a boy and his mother at the entrance of a rocky cave, with two white doves and a spider web"
+    },
+    {
+      "id": "more-places",
+      "source": "p20-more-places.png",
+      "label": "Page 20 · More places to explore",
+      "alt": "Page 20, More Places to Explore: a treasure-map page showing the Red Sea, Mount Sinai, the River Nile and the Zamzam Well"
+    },
+    {
+      "id": "back-cover",
+      "source": "cover-wrap.png",
+      "crop": [
+        0,
+        0,
+        0.5,
+        1
+      ],
+      "label": "Back cover",
+      "alt": "Back cover of Places Allah Loves with a short introduction to the book on a night-sky background"
+    }
   ]
 }

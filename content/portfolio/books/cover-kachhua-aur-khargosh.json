@@ -1,0 +1,33 @@
+{
+  "slug": "cover-kachhua-aur-khargosh",
+  "category": "book-cover",
+  "projectType": "Illustrated cover",
+  "title": "Kachhua aur Khargosh",
+  "subtitle": "کچھوا اور خرگوش · Front & back cover",
+  "isbn": "978-627-7685-99-7",
+  "featured": false,
+  "sortOrder": 99,
+  "description": "Front cover and full cover wrap (back + front) for an Urdu picture book about a rabbit and a tortoise.",
+  "_note": "Title, author and illustrator names are read from the Urdu cover; the English spelling is my transliteration (Fatima Amir, Maria Saeed, Rida Saqib) — please confirm. ISBN taken from the barcode (check digit valid). Pages 1 and 4 not supplied; the story continues after page 16 only if more pages exist.",
+  "images": [
+    {
+      "id": "front",
+      "source": "front.png",
+      "label": "Front cover",
+      "alt": "Front cover of Kachhua aur Khargosh"
+    },
+    {
+      "id": "wrap",
+      "source": "wrap.png",
+      "label": "Full cover · back + front",
+      "alt": "Full cover wrap of Kachhua aur Khargosh with back-cover blurb and barcode"
+    }
+  ],
+  "author": "Fatima Amir",
+  "illustrators": [
+    "Maria Saeed",
+    "Rida Saqib"
+  ],
+  "publisher": "Flowers of Jannah Publications",
+  "publisherUrl": "https://www.flowersofjannah.com"
+}
